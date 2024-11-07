@@ -8,7 +8,7 @@ The goals of the collaboratory are to
 
 > Build a community of doctoral students interested in large language model applications to historical research
 
-Over the next three weeks we will be adding content to our Intrduction to Machine Learning for Historians. You can see the Table of Contents and a General Bibliography in the accompanying wiki pages
+Over the next three weeks we will be adding content to our Introduction to Machine Learning for Historians. You can see the Table of Contents and a General Bibliography in the accompanying wiki pages.
 
 **[Introduction to Machine Learning for Historians](https://github.com/Addaci/marinelives-collaboratory/wiki/Introduction-to-machine-learning-for-historians)**
 
