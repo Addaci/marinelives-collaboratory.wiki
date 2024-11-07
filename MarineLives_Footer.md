@@ -1,0 +1,1 @@
+The [MarineLives project](https://app.transkribus.org/sites/marinelivesorg/about) was founded in 2012. It is a volunteer lead collaboration dedicated to the transcription, enrichment and publication of English High Court of Admiralty depositions.
