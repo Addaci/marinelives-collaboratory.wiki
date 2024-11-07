@@ -2,7 +2,7 @@
 
 Arnoult, Sophie, L. Petram, P. Vossen, Batavia asked for advice. Pretrained language models for Named Entity Recognition in historical texts. 2021, LATECHCLFL
 
-Boot, Peter, Ronald Haentjens Dekker, Marijn Koolen, and Liliana Melgar. 2017. Facilitating Fine-Grained Open Annotations of Scholarly Sources. In DH2017 Digital Humanities 2017 Conference Abstracts. McGill University and Université de Montréal, Montréal, Canada, 167--169. https://dh2017.adho.org/abstracts/198/ 198.pdf [THIS DOCUMENT HAS BEEN ARCHIVED AND IS NO  LONGER AVAILABLE]
+Boot, Peter, Ronald Haentjens Dekker, Marijn Koolen, and Liliana Melgar. 2017. Facilitating Fine-Grained Open Annotations of Scholarly Sources. In DH2017 Digital Humanities 2017 Conference Abstracts. McGill University and Université de Montréal, Montréal, Canada, 167--169. https://dh2017.adho.org/abstracts/198/198.pdf [THIS DOCUMENT HAS BEEN ARCHIVED AND IS NO  LONGER AVAILABLE]
 
 Borrero, R et al. (2021), Seeking a Common Ground for  the Nautical Archaeology Digital Library (NADL). Reflections on Science, Method, Theory and Templates, Virtual Archaeology Review, 12(24): 11-24, 2021, https://doi.org/10.4995/var.2021.14331
 
