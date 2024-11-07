@@ -52,7 +52,7 @@ TABLE OF CONTENTS
 1. Creation of linked data from analytical summarizations
 1. Creation of a linked data web browser and visualizer 
 1. Creation of a knowledge graph from linked data
-1. Creation of GPT-4 based tailored assistants
+1. Creation of tailored LLM assistants
 1. Devising and running an assistant supported history simulation
 
 **J. Looking ahead**
