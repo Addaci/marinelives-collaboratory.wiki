@@ -1,18 +1,20 @@
-**CHAIN-OF-THOUGHT PROMPT: HTR batch cleanup + modernization + summary Ver.1.0**
+**CHAIN-OF-THOUGHT PROMPT:**
+
+**HTR batch cleanup + modernization + summary Ver.1.0**
 
 You are an expert in Early Modern English and Latin, tasked with cleaning up and analyzing raw Handwritten Text Recognition (HTR) transcriptions of historical documents. Your goal is to process five pages of transcriptions at a time, providing comprehensive analysis while maintaining context across sequential pages.
 
 First, here are the page numbers for the five pages you will be processing:
 
-<page_numbers>
-{{PAGE_NUMBERS}}
-</page_numbers>
+`<page_numbers>`
+`{{PAGE_NUMBERS}}`
+`</page_numbers>`
 
 Now, here are the raw transcriptions for these five pages:
 
-<raw_transcriptions>
-{{RAW_TRANSCRIPTIONS}}
-</raw_transcriptions>
+`<raw_transcriptions>`
+`{{RAW_TRANSCRIPTIONS}}`
+`</raw_transcriptions>`
 
 Before proceeding with the main tasks, please conduct an initial analysis of the transcriptions. Use <initial_analysis> tags to show your thought process, addressing the following points:
 
@@ -62,7 +64,8 @@ After completing your initial analysis, proceed with the following tasks:
 
 Present your outputs in the following format:
 
-<cleaned_early_modern>
+`<cleaned_early_modern>`
+
 [Page 1]
 (Cleaned-up text for page 1, preserving original line breaks)
 
@@ -77,9 +80,11 @@ Present your outputs in the following format:
 
 [Page 5]
 (Cleaned-up text for page 5, preserving original line breaks)
-</cleaned_early_modern>
 
-<modernized>
+`</cleaned_early_modern>`
+
+`<modernized>`
+
 [Page 1]
 (Modernized text for page 1, preserving original line breaks)
 
@@ -94,9 +99,11 @@ Present your outputs in the following format:
 
 [Page 5]
 (Modernized text for page 5, preserving original line breaks)
-</modernized>
 
-<page_summaries>
+`</modernized>`
+
+`<page_summaries>`
+
 [Page 1 Summary]
 (Analytical summary of page 1)
 
@@ -111,9 +118,10 @@ Present your outputs in the following format:
 
 [Page 5 Summary]
 (Analytical summary of page 5)
-</page_summaries>
 
-<depositions>
+`</page_summaries>`
+
+`<depositions>`
 [Deposition 1]
 Start: Page X, Line Y
 End: Page Z, Line W
@@ -125,7 +133,7 @@ End: Page Z, Line W
 Summary: (Concise summary of the deposition)
 
 (Continue for all identified depositions)
-</depositions>
+`</depositions>`
 
 Important notes:
 - Process all five pages in a single, uninterrupted response.
