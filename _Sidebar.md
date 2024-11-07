@@ -1,1 +1,1 @@
-Batch processing of raw HTR for clean up and summarization
+[Batch processing of raw HTR for clean up and summarization](https://github.com/Addaci/marinelives-collaboratory/wiki/Batch-processing-of-raw-HTR-for-clean-up-and-summarization)
