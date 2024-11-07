@@ -2,7 +2,7 @@
 
 Arnoult, Sophie, L. Petram, P. Vossen, Batavia asked for advice. Pretrained language models for Named Entity Recognition in historical texts. 2021, LATECHCLFL
 
-Boot, Peter, Ronald Haentjens Dekker, Marijn Koolen, and Liliana Melgar. 2017. Facilitating Fine-Grained Open Annotations of Scholarly Sources. In DH2017 Digital Humanities 2017 Conference Abstracts. McGill University and Université de Montréal, Montréal, Canada, 167--169. https://dh2017.adho.org/abstracts/198/198.pdf [THIS DOCUMENT HAS BEEN ARCHIVED AND IS NO  LONGER AVAILABLE]
+Boot, Peter, Ronald Haentjens Dekker, Marijn Koolen, and Liliana Melgar. 2017. Facilitating Fine-Grained Open Annotations of Scholarly Sources. In DH2017 Digital Humanities 2017 Conference Abstracts. McGill University and Université de Montréal, Montréal, Canada, 167--169. https://dh2017.adho.org/abstracts/198/198.pdf
 
 Borrero, R et al. (2021), Seeking a Common Ground for  the Nautical Archaeology Digital Library (NADL). Reflections on Science, Method, Theory and Templates, Virtual Archaeology Review, 12(24): 11-24, 2021, https://doi.org/10.4995/var.2021.14331
 
@@ -34,7 +34,7 @@ Graham, S. (2002). Historians and electronic resources: Patterns and use. Journa
 
 Gunn, S., & Faire, L. (2012). Research methods for history. Edinburgh, UK: Edinburgh University Press.
 
-Hardinges, Jack, Elena Simperl, and Nigel Shadbolt, Around the Data Used to Train Foundation Models, Harvard Data Science Review • Special Issue 5: Grappling With the Generative AI Revolution, DOI: https://doi.org/10.1162/99608f92.a50ec6e (2023)
+Hardinges, Jack, Elena Simperl, and Nigel Shadbolt, Around the Data Used to Train Foundation Models, Harvard Data Science Review • Special Issue 5: Grappling With the Generative AI Revolution, (2023) https://hdsr.mitpress.mit.edu/specialissue5
 
 Hoekstra, Rik and Marijn Koolen. 2019. Data scopes for digital history research. Historical Methods: A Journal of Quantitative and Interdisciplinary History 52, 2 (2019), 79--94.March 2018; 81 (1): 135–164. [doi: https://doi.org/10.17723/0360-9081-81.1.135](https://meridian.allenpress.com/american-archivist/article/81/1/135/21506/Historians-Experiences-Using-Digitized-Archival)
 
@@ -66,13 +66,15 @@ Mollick, Ethan, 'One Useful Thing', substack (2023-)
 
 [Mulligan, Adrian, Kat Santos, Maria Aguilar Calero and Nicola Mansell, Insights: Researcher attitudes toward AI Databook, July 2024](https://assets.ctfassets.net/o78em1y1w4i4/6ws3BQXE8nWIibdaJZJf1l/769be3a7a5b3a2b0fea1171f9f0e67e8/Insights_-_Researcher_attitudes_toward_AI_-_Databook.pdf)
 
-Nockels, J., Gooding, P., Ames, S. et al. Understanding the application of handwritten text recognition technology in heritage contexts: a systematic review of Transkribus in published research. Arch Sci 22, 367–392 (2022). [https://doi.org/10.1007/s10502-022-09397-0](https://github.com/Addaci/marinelives-collaboratory/wiki/_new)
+Nockels, J., Gooding, P., Ames, S. et al. Understanding the application of handwritten text recognition technology in heritage contexts: a systematic review of Transkribus in published research. Arch Sci 22, 367–392 (2022). https://doi.org/10.1007/s10502-022-09397-0
 
-Ozoani, E., Gerchick, M., & Mitchell, M. (2023). Model cards. Hugging Face. https://huggingface.co/blog/model-cardsRiley, C.L. (2013). Beyond Ctrl-c, Ctrl-v: Teaching and learning history in the digital age. In T. Weller (Ed.), History in the digital age (pp. 149–169). New York: Routledge.
+Ozoani, E., Gerchick, M., & Mitchell, M. (2023). Model cards. Hugging Face. https://huggingface.co/blog/model-cards
 
 Post, Colin, and Alexandra Chassanoff. 2021. “Beyond the Workflow: Archivists’ Aspirations for Digital Curation Practices.” Archival Science 21 (4): 413–32. https://doi.org/10.1007/s10502-021-09365-0
 
 Raschka, Sebastian, Build a Large Language Model (From Scratch) (2024)
+
+Riley, C.L. (2013). Beyond Ctrl-c, Ctrl-v: Teaching and learning history in the digital age. In T. Weller (Ed.), History in the digital age (pp. 149–169). New York: Routledge.
 
 Rosenzweig, R. (2006). Can history be open source? Wikipedia and the future of the past. The Journal of American History, 93(1), 117–146.
 
@@ -82,7 +84,8 @@ Rosenzweig, R. (2006). Can history be open source? Wikipedia and the future of t
 
 Rutner, Jennifer and Roger Schonfeld, Supporting the Changing Research Practices of Historians, Final Report from ITHAKA S+R (2012), https://sr.ithaka.org/wp-content/uploads/2015/08/supporting-the-changing-research-practices-of-historians.pdf
 
-Schaul, K., Chen, S. Y., & Tiku, N. (2023, August 19). Inside the secret list of websites that make AI like ChatGPT sound smart. The Washington Post. https://www.washingtonpost.com/technology/interactive/2023/aichatbot-learning
+Schaul, K., Chen, S. Y., & Tiku, N. (2023, August 19). Inside the secret list of websites that make AI like ChatGPT sound smart. The Washington Post.
+https://www.washingtonpost.com/technology/interactive/2023/ai-chatbot-learning/
 
 Donghee Sinn and Nicholas Soares, “Historians' Use of Digital Archival Collections: The Web, Historical Scholarship, and Archival Research,” Journal of the American Society for Information Science and Technology 65, no. 9 (2014): 1794–1809, doi:10.1002/asi.23091.
 
