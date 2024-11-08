@@ -28,6 +28,7 @@ TABLE OF CONTENTS
 **F. Text oriented machine learning tasks (alphabetical)**
 1. Classification
 1. Entity extraction
+1. Question answering 
 1. Semantic search
 1. Splitting
 1. Text correction
@@ -35,7 +36,6 @@ TABLE OF CONTENTS
 1. Text extraction - HTR
 1. Text summarization
 1. Text translation
-1. Question answering 
 
 **G. Assistants and Agents**
 1. Assistants - designing and executing text oriented tasks
