@@ -1,0 +1,63 @@
+### **A non-coder's guide to machine learning terminology**
+
+**Agent**
+
+**API**
+
+**Assistant**
+
+**Attention mechanism**
+
+**Classification**
+
+**Convoluted neural network**
+
+**Embedding**
+
+**Entity extraction**
+
+**Fine-tuning**
+
+**GitHub**
+
+**Hugging Face**
+
+**Knowledge Graph**
+
+**Linked Open Data**
+
+**LLM**
+
+**Neural network**
+
+**Pinecone**
+
+**Prompting**
+
+**Python**
+
+**Recurrent neural network**
+
+**Retrieval Augmented Generation**
+
+**Semantic search**
+
+**Splitting**
+
+**Summarization**
+
+**Question answering**
+
+**Text correction**
+
+**Text extraction**
+
+**Text translation**
+
+**Tokenization**
+
+**Vectorbase**
+
+**Vectors**
+
+**Weights and Biases**
