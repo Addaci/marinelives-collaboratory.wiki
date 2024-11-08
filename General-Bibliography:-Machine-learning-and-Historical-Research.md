@@ -16,6 +16,8 @@ Chassanoff, Alexandra M. ; Historians' Experiences Using Digitized Archival Phot
 
 Cohen, D. (2010). Is Google Good for History? Retrieved from http://www.dancohen.org/2010/01/07/is-google-good-for-history
 
+Cole, Charles, Information Acquisition in History Ph.d. Students: Inferencing and the Formation of Knowledge Structures, The Library Quarterly, vol.68, pp.33-54 (1998). https://api.semanticscholar.org/CorpusID:140498151
+
 Dalton, M.S., & Charnigo, L. (2004). Historians and their information sources. College & Research Libraries, 65(5), 400–425. https://www.semanticscholar.org/paper/Historians-and-Their-Information-Sources-Dalton-Charnigo/472e461515e289e967a92e4c183a95e913a5dccc
 
 Data Nutrition Project. (2023). The Data Nutrition Project: Empowering data scientists and policymakers with practical tools to improve AI outcomes. Retrieved November 2023 from https://datanutrition.org
@@ -91,7 +93,7 @@ Rutner, Jennifer and Roger Schonfeld, Supporting the Changing Research Practices
 Schaul, K., Chen, S. Y., & Tiku, N. (2023, August 19). Inside the secret list of websites that make AI like ChatGPT sound smart. The Washington Post.
 https://www.washingtonpost.com/technology/interactive/2023/ai-chatbot-learning/
 
-Donghee Sinn and Nicholas Soares, “Historians' Use of Digital Archival Collections: The Web, Historical Scholarship, and Archival Research,” Journal of the American Society for Information Science and Technology 65, no. 9 (2014): 1794–1809, doi:10.1002/asi.23091.
+Donghee Sinn and Nicholas Soares, “Historians' Use of Digital Archival Collections: The Web, Historical Scholarship, and Archival Research,” Journal of the American Society for Information Science and Technology 65, no. 9 (2014): 1794–1809, doi:10.1002/asi.23091. https://asistdl.onlinelibrary.wiley.com/doi/10.1002/asi.23091
 
 Southwell, K.L. (2002). How researchers learn of manuscript resources at the Western History Collections. Archival Issues, 26(2), 91–109.
 
