@@ -1,6 +1,8 @@
 **GENERAL BIBLIOGRAPHY**
 
-Arnoult, Sophie, L. Petram, P. Vossen, Batavia asked for advice. Pretrained language models for Named Entity Recognition in historical texts. 2021, LATECHCLFL
+Arnoult, Sophie, L. Petram, P. Vossen, Batavia asked for advice. Pretrained language models for Named Entity Recognition in historical texts. 2021, LATECHCLFLm https://aclanthology.org/2021.latechclfl-1.3/
+
+[Arnoult, S.](https://research.vu.nl/en/persons/sophie-arnoult) (Creator), Petram, L. (Contributor), [Vossen, P.](https://research.vu.nl/en/persons/piek-vossen) (Contributor), Roorda, D. (Contributor) & de Does, J. (Contributor), [VOC GM NER corpus](https://research.vu.nl/en/datasets/voc-gm-ner-corpus) VU, 2022 DOI: [10.48338/vu01-hi67kl](https://doi.org/10.48338/vu01-hi67kl), https://publication.yoda.vu.nl/full/VU01/HI67KL.html
 
 Boot, Peter, Ronald Haentjens Dekker, Marijn Koolen, and Liliana Melgar. 2017. Facilitating Fine-Grained Open Annotations of Scholarly Sources. In DH2017 Digital Humanities 2017 Conference Abstracts. McGill University and Université de Montréal, Montréal, Canada, 167--169. https://dh2017.adho.org/abstracts/198/198.pdf
 
@@ -10,11 +12,11 @@ Brooks, M., Rowell, C., & Shorish, Y. (2019). A Critical Introduction to Metadat
 
 Chassanoff, Alexandra, Historians and the Use of Primary Source Materials in the Digital Age. The American Archivist 1 September 2013; 76 (2): 458–480. [doi: https://doi.org/10.17723/aarc.76.2.lh76217m2m376n28 ](https://doi.org/10.17723/aarc.76.2.lh76217m2m376n28)
 
-Chassanoff, Alexandra M. ; Historians' Experiences Using Digitized Archival Photographs as Evidence. The American Archivist 1 
+Chassanoff, Alexandra M. ; Historians' Experiences Using Digitized Archival Photographs as Evidence. Doctoral dissertation, Chapel Hill (2016). https://typeset.io/pdf/historians-experiences-using-digitized-archival-photographs-i3smltqymc.pdf
 
 Cohen, D. (2010). Is Google Good for History? Retrieved from http://www.dancohen.org/2010/01/07/is-google-good-for-history
 
-Dalton, M.S., & Charnigo, L. (2004). Historians and their information sources. College & Research Libraries, 65(5), 400–425.
+Dalton, M.S., & Charnigo, L. (2004). Historians and their information sources. College & Research Libraries, 65(5), 400–425. https://www.semanticscholar.org/paper/Historians-and-Their-Information-Sources-Dalton-Charnigo/472e461515e289e967a92e4c183a95e913a5dccc
 
 Data Nutrition Project. (2023). The Data Nutrition Project: Empowering data scientists and policymakers with practical tools to improve AI outcomes. Retrieved November 2023 from https://datanutrition.org
 
@@ -51,6 +53,8 @@ Koolen M., Kumpulainen S., Melgar-Estrada, LO'Brien H, Freund L., Arapakis I., H
 Kumpulainen S, Keskustalo H, Zhang B, Stefanidis K (2020), Historical reasoning in authentic research tasks, Journal of the Association for Information Science and Technology10.1002/asi.2421671:2(230-241)Online publication date: 1-Jan-2020,https://dl.acm.org/doi/10.1002/asi.24216
 
 Leigh A, Scholer F, Thomas P., Elsweiler D., Joho H., Kando N., Smith C. (2021), Information Use and the Shaping of Archives, Proceedings of the 2021 Conference on Human Information Interaction and Retrieval 10.1145/3406522.3446010(367-370) Online publication date: 14-Mar-2021, https://dl.acm.org/doi/10.1145/3406522.3446010
+
+Lin, Chiao-Min, A Study of the Archival Information Needs and Use Behavior of Historians, Journal of Library and Information Studies, vol. 11, pp.77-116,{2013}. https://jlis.lis.ntu.edu.tw/files/journal/j37-4.pdf
 
 Martin, K., & Quan‐Haase, A. (2016). The role of agency in historians' experiences of serendipity in physical and digital information environments. Journal of Documentation, 72(6), 1008–1026.
 
