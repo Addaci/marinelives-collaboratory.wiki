@@ -32,6 +32,8 @@ Elena, T., Katifori, A., Vassilakis, C., Lepouras, G., & Halatsis, C. (2010). Hi
 
 Garcia, G.G., & Weilbach, C. (2023). If the Sources Could Talk: Evaluating Large Language Models for Research Assistance in History. Though focused on history, this paper provides valuable insights into using LLMs for research tasks, including summarization, and addresses the importance of prompt engineering and domain-specific knowledge.
 
+Garrett, Jeffrey, Subject Headings in Full-Text Environments: The ECCO Experiment, College and Research Libraries, vol. 78, January 2007. DOI:[10.5860/CRL.68.1.69](https://doi.org/10.5860/CRL.68.1.69)
+
 Gormly, B., Seale, M., Alpert-Abrams, H., Gustavson, A., Kemp, A., Lindquist, T., & Logsdon, A. (2019). Teaching with Digital Primary Sources: Literacies, Finding and Evaluating, Citing, Ethics, and Existing Models. #DLFteach Publications. https://doi.org/10.21428/65a6243c.6b419f2b
 
 Graham, S. (2002). Historians and electronic resources: Patterns and use. Journal of the Association for History and Computing, 5(2). Retrieved from http://hdl.handle.net/2027/spo.3310410.0005.201
