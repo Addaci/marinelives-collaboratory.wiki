@@ -24,6 +24,8 @@
 
 **GitHub**
 
+**HTR**
+
 **Hugging Face**
 
 **Knowledge Graph**
@@ -31,6 +33,8 @@
 **Linked Open Data**
 
 **LLM**
+
+**Machine transcription**
 
 **Mask**
 
