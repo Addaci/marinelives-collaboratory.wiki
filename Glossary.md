@@ -10,6 +10,8 @@
 
 **Classification**
 
+**Controlled vocabulary**
+
 **Convoluted neural network**
 
 **Embedding**
