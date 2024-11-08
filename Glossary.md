@@ -1,5 +1,7 @@
 ### **A non-coder's guide to machine learning terminology**
 
+`37 words you need to know`
+
 **Agent**
 
 **API**
@@ -29,6 +31,8 @@
 **Linked Open Data**
 
 **LLM**
+
+**Mask**
 
 **Neural network**
 
