@@ -34,7 +34,7 @@ We apply  semi-diplomatic editorial standards to our transcriptions
 
 > Since 2022 we have used machine transcription (HTR) to produce a rough cut, and have hand proofed and edited these rough cuts to hand-corrected groundtruth.
 
-> Since 2024, we have been experimenting with machine correction of machine transcribed rough cut or raw-HTR text using rules based Python scripts and context sensitive machine learning techniques.
+> Since 2024, we have been experimenting with machine correction of machine transcribed rough cut or raw-HTR text using rules based Python scripts and context sensitive machine learning techniques. After exploring OpenAI's GPT-4o, Google's Gemini Advanced 1.5, and Hugging Face's Zephyr 7B β (a fine-tuned version of [mistralai/Mistral-7B-v0.1](https://huggingface.co/mistralai/Mistral-7B-v0.1), we have chosen to work with [Anthropic's Claude Sonnet 3.5 large language model](https://www.anthropic.com/claude/sonnet), which shows high performance in text correction and analytical legal summarization.
 
 ***
 
