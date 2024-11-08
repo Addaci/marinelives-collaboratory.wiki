@@ -68,7 +68,7 @@ Mitchell, M. (2023, April 12). Okay. Inspired by news & @Stealcase , let me clar
 
 Mollick, Ethan, Co-Intelligence: Living and  Working with AI (April 2024)
 
-Mollick, Ethan, 'One Useful Thing', substack (2023-)
+Mollick, Ethan, 'One Useful Thing', substack (2023-). https://www.oneusefulthing.org/
 
 [Mulligan, Adrian, Kat Santos, Maria Aguilar Calero and Nicola Mansell, Insights: Clinician of the Future attitudes toward AI Databook, July 2024](https://assets.ctfassets.net/o78em1y1w4i4/2tRkM6qbGKQ5yIY7pbDLYe/b39b88e5153e4642ec82a66a12669352/Insights_-_Clinician_of_the_Future_attitudes_to_AI_-_Databook.pdf)
 
