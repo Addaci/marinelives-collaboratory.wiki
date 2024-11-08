@@ -36,6 +36,8 @@
 
 **Pinecone**
 
+**Prompt engineering**
+
 **Prompting**
 
 **Python**
@@ -51,6 +53,10 @@
 **Summarization**
 
 **Question answering**
+
+**SQL**
+
+**Systems prompt**
 
 **Text correction**
 
