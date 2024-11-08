@@ -1,0 +1,1 @@
+[Colin Greenstreet, 'A New Skills Set for Historians?', Talk to internal audience at the National Archives, Kew, July 19, 2024](https://github.com/Addaci/HCA/blob/main/TNA_AI_Week_New_Skills_for_Historians_FINAL_WITH_EMAIL_19072024.pdf)
