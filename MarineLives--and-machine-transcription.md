@@ -4,7 +4,7 @@ MarineLives is a volunteer-led collaboration for the transcription and enrichmen
 
 We focus on the record series HCA 13/. This series consists of books of depositions given by witnesses in the Court and recorded in writing by notary publiques. 
 
-Most deposition books have been imaged by MarineLives for the period 1570 to 1685 [HCA 13/20 - HCA 13/79] from the original physical documents, which are held by the TNA at Kew, England.
+Most deposition books have been imaged by MarineLives for the period 1570 to 1685 (HCA 13/20 - HCA 13/79) from the original physical documents, which are held by the TNA at Kew, England.
 
 These depositions are well structured:
 
@@ -18,7 +18,7 @@ These depositions are well structured:
 
 > Responses in numbered sequential order to a written interrogatory [many, but not all depositions]
 
-> Signoff [signature, initials, or mark]
+> Signoff (signature, initials, or mark)
 
 ***
 
