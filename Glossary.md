@@ -16,6 +16,8 @@
 
 **Convoluted neural network**
 
+**Digital object identifiers (DOIs)**
+
 **Embedding**
 
 **Entity extraction**
@@ -41,6 +43,8 @@
 **Neural network**
 
 **Online Public Access Catalogue**
+
+**Persistent uniform resource locators (PURLs)**
 
 **Pinecone**
 
