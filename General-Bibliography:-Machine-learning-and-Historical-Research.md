@@ -1,8 +1,14 @@
 **GENERAL BIBLIOGRAPHY**
 
+American Historical Association. “Digital Literacy.” Accessed May 29, 2019. https://www.historians.org/jobs-and-professional-development/career-diversity-for-historians/career-diversity-resources/five-skills/digital-literacy.
+
 Arnoult, Sophie, L. Petram, P. Vossen, Batavia asked for advice. Pretrained language models for Named Entity Recognition in historical texts. 2021, LATECHCLFLm https://aclanthology.org/2021.latechclfl-1.3/
 
 [Arnoult, S.](https://research.vu.nl/en/persons/sophie-arnoult) (Creator), Petram, L. (Contributor), [Vossen, P.](https://research.vu.nl/en/persons/piek-vossen) (Contributor), Roorda, D. (Contributor) & de Does, J. (Contributor), [VOC GM NER corpus](https://research.vu.nl/en/datasets/voc-gm-ner-corpus) VU, 2022 DOI: [10.48338/vu01-hi67kl](https://doi.org/10.48338/vu01-hi67kl), https://publication.yoda.vu.nl/full/VU01/HI67KL.html
+
+Bilansky, Alan. “Search, Reading, and the Rise of Database.” Digital Scholarship in the Humanities 32, no. 3 (2017): 511-527. https://doi.org/10.1093/llc/fqw023.
+
+Blaney, Jonathan, and Judith Siefring. “A Culture of Non-Citation: Assessing the Digital Impact of British History Online and the Early English Books Online Text Creation Partnership.” Digital Humanities Quarterly 11, no. 1 (2017): 1-70. http://www.digitalhumanities.org/dhq/vol/11/1/000282/000282.html.
 
 Boot, Peter, Ronald Haentjens Dekker, Marijn Koolen, and Liliana Melgar. 2017. Facilitating Fine-Grained Open Annotations of Scholarly Sources. In DH2017 Digital Humanities 2017 Conference Abstracts. McGill University and Université de Montréal, Montréal, Canada, 167--169. https://dh2017.adho.org/abstracts/198/198.pdf
 
@@ -18,9 +24,13 @@ Cohen, D. (2010). Is Google Good for History? Retrieved from http://www.dancohen
 
 Cole, Charles, Information Acquisition in History Ph.d. Students: Inferencing and the Formation of Knowledge Structures, The Library Quarterly, vol.68, pp.33-54 (1998). https://api.semanticscholar.org/CorpusID:140498151
 
+Cordell, Ryan. “‘Q i-jtb the Raven:’ Taking Dirty OCR Seriously." Book History 20 (2017): 188-225. https://doi.org/10.1353/bh.2017.0006.
+
 Dalton, M.S., & Charnigo, L. (2004). Historians and their information sources. College & Research Libraries, 65(5), 400–425. https://www.semanticscholar.org/paper/Historians-and-Their-Information-Sources-Dalton-Charnigo/472e461515e289e967a92e4c183a95e913a5dccc
 
 Data Nutrition Project. (2023). The Data Nutrition Project: Empowering data scientists and policymakers with practical tools to improve AI outcomes. Retrieved November 2023 from https://datanutrition.org
+
+Dobreva, Milena, and Sudatta Chowdhury. “A User-Centric Evaluation of the Europeana Digital Library.” In The Role of Digital Libraries in a Time of Global Change: International Conference on Asian Digital Libraries 2010, edited by Gobinda Chowdhury, Chris Koo, and Jane Hunter, 148-157. Berlin: Springer, 2010.
 
 Duff, W.M., & Johnson, C.A. (2002). Accidentally found on purpose: Information‐seeking behavior of historians in archives. The Library Quarterly, 72(4), 472–496.
 
@@ -29,6 +39,8 @@ Eager, Bron  'AI Literature Reviews: Exploring Google’s NotebookLM for Analysi
 Elena, T., Katifori, A., Vassilakis, C., Lepouras, G., & Halatsis, C. (2010). Historical research in archives: User methodology and supporting tools. Journal of Digital Library, 11, 25–36.
 
 [Elsevier, Insights 2024: Attitudes towards AI, July 2024](https://www.elsevier.com/en-gb/insights/attitudes-toward-ai)
+
+Gadd, Ian. “The Use and Misuse of Early English Books Online.” Literature Compass 6, no. 3 (May 2009): 680-92. https://doi.org/10.1111/j.1741-4113.2009.00632.x
 
 Garcia, G.G., & Weilbach, C. (2023). If the Sources Could Talk: Evaluating Large Language Models for Research Assistance in History. Though focused on history, this paper provides valuable insights into using LLMs for research tasks, including summarization, and addresses the importance of prompt engineering and domain-specific knowledge.
 
@@ -58,9 +70,13 @@ Kumpulainen S, Keskustalo H, Zhang B, Stefanidis K (2020), Historical reasoning 
 
 Leigh A, Scholer F, Thomas P., Elsweiler D., Joho H., Kando N., Smith C. (2021), Information Use and the Shaping of Archives, Proceedings of the 2021 Conference on Human Information Interaction and Retrieval 10.1145/3406522.3446010(367-370) Online publication date: 14-Mar-2021, https://dl.acm.org/doi/10.1145/3406522.3446010
 
+Library of Congress. “Citing Primary Sources.” Accessed August 9, 2019. https://www.loc.gov/teachers/usingprimarysources/citing.html.
+
 Lin, Chiao-Min, A Study of the Archival Information Needs and Use Behavior of Historians, Journal of Library and Information Studies, vol. 11, pp.77-116,{2013}. https://jlis.lis.ntu.edu.tw/files/journal/j37-4.pdf
 
 Martin, K., & Quan‐Haase, A. (2016). The role of agency in historians' experiences of serendipity in physical and digital information environments. Journal of Documentation, 72(6), 1008–1026.
+
+Matusiak, Krystyna K. “User Navigation in Large-Scale Distributed Digital Libraries: The Case of the Digital Public Library of America.” Journal of Web Librarianship, 11, no.3-4 (2017): 157-171. https://doi.org/10.1080/19322909.2017.1356257.
 
 Maxwell, A. (2010). Digital archives and history research: feedback from an end-user. Library Review, 59(1), 24–39.
 
@@ -80,6 +96,9 @@ Ozoani, E., Gerchick, M., & Mitchell, M. (2023). Model cards. Hugging Face. http
 
 Post, Colin, and Alexandra Chassanoff. 2021. “Beyond the Workflow: Archivists’ Aspirations for Digital Curation Practices.” Archival Science 21 (4): 413–32. https://doi.org/10.1007/s10502-021-09365-0
 
+Putnam, Lara. “The Transnational and the Text-Searchable: Digitized Sources and the Shadows They Cast.” The American Historical Review 121, no. 2 (April 2016): 377-402. https://doi.org/10.1093/ahr/121.2.377.
+
+Qin, Jian, and John D’ignazio. “The Central Role of Metadata in a Science Data Literacy Course.” Journal of Library Metadata 10, no. 2-3 (2010): 188-204. https://doi.org/10.1080/19386389.2010.506379.
 Raschka, Sebastian, Build a Large Language Model (From Scratch) (2024)
 
 Riley, C.L. (2013). Beyond Ctrl-c, Ctrl-v: Teaching and learning history in the digital age. In T. Weller (Ed.), History in the digital age (pp. 149–169). New York: Routledge.
@@ -95,7 +114,9 @@ Rutner, Jennifer and Roger Schonfeld, Supporting the Changing Research Practices
 Schaul, K., Chen, S. Y., & Tiku, N. (2023, August 19). Inside the secret list of websites that make AI like ChatGPT sound smart. The Washington Post.
 https://www.washingtonpost.com/technology/interactive/2023/ai-chatbot-learning/
 
-Donghee Sinn and Nicholas Soares, “Historians' Use of Digital Archival Collections: The Web, Historical Scholarship, and Archival Research,” Journal of the American Society for Information Science and Technology 65, no. 9 (2014): 1794–1809, doi:10.1002/asi.23091. https://asistdl.onlinelibrary.wiley.com/doi/10.1002/asi.23091
+Sinn, Donghee, and Nicholas Soares, “Historians' Use of Digital Archival Collections: The Web, Historical Scholarship, and Archival Research,” Journal of the American Society for Information Science and Technology 65, no. 9 (2014): 1794–1809, doi:10.1002/asi.23091. https://asistdl.onlinelibrary.wiley.com/doi/10.1002/asi.23091
+
+Society for American Archivists Reference, Access, and Outreach Section. “Teaching with Primary Sources.” Zotero library. https://www.zotero.org/groups/76402/teaching_with_primary_sources/items/collectionKey/2BKBRTH8.
 
 Southwell, K.L. (2002). How researchers learn of manuscript resources at the Western History Collections. Archival Issues, 26(2), 91–109.
 
@@ -103,4 +124,10 @@ Southwell, K.L. (2002). How researchers learn of manuscript resources at the Wes
 
 Tibbo, H.R. (2003). Primarily history in America: How U.S. historians search for primary materials at the dawn of the digital age. The American Archivist, 66, 9–50.
 
+Underwood, Ted. “Theorizing Research Practices We Forgot to Theorize Twenty Years Ago.” Representations 127, no. 1 (August 2014): 64-72. https://doi.org/10.1525/rep.2014.127.1.64.
+
 Uva, P. (1977). Information gathering habits of academic historians: Report of the pilot study. Syracuse, NY: Upstate Medical Center, State University of New York, Syracuse.
+
+Yakel, Elizabeth, and Deborah A. Torres. "AI: Archival Intelligence and User Expertise." The American Archivist 66, no. 1 (2003): 51-78. http://www.jstor.org/stable/40294217.
+
+Zhang, Jane. and Dayne Mauney, “When Archival Description Meets Digital Object Metadata: A Typological Study of Digital Archival Representation.” The American Archivist 76, no. 1 (2013): 174-195. https://doi.org/10.17723/aarc.76.1.121u85342062w155.
