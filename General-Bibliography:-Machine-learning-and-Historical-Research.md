@@ -56,9 +56,9 @@ Hardinges, Jack, Elena Simperl, and Nigel Shadbolt, Around the Data Used to Trai
 
 Hoekstra, Rik and Marijn Koolen. 2019. Data scopes for digital history research. Historical Methods: A Journal of Quantitative and Interdisciplinary History 52, 2 (2019), 79--94.March 2018; 81 (1): 135–164. [doi: https://doi.org/10.17723/0360-9081-81.1.135](https://meridian.allenpress.com/american-archivist/article/81/1/135/21506/Historians-Experiences-Using-Digitized-Archival)
 
-Kasra Hosseini, Kaspar Beelen, Giovanni Colavizza, and Mariona Coll Ardanuy. 2021a. Neural Language Models for Nineteenth-Century English. Journal of Open Humanities Data, 7:22.
+Hosseini, Kasra, Kaspar Beelen, Giovanni Colavizza, and Mariona Coll Ardanuy. 2021a. Neural Language Models for Nineteenth-Century English. Journal of Open Humanities Data, 7:22.
 
-Kasra Hosseini, Kaspar Beelen, Giovanni Colavizza, and Mariona Coll Ardanuy. 2021b. Neural Language Models for Nineteenth-Century English (dataset; language model zoo)
+Hosseini, Kasra, Kaspar Beelen, Giovanni Colavizza, and Mariona Coll Ardanuy. 2021b. Neural Language Models for Nineteenth-Century English (dataset; language model zoo)
 
 Huang, S., & Siddarth, D. (2023, February 6). Generative AI and the Digital Commons. Working paper. Collective Intelligence Project. https://cip.org/research/generative-ai-digital-common
 
