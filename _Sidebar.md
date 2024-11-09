@@ -2,6 +2,8 @@
 
 [Batch processing of raw HTR for clean up and summarization](https://github.com/Addaci/marinelives-collaboratory/wiki/Batch-processing-of-raw-HTR-for-clean-up-and-summarization)
 
+[Bibliography](https://github.com/Addaci/marinelives-collaboratory/wiki/General-Bibliography:-Machine-learning-and-Historical-Research)
+
 [Glossary](https://github.com/Addaci/marinelives-collaboratory/wiki/Glossary)
 
 [MarineLives and machine transcription](https://github.com/Addaci/marinelives-collaboratory/wiki/MarineLives--and-machine-transcription)
