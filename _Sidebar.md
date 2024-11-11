@@ -1,5 +1,7 @@
 [Home page](https://github.com/Addaci/marinelives-collaboratory/wiki)
 
+[AI assistants and agents. Nov 19, 2024 talk](https://github.com/Addaci/marinelives-collaboratory/wiki/AI-assistants-and-agents:-A-New-Skill-Set-for-Historians%3F)
+
 [Batch processing of raw HTR for clean up and summarization](https://github.com/Addaci/marinelives-collaboratory/wiki/Batch-processing-of-raw-HTR-for-clean-up-and-summarization)
 
 [Bibliography](https://github.com/Addaci/marinelives-collaboratory/wiki/General-Bibliography:-Machine-learning-and-Historical-Research)
