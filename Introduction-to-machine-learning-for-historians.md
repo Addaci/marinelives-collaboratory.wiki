@@ -14,7 +14,7 @@ TABLE OF CONTENTS
 **C. Documents and metadata**
 1. Document characteristics
 1. Metadata
-1. Linked data
+1. Linked open data
 
 **D. Academic research process**
 1. Academic research tasks
