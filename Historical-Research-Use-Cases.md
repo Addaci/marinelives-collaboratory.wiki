@@ -16,4 +16,4 @@ To get the ball rolling, here are some possible use cases, all of which we have 
 
 > Creation of tailored LLM research assistants
 
-> Devising and running an assistant supported history simulation
+> Devising and running an assistant or agent supported history simulation
