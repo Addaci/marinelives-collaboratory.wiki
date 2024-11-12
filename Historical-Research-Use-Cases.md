@@ -2,7 +2,7 @@
 
 We encourage participating doctoral students to share their ideas for use cases and we will do our best to structure a one hour session around one or more of these student contributed ideas.
 
-To get the ball rolling, here are some possible use cases, all of which we have found useful within the context of analyzing, linking, interrogating and communicating English High Court of Admiralty legal depositions from the C16th and C17th.
+To get the ball rolling, here are some possible use cases, all of which we have found useful within the context of analyzing, linking, interrogating and communicating English High Court of Admiralty legal depositions from the C16th and C17th, **but can be applied to any dataset and any period.**
 
 > Creation of a personal doctoral research archive powered by a vectorbase
 
