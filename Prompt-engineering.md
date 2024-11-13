@@ -24,9 +24,7 @@
 
 ----
 
-### **Prompt engineering**
-
-**[Anthropic's Prompt Engineering Guide](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview)**
+### **[Anthropic prompt engineering guide]((https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview))**
 
 [Prompt generator](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/prompt-generator)
 
@@ -45,6 +43,72 @@
 [Chain complex prompts](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/chain-prompts)
 
 [Long context tips](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/long-context-tips)
+
+----
+
+### **[Anthropic's google sheets prompt engineering course](https://docs.google.com/spreadsheets/d/19jzLgRruG9kjUQNKtCg1ZjdD6l6weA6qRXG5zLIAhC8/edit?gid=150872633#gid=150872633)**
+
+Anthropic recommends this course as more user friendly than the GitHub version. The tutorial uses Anthropic's smallest, fastest, and cheapest model, Claude 3 Haiku.
+
+This course requires an Anthropic API key. Colin Greenstreet will provide an API key to marinelives-ai-and-history-collaboratory participants.
+
+
+
+**Beginner**
+
+Chapter 1: Basic Prompt Structure
+
+Chapter 2: Being Clear and Direct
+
+Chapter 3: Assigning Roles
+
+**Intermediate**
+
+Chapter 4: Separating Data from Instructions
+
+Chapter 5: Formatting Output & Speaking for Claude
+
+Chapter 6: Precognition (Thinking Step by Step)
+
+Chapter 7: Using Examples
+
+**Advanced**
+
+Chapter 8: Avoiding Hallucinations
+
+Chapter 9: Building Complex Prompts (Industry Use Cases)
+
+| Complex Prompts from Scratch - Chatbot
+
+| Complex Prompts for Legal Services
+
+| Exercise: Complex Prompts for Financial Services
+
+| Exercise: Complex Prompts for Coding
+
+| Congratulations & Next Steps
+
+**Appendix: Beyond Standard Prompting**
+
+| Chaining Prompts
+
+| Tool Use
+
+| Search & Retrieval
+
+----
+
+### **[Anthropic GitHub course on prompt engineering](https://github.com/anthropics/prompt-eng-interactive-tutorial?tab=readme-ov-file)**
+
+----
+
+
+
+
+
+
+
+
 
 
 
