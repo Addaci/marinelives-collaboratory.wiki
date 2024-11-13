@@ -6,6 +6,8 @@
 
 [Bibliography](https://github.com/Addaci/marinelives-collaboratory/wiki/General-Bibliography:-Machine-learning-and-Historical-Research)
 
+[Collaboratory members](https://github.com/Addaci/marinelives-collaboratory/wiki/Collaboratory-members)
+
 [Glossary](https://github.com/Addaci/marinelives-collaboratory/wiki/Glossary)
 
 [Introduction to Machine Learning for Historians](https://github.com/Addaci/marinelives-collaboratory/wiki/Introduction-to-machine-learning-for-historians)
