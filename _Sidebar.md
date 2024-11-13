@@ -15,3 +15,5 @@
 [MarineLives and machine transcription](https://github.com/Addaci/marinelives-collaboratory/wiki/MarineLives--and-machine-transcription)
 
 [New Skill Set for Historians? July 19, 2024 talk](https://github.com/Addaci/marinelives-collaboratory/wiki/A-New-Skill-Set-for-Historians%3F)
+
+[Prompt engineering](https://github.com/Addaci/marinelives-collaboratory/wiki/Prompt-engineering)
