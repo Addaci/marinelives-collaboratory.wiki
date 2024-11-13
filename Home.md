@@ -1,4 +1,4 @@
-**Welcome to the marinelives-collaboratory wiki!**
+**Welcome to the marinelives-ai-and-history-collaboratory wiki!**
 
 The goals of the collaboratory are to
 
