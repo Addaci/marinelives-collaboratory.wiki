@@ -178,6 +178,8 @@
 
 **Vectors:** Mathematical representations of data items as points in a multi-dimensional space. Vectors are used in machine learning to represent and compare data based on similarity. Sentence and paragraph embeddings are types of vectors used to represent text in the collaboratory's Pinecone vectorbase. The collaboratory has sessions dedicated to "Vectorbases" and "Semantic similarity." 
 
+**Vision-Language-Action models (VLA):** Pre-trained models with large-scale robot data to integrate visual perception, language understanding, and action-based decision making to guide robots in various tasks.
+
 ------------
 
 **Weights and Biases:**  Parameters within a neural network that determine how strongly different inputs influence the output. Weights and biases are adjusted during the training process to optimize the model's performance. While the sources don't explicitly discuss weights and biases, they are fundamental components of neural networks and LLMs.
