@@ -12,6 +12,8 @@
 
 [Curriculum](https://github.com/Addaci/marinelives-collaboratory/wiki/Curriculum)
 
+[Early Modern English Language Models](https://github.com/Addaci/marinelives-collaboratory/wiki/Early-Modern-English-Language-Models-%5BEMELM%5D)
+
 [Glossary](https://github.com/Addaci/marinelives-collaboratory/wiki/Glossary)
 
 [History prompt library](https://github.com/Addaci/marinelives-collaboratory/wiki/History-prompt-library)
