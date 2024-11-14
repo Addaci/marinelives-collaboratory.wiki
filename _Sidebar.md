@@ -8,6 +8,8 @@
 
 [Collaboratory members](https://github.com/Addaci/marinelives-collaboratory/wiki/Collaboratory-members)
 
+[Curriculum](https://github.com/Addaci/marinelives-collaboratory/wiki/Curriculum)
+
 [Glossary](https://github.com/Addaci/marinelives-collaboratory/wiki/Glossary)
 
 [Introduction to Machine Learning for Historians](https://github.com/Addaci/marinelives-collaboratory/wiki/Introduction-to-machine-learning-for-historians)
