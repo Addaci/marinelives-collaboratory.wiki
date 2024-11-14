@@ -190,7 +190,7 @@
 
 ----
 
-### Translate
+### `Translate`
 
 *Synonyms:* 
 
