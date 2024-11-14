@@ -1,6 +1,6 @@
 ### Proposed topics for November and December 2024:
 
-**Tuesday, November 26th 2024:** Prompt engineering
+**Tuesday, November 26th 2024:** [Prompt engineering](https://github.com/Addaci/marinelives-collaboratory/wiki/Prompt-engineering)
 
 **Tuesday, December 3rd 2024:** Summarization
 
