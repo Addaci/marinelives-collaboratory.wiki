@@ -49,6 +49,17 @@
 
 ----
 
+### Interrogate
+
+**Use case:**
+* AInterrogate the National Archives API
+
+**Prompt models:**
+
+[PLACE HOLDER]
+
+----
+
 ### Map
 
 **Use case:**
@@ -64,6 +75,28 @@
 
 **Use case:**
 * Modernize Early Modern English transcription
+
+**Prompt models:**
+
+[PLACE HOLDER]
+
+----
+
+### Role play
+
+**Use case:**
+* You are a experT [FILL THE BLANK]
+
+**Prompt models:**
+
+[PLACE HOLDER]
+
+----
+
+### Structure
+
+**Use case:**
+* Structure a prosopography
 
 **Prompt models:**
 
