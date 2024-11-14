@@ -26,15 +26,21 @@
 
 ### Useful prompt types for historical research
 
-* **Chrononology:**
+* **Analyze**
 
 * **Expand**
 
 * **Modernize**
 
-* **Named entity extraction:**
+* **Extract**
 
-* **Summarization:**
+* **Geotag**
+
+* **Map**
+
+* **Modernize**
+
+* **Summarize**
 
 ----
 
