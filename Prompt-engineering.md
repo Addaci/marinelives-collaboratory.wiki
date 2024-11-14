@@ -47,6 +47,10 @@
 
 * **Analyze**
 
+* **Categorize**
+
+* **Contextualize**
+
 * **Expand**
 
 * **Extract**
@@ -55,15 +59,21 @@
 
 * **Interrogate**
 
+* **Link**
+
 * **Map**
 
 * **Modernize**
 
 * **Role play**
 
+* **Simplify**
+
 * **Structure**
 
 * **Summarize**
+
+* **Translate**
 
 ----
 
