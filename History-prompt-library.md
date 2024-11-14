@@ -4,17 +4,59 @@
 
 ----
 
-### Chrononology
+### Analyze
 
 **Use case:**
-* Construct chronology from events in text
+* Analyze the arguments in this primary source
+
+**Prompt models:**
+
+[PLACE HOLDER]
 
 ----
 
-### Expansion
+### Expand
 
 **Use case:**
 * Expand English and Latin abbreviations and contractions
+
+**Prompt models:**
+
+[PLACE HOLDER]
+
+----
+
+### Extract
+
+**Use case:**
+* Extract named entities from text
+* Extract events and organize chronologically
+
+**Prompt models:**
+
+[PLACE HOLDER]
+
+----
+
+### Geotag
+
+**Use case:**
+* Geotag these data
+
+**Prompt models:**
+
+[PLACE HOLDER]
+
+----
+
+### Map
+
+**Use case:**
+* Map these data 
+
+**Prompt models:**
+
+[PLACE HOLDER]
 
 ----
 
@@ -23,20 +65,21 @@
 **Use case:**
 * Modernize Early Modern English transcription
 
-----
+**Prompt models:**
 
-### Named entity extraction
-
-**Use case:**
-* Extract named entities from text
+[PLACE HOLDER]
 
 ----
 
-### Summarization
+### Summarize
 
 **Use case:**
 * Summarize journal article
 * Summarize transcription text
+
+**Prompt models:**
+
+[PLACE HOLDER]
 
 ----
 
