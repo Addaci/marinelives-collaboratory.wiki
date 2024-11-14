@@ -49,7 +49,7 @@
 
 **Use case:**
 * Extract named entities from this printed text
-* Extract events and organize chronologically
+* Extract events from these diverse datasets and organize them chronologically
 
 **Prompt models:**
 
@@ -98,7 +98,7 @@
 
 ### `Modernize`
 
-*Synonyms:*
+*Synonyms:* 
 
 **Use case:**
 * Modernize this Early Modern English transcription
@@ -111,10 +111,11 @@
 
 ### `Role play`
 
-*Synonyms:* systems prompt
+*Synonyms:* `systems prompt`
 
 **Use case:**
-* You are a expert [FILL THE BLANK]
+* You are a expert palaeographer
+* You are an expert digital archivist
 
 **Prompt models:**
 
@@ -122,9 +123,21 @@
 
 ----
 
+### `Simplify`
+
+*Synonyms:* `cut` `prune` `reduce`
+
+**Use case:**
+* Simplify the arguments in this article
+
+**Prompt models:**
+
+
+----
+
 ### `Structure`
 
-*Synonyms:* `list`; `order`
+*Synonyms:* `list`; `order`; `organize`
 
 **Use case:**
 * Structure a prosopography
@@ -140,8 +153,8 @@
 *Synonyms:* `abstract`; `digest`
 
 **Use case:**
-* Summarize journal article
-* Summarize transcription text
+* Summarize this journal article
+* Summarize this transcription text
 
 **Prompt models:**
 
@@ -155,4 +168,6 @@
 
 **Use case:**
 * Translate this BlueSky post into Portuguese
+* Translate this Spanish article into French
+* Translate this Primum Decretum into English
 
