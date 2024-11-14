@@ -12,6 +12,8 @@
 
 [Glossary](https://github.com/Addaci/marinelives-collaboratory/wiki/Glossary)
 
+[History prompt library](https://github.com/Addaci/marinelives-collaboratory/wiki/History-prompt-library)
+
 [Introduction to Machine Learning for Historians](https://github.com/Addaci/marinelives-collaboratory/wiki/Introduction-to-machine-learning-for-historians)
 
 [MarineLives and machine transcription](https://github.com/Addaci/marinelives-collaboratory/wiki/MarineLives--and-machine-transcription)
