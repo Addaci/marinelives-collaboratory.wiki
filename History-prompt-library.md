@@ -1,10 +1,12 @@
 ### Prompt library organized by type of prompts
 
-### `Analyze` `Categorize` `Expand` `Extract` `Geotag` `Interrogate` `Map` `Modernize` `Role play` `Structure` `Summarize`
+### `Analyze` `Categorize` `Expand` `Extract` `Geotag` `Interrogate` `Map` `Modernize` `Role play` `Structure` `Summarize` `Translate`
 
 ----
 
 ### `Analyze`
+
+*Synonyms:*
 
 **Use case:**
 * Analyze the arguments in this primary source
@@ -17,8 +19,10 @@
 
 ### `Categorize`
 
+*Synonyms:* group
+
 **Use case:**
-* Analyze the arguments in this primary source
+* Categorize the types of argument made in the pamphlet
 
 **Prompt models:**
 
@@ -28,8 +32,10 @@
 
 ### `Expand`
 
+*Synonyms:* develop; extend
+
 **Use case:**
-* Expand English and Latin abbreviations and contractions
+* Expand English and Latin abbreviations and contractions in this transcription
 
 **Prompt models:**
 
@@ -39,8 +45,10 @@
 
 ### `Extract`
 
+*Synonyms:*
+
 **Use case:**
-* Extract named entities from text
+* Extract named entities from this printed text
 * Extract events and organize chronologically
 
 **Prompt models:**
@@ -51,8 +59,10 @@
 
 ### `Geotag`
 
+*Synonyms:*
+
 **Use case:**
-* Geotag these data
+* Geotag these metadata
 
 **Prompt models:**
 
@@ -62,8 +72,10 @@
 
 ### `Interrogate`
 
+*Synonyms:*
+
 **Use case:**
-* AInterrogate the National Archives API
+* Interrogate the National Archives API
 
 **Prompt models:**
 
@@ -73,8 +85,10 @@
 
 ### `Map`
 
+*Synonyms:*
+
 **Use case:**
-* Map these data 
+* Map these geotagged data on a basemap
 
 **Prompt models:**
 
@@ -84,8 +98,10 @@
 
 ### `Modernize`
 
+*Synonyms:*
+
 **Use case:**
-* Modernize Early Modern English transcription
+* Modernize this Early Modern English transcription
 
 **Prompt models:**
 
@@ -95,8 +111,10 @@
 
 ### `Role play`
 
+*Synonyms:* systems prompt
+
 **Use case:**
-* You are a experT [FILL THE BLANK]
+* You are a expert [FILL THE BLANK]
 
 **Prompt models:**
 
@@ -130,4 +148,11 @@
 [PLACE HOLDER]
 
 ----
+
+### Translate
+
+*Synonyms:* 
+
+**Use case:**
+* Translate this BlueSky post into Portuguese
 
