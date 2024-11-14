@@ -63,7 +63,7 @@
 *Synonyms:*
 
 **Use case:**
-* Extract named entities from this printed text
+* Extract [named entities](https://en.wikipedia.org/wiki/Named-entity_recognition) from this printed text
 * Extract events from these diverse datasets and organize them chronologically
 
 **Prompt models:**
@@ -77,7 +77,8 @@
 *Synonyms:*
 
 **Use case:**
-* Geotag these metadata
+* [Geotag](https://en.wikipedia.org/wiki/Geotagging) these [metadata](https://en.wikipedia.org/wiki/Metadata)
+* Geotag these place names
 
 **Prompt models:**
 
@@ -90,7 +91,7 @@
 *Synonyms:*
 
 **Use case:**
-* Interrogate the National Archives API
+* Interrogate the [National Archives API](https://www.nationalarchives.gov.uk/help/discovery-for-developers-about-the-application-programming-interface-api/)
 
 **Prompt models:**
 
@@ -103,7 +104,7 @@
 *Synonyms:* connect
 
 **Use case:**
-* Link these entities in a knowledge graph
+* Link these entities in a [knowledge graph](https://en.wikipedia.org/wiki/Knowledge_graph)
 
 **Prompt models:**
 
@@ -144,6 +145,7 @@
 **Use case:**
 * You are a expert palaeographer
 * You are an expert digital archivist
+* You are an indigenous speaker of [Lakhota](https://en.wikipedia.org/wiki/Lakota_language)
 
 **Prompt models:**
 
@@ -168,7 +170,7 @@
 *Synonyms:* `list`; `order`; `organize`
 
 **Use case:**
-* Structure a prosopography
+* Structure a [prosopography](https://en.wikipedia.org/wiki/Prosopography)
 
 **Prompt models:**
 
@@ -181,6 +183,7 @@
 *Synonyms:* `abstract`; `digest`
 
 **Use case:**
+* Summarize this deposition
 * Summarize this journal article
 * Summarize this transcription text
 
@@ -197,5 +200,5 @@
 **Use case:**
 * Translate this BlueSky post into Portuguese
 * Translate this Spanish article into French
-* Translate this Primum Decretum into English
+* Translate this [Primum Decretum](https://www.lsd.law/define/primum-decretum) into English
 
