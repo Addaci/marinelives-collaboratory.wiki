@@ -24,6 +24,25 @@
 
 ----
 
+### Use case: Narrative summarization of English High Court of Admiralty depositions from the 1620s: Barbary piracy
+
+[Colin Greenstreet](https://marinelives.academia.edu/ColinGreenstreet), co-founder of MarineLives and convenor of the ai-and-history-collaboratory, is working with a third year undergraduate at the University of York, [Abi Cunningham](https://www.linkedin.com/in/abi-cunningham-1b4481273/?originalSubdomain=uk). Abi approached MarineLives a week ago to volunteer to assist with machine transcription. In one week, Abi has gone from no prior experience of machine transcription and LLM-based summarization, to writing and improving [this prompt](XXXX) to generate on topic narrative summarization of English High Court of Admiralty deppositions.
+
+**So here is our challenge to collaboratory members in preparation for our first session of the collaboratory on Tuesday, November 26th, 2024:**
+
+* Take a primary manuscript source you are working with
+
+* Run it through a machine transcription service (like Transkribus, or Tesseract). If you don't have a Transkribus account, get in touch with Colin Greenstreet and you can load your document into his Transkribus account, and we will upload the manuscript images and run it together with a suitable model
+
+* Then, chose a fronier model of your choice - GPT-4o, Gemini, Claude Sonnet 3.5, or another like provide like Meta or Mistral
+
+* Write a prompt to summarize your document, or parts of your document
+
+* Play with your prompt. Try to improve it. Tinker with it.
+
+* Then bring your experience (and the full text of the prompt and its output) to our first session
+----
+
 ### Useful prompt types for historical research
 
 * **Analyze**
