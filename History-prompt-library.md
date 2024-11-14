@@ -1,10 +1,21 @@
 ### Prompt library organized by type of prompts
 
-[Alphabetical]
+### `Analyze` `Categorize` `Expand` `Extract` `Geotag` `Interrogate` `Map` `Modernize` `Role play` `Structure` `Summarize`
 
 ----
 
 ### `Analyze`
+
+**Use case:**
+* Analyze the arguments in this primary source
+
+**Prompt models:**
+
+[PLACE HOLDER]
+
+----
+
+### `Categorize`
 
 **Use case:**
 * Analyze the arguments in this primary source
@@ -94,6 +105,8 @@
 ----
 
 ### `Structure`
+
+*Synonyms:* `list`; `order`
 
 **Use case:**
 * Structure a prosopography
