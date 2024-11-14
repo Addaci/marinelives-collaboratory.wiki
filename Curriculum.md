@@ -10,9 +10,9 @@
 
 ### Proposed topics for January 2025:
 
-**Tuesday, January 7th 2025:** Working with Colab
+**Tuesday, January 7th 2025:** Working with [Colab](https://colab.research.google.com/)
 
-**Tuesday, January 14th 2025:** Vectorbases (1): NotebookLM
+**Tuesday, January 14th 2025:** Vectorbases (1): [NotebookLM](https://notebooklm.google/)
 
 **Tuesday, January 21st 2025:** Vectorbases (2): Tokenization and embeddings
 
