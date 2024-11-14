@@ -313,30 +313,10 @@ The deposition is given in a formal, legal tone, typical of court documents of t
 
 `</narrative_summary>`
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-NOTES
+### NOTES
 
 Problems with raw HTR: Raw HTR contains mistakes including name spellings, dates, locations and ‘Turcke’. Solution: Check manually (easier when there are multiple witness statements in deposition to cross-reference details); use ChatGPT-4o to generate potential names which fit the early modern context. 
 E.g., Spelling of ‘Al Rice’ varies across three witness statements. Put the most likely variation ‘Ricco Alla’ into ChatGPT-4o: 
-
 
 Claude modernisation = lost meaning: In v1, Claude modernised Dunkish to Danish. Solution: Add list of controlled vocabulary that Claude can not modernise.
 E.g., <controlled-vocabulary>
@@ -350,7 +330,6 @@ Turckisk
 Turkish
 Etc.
 </controlled vocabulary>
-
 
 Narrative summary not very detailed: In v1, Claude provided a very concise summary. Solution: Asked specifically for a comprehensive summary. 
 Narrative summary sometimes missed object of historical enquiry: In v1, the summary did not always include references to piracy (if it was a small aspect of a long witness statement). Solution: Asked Claude to identify how pirates, particularly Turkish, are involved in the deposition. 
