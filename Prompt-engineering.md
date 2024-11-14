@@ -69,9 +69,7 @@
 
 ### History prompt library
 
-[History prompt library](XX)
-
-[PLACEHOLDER]
+[History prompt library](https://github.com/Addaci/marinelives-collaboratory/wiki/History-prompt-library)
 
 ----
 
