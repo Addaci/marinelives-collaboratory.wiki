@@ -12,7 +12,7 @@
 
 ### **Diction, syntax, style, and rhetoric**
 
-* Prompts are essentially instructions: Just like any form of communication, the way you construct a prompt influences how it's received and interpreted. Clear, concise, and well-structured prompts lead to better results from the AI.
+* **Prompts are essentially instructions:** Just like any form of communication, the way you construct a prompt influences how it's received and interpreted. Clear, concise, and well-structured prompts lead to better results from the AI.
 
 * **Diction matters:** The specific words you choose in a prompt can significantly impact the AI's response. For example, asking the AI to "describe" an event will yield a different result than asking it to "analyze" or "evaluate" it.  Historians are trained to be sensitive to the nuances of language, and this skill is crucial in prompt engineering.
 
@@ -26,21 +26,21 @@
 
 ### Use case: Narrative summarization of English High Court of Admiralty depositions from the 1620s: Barbary piracy
 
-[Colin Greenstreet](https://marinelives.academia.edu/ColinGreenstreet), co-founder of MarineLives and convenor of the ai-and-history-collaboratory, is working with a third year undergraduate at the University of York, [Abi Cunningham](https://www.linkedin.com/in/abi-cunningham-1b4481273/?originalSubdomain=uk). Abi approached MarineLives a week ago to volunteer to assist with machine transcription. In one week, Abi has gone from no prior experience of machine transcription and LLM-based summarization, to writing and improving [this prompt](https://github.com/Addaci/marinelives-collaboratory/wiki/Barbary-pirate-narrative-summarization-prompt) to generate on topic narrative summarization of English High Court of Admiralty deppositions.
+[Colin Greenstreet](https://marinelives.academia.edu/ColinGreenstreet), co-founder of MarineLives and convenor of the ai-and-history-collaboratory, is working with a third year undergraduate at the University of York, [Abi Cunningham](https://www.linkedin.com/in/abi-cunningham-1b4481273/?originalSubdomain=uk). Abi approached MarineLives a week ago to volunteer to assist with machine transcription. In one week, Abi has gone from no prior experience of machine transcription and LLM-based summarization, to writing and improving [this prompt](https://github.com/Addaci/marinelives-collaboratory/wiki/Barbary-pirate-narrative-summarization-prompt) to generate on topic narrative summarization of English High Court of Admiralty depositions.
 
-**So here is our challenge to collaboratory members in preparation for our first session of the collaboratory on Tuesday, November 26th, 2024:**
+**So here is our challenge to collaboratory members in preparation for our first session of the collaboratory on [Tuesday, November 26th, 2024:](https://github.com/Addaci/marinelives-collaboratory)**
 
-* Take a primary manuscript source you are working with
+* Take a primary manuscript source you are working with.
 
-* Run it through a machine transcription service (like Transkribus, or Tesseract). If you don't have a Transkribus account, get in touch with Colin Greenstreet and you can load your document into his Transkribus account, and we will upload the manuscript images and run it together with a suitable model
+* Run it through a machine transcription service (like Transkribus, or Tesseract). If you don't have a Transkribus account, get in touch with Colin Greenstreet and you can load your document into his Transkribus account, and we will upload the manuscript images and run it together with a suitable model.
 
-* Then, chose a frontier model of your choice - GPT-4o, Gemini, Claude Sonnet 3.5, or another like provide like Meta or Mistral
+* Then, chose a frontier model of your choice - [GPT-4o](https://openai.com/), [Gemini](https://gemini.google/advanced/?hl=en), [Claude Sonnet 3.5](https://www.anthropic.com/claude/sonnet), or another like provide like [Meta](https://www.llama.com/) or [Mistral](https://mistral.ai/).
 
-* Write a prompt to summarize your document, or parts of your document
+* Write a prompt to summarize your document, or parts of your document.
 
 * Play with your prompt. Try to improve it. Tinker with it.
 
-* Then bring your experience (and the full text of the prompt and its output) to our first session
+* Then bring your experience (and the full text of the prompt and its output) to our first session.
 ----
 
 ### Useful prompt types for historical research
