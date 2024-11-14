@@ -4,7 +4,7 @@
 
 ----
 
-### Analyze
+### `Analyze`
 
 **Use case:**
 * Analyze the arguments in this primary source
@@ -15,7 +15,7 @@
 
 ----
 
-### Expand
+### `Expand`
 
 **Use case:**
 * Expand English and Latin abbreviations and contractions
@@ -26,7 +26,7 @@
 
 ----
 
-### Extract
+### `Extract`
 
 **Use case:**
 * Extract named entities from text
@@ -38,7 +38,7 @@
 
 ----
 
-### Geotag
+### `Geotag`
 
 **Use case:**
 * Geotag these data
@@ -49,7 +49,7 @@
 
 ----
 
-### Interrogate
+### `Interrogate`
 
 **Use case:**
 * AInterrogate the National Archives API
@@ -60,7 +60,7 @@
 
 ----
 
-### Map
+### `Map`
 
 **Use case:**
 * Map these data 
@@ -71,7 +71,7 @@
 
 ----
 
-### Modernize
+### `Modernize`
 
 **Use case:**
 * Modernize Early Modern English transcription
@@ -82,7 +82,7 @@
 
 ----
 
-### Role play
+### `Role play`
 
 **Use case:**
 * You are a experT [FILL THE BLANK]
@@ -93,7 +93,7 @@
 
 ----
 
-### Structure
+### `Structure`
 
 **Use case:**
 * Structure a prosopography
@@ -104,7 +104,9 @@
 
 ----
 
-### Summarize
+### `Summarize`
+
+*Synonyms:* `abstract`; `digest`
 
 **Use case:**
 * Summarize journal article
