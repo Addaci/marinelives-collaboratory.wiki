@@ -38,7 +38,7 @@
 
 * Write a prompt to summarize your document, or parts of your document.
 
-* Play with your prompt. Try to improve it. Tinker with it.
+* <ins>Play with your prompt. Try to improve it. Tinker with it.</ins>
 
 * Then bring your experience (and the full text of the prompt and its output) to our first session.
 ----
