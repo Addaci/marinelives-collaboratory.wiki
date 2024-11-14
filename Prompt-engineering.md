@@ -34,11 +34,17 @@
 
 * **Geotag**
 
+* **Interrogate**
+
 * **Map**
 
 * **Modernize**
 
+* **Structure**
+
 * **Summarize**
+
+* **Role play**
 
 ----
 
