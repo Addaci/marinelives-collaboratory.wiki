@@ -1,12 +1,12 @@
 ### **Typology of prompts**
 
-* Information Retrieval Prompts: To extract specific information such as dates, names, places, core concepts
+* **Information Retrieval Prompts:** To extract specific information such as dates, names, places, core concepts
 
-* Text Generation Prompts: To create abstracts, analyses, narratives, summaries, reports
+* **Text Generation Prompts:** To create abstracts, analyses, narratives, summaries, reports
 
-* Code Generation Prompts: To generate code for tasks like data analysis, data linkage, or data visualization.
+* **Code Generation Prompts:** To generate code for tasks like data analysis, data linkage, or data visualization.
 
-* Reasoning Prompts: To interrogate and reason about connectivity, causality, sequencing
+* **Reasoning Prompts:** To interrogate and reason about connectivity, causality, sequencing
 
 ----
 
@@ -14,13 +14,35 @@
 
 * Prompts are essentially instructions: Just like any form of communication, the way you construct a prompt influences how it's received and interpreted. Clear, concise, and well-structured prompts lead to better results from the AI.
 
-* Diction matters: The specific words you choose in a prompt can significantly impact the AI's response. For example, asking the AI to "describe" an event will yield a different result than asking it to "analyze" or "evaluate" it.  Historians are trained to be sensitive to the nuances of language, and this skill is crucial in prompt engineering.
+* **Diction matters:** The specific words you choose in a prompt can significantly impact the AI's response. For example, asking the AI to "describe" an event will yield a different result than asking it to "analyze" or "evaluate" it.  Historians are trained to be sensitive to the nuances of language, and this skill is crucial in prompt engineering.
 
-* Syntax shapes the response: The grammatical structure of your prompt guides the AI's understanding. Using complete sentences, proper punctuation, and clear phrasing helps the AI grasp the intended meaning and generate a more coherent and relevant response.
+* **Syntax shapes the response:** The grammatical structure of your prompt guides the AI's understanding. Using complete sentences, proper punctuation, and clear phrasing helps the AI grasp the intended meaning and generate a more coherent and relevant response.
 
-* Style influences the output:  Just as there are different styles of historical writing, there are different styles of prompting. A formal and precise prompt might be appropriate for factual information retrieval, while a more creative and open-ended prompt might be better for generating imaginative narratives.
+* **Style influences the output:**  Just as there are different styles of historical writing, there are different styles of prompting. A formal and precise prompt might be appropriate for factual information retrieval, while a more creative and open-ended prompt might be better for generating imaginative narratives.
 
-* Rhetoric adds layers of meaning:  Rhetorical devices like metaphors, analogies, and rhetorical questions can be used in prompts to guide the AI's reasoning and elicit more nuanced responses.
+* **Rhetoric adds layers of meaning:**  Rhetorical devices like metaphors, analogies, and rhetorical questions can be used in prompts to guide the AI's reasoning and elicit more nuanced responses.
+
+----
+
+### Useful prompt types for historical research
+
+* **Chrononology:**
+
+* **Expand**
+
+* **Modernize**
+
+* **Named entity extraction:**
+
+* **Summarization:**
+
+----
+
+### History prompt library
+
+[History prompt library](XX)
+
+[PLACEHOLDER]
 
 ----
 
