@@ -34,7 +34,7 @@
 
 * Run it through a machine transcription service (like Transkribus, or Tesseract). If you don't have a Transkribus account, get in touch with Colin Greenstreet and you can load your document into his Transkribus account, and we will upload the manuscript images and run it together with a suitable model
 
-* Then, chose a fronier model of your choice - GPT-4o, Gemini, Claude Sonnet 3.5, or another like provide like Meta or Mistral
+* Then, chose a frontier model of your choice - GPT-4o, Gemini, Claude Sonnet 3.5, or another like provide like Meta or Mistral
 
 * Write a prompt to summarize your document, or parts of your document
 
