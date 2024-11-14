@@ -3,6 +3,7 @@
 `37 words you need to know`
 
 ------------
+### **A**
 
 **Agent:**  An AI system that can interact with its environment, make decisions, and take actions to achieve a specific goal. Agents are often more autonomous and capable of complex decision-making than simple assistants.
 
@@ -18,9 +19,13 @@
 
 ------------
 
+### **B**
+
 **Batch processing:** Processing multiple data items (like pages of text) together as a group, as opposed to one by one. This is often more efficient for computational tasks.
 
 ------------
+
+### **C**
 
 **Chain-of-thought prompt:** A type of prompt that encourages a large language model to explain its reasoning process step-by-step. This can help to improve the transparency and accuracy of the model's output.
 
@@ -38,11 +43,15 @@
 
 ------------
 
+### **D**
+
 **Deposition:** A sworn statement made by a witness, often in writing, used as evidence in legal proceedings. In the context of the collaboratory, depositions from the English High Court of Admiralty are being used as source material for analysis with LLMs.
 
 **Digital object identifiers (DOIs):** Unique, persistent identifiers used to locate digital objects, such as journal articles, datasets, or images. DOIs help ensure that digital objects remain accessible even if their location on the internet changes.
 
 ------------
+
+### **E**
 
 **Embedding:** A mathematical representation of a data item, such as a word or sentence, as a vector in a high-dimensional space. Embeddings capture semantic relationships between words, allowing machines to understand the meaning of text.
 
@@ -50,9 +59,13 @@
 
 ------------
 
+### **F**
+
 **Fine-tuning:** Adapting a pre-trained large language model (LLM) to a specific task or domain by training it on additional data. Fine-tuning can significantly improve the performance of an LLM for a particular application.
 
 ------------
+
+### **G**
 
 **Gemini 1.5:** A large language model (LLM) developed by Google, known for its advanced capabilities in various language tasks
 
@@ -68,6 +81,8 @@
 
 ------------
 
+### **H**
+
 **Handwritten Text Recognition (HTR):** The use of computer algorithms to transcribe handwritten text into digital form. HTR is an essential step in making handwritten historical documents accessible for analysis with digital tools.
 
 **Historical Research Use Cases:** Specific ways in which LLMs and other digital tools can be applied to address historical research questions. The collaboratory focuses on developing and sharing practical use cases for LLMs in history.
@@ -76,13 +91,19 @@
 
 ------------
 
+### **I**
+
 **IIIF manifest:** A standardized description of a digital image, providing information about its structure, content, and metadata. IIIF manifests are used to facilitate the online presentation and interoperability of digital images, particularly important for cultural heritage institutions
 
 ------------
 
+### **K**
+
 **Knowledge Graph:** A structured representation of knowledge, consisting of entities (people, places, things) and the relationships between them. Knowledge graphs can be used to enhance search, provide context, and support reasoning about data.
 
 ------------
+
+### **L**
 
 **Llama Models:** A family of large language open source models (LLMs) developed by Meta.
 
@@ -93,6 +114,8 @@
 **Low Rank Adaptive Training (LoRA):**
 
 ------------
+
+### **M**
 
 **Machine learning (ML):** A type of artificial intelligence that allows computers to learn from data without being explicitly programmed. ML is the foundation for LLMs and other AI tools used in the collaboratory.
 
@@ -108,11 +131,15 @@
 
 **Multi-agent/multi-player historical simulations:** Interactive simulations that involve multiple actors (either human or AI) interacting within a historical setting. Greenstreet envisions using these simulations in graduate teaching to provide immersive learning experiences
 
-------------
+-------
+
+### **N**
 
 **Neural network:** A computational model inspired by the structure of the human brain, consisting of interconnected nodes (neurons) organized in layers. Neural networks are used in machine learning to learn patterns and relationships from data. Large Language Models are a type of neural network.
 
-------------
+------
+
+### **O**
 
 **Online Public Access Catalogue:**  An online database that allows users to search a library's catalog and find information about its holdings. OPACs are a standard feature of modern libraries, providing access to bibliographic information and often linking to digital resources.
 
@@ -121,6 +148,8 @@
 **OpenAI Models:** This refers to the various AI models developed by OpenAI, a leading artificial intelligence research company. OpenAI is known for creating a range of models, including the GPT series, DALL-E (image generation), and Codex (code generation). 
 
 ------------
+
+### **P**
 
 **Persistent uniform resource locators (PURLs):** A type of web address that provides a permanent and stable link to a digital resource, even if the resource's location changes. PURLs help ensure long-term access to digital materials. 
 
@@ -138,9 +167,13 @@
 
 ------------
 
+### **Q**
+
 **Question answering:** A task where a machine learning model is asked a question and must provide an answer based on its knowledge or understanding of a given text or dataset. 
 
 ------------
+
+### **R**
 
 **Raw HTR text:** The initial output of Handwritten Text Recognition software, which often contains errors and inconsistencies. This raw text needs to be cleaned and corrected before it can be used for analysis.
 
@@ -149,6 +182,8 @@
 **Retrieval Augmented Generation:**  A technique that combines the information retrieval capabilities of search engines with the generative capabilities of LLMs. It allows LLMs to access and process information from external sources, making their responses more comprehensive and accurate.
 
 ------------
+
+### **S**
 
 **Semantic search:** A type of search that goes beyond keyword matching, taking into account the meaning and context of words to retrieve more relevant results. Semantic search is particularly valuable for historical research as it can help to uncover connections and patterns that might be missed with traditional keyword searches.
 
@@ -164,6 +199,8 @@
 
 ------------
 
+### **T**
+
 **Text correction:** This involves identifying and rectifying errors in text, including spelling mistakes, grammatical inconsistencies, and OCR inaccuracies. 
 
 **Text extraction:** This refers to the process of identifying and isolating specific information from a larger body of text. Named entity extraction focuses on identifying and classifying named entities (people, organizations, locations, etc.) within text, enabling more structured analysis and retrieval of information. ummarization involves condensing larger texts into shorter versions that retain the essential information. This process is valuable for quickly grasping the key points of lengthy historical documents
@@ -174,9 +211,11 @@
 
 **Transkribus:** A platform for machine transcription of handwritten documents, used by MarineLives to transcribe historical depositions.
 
-**Traansfer training:**
+**Transfer training:**
 
 ------------
+
+### **V**
 
 **Vectorbase:** A database that stores and manages vector embeddings, which are mathematical representations of words, sentences, or other data items. Vectorbases are used for tasks such as semantic search, similarity comparisons, and recommendation systems. Pinecone and Google NotebookLM are examples of vectorbase platforms.
 
@@ -186,8 +225,12 @@
 
 ------------
 
+### **W**
+
 **Weights and Biases:**  Parameters within a neural network that determine how strongly different inputs influence the output. Weights and biases are adjusted during the training process to optimize the model's performance. While the sources don't explicitly discuss weights and biases, they are fundamental components of neural networks and LLMs.
 
 ------------
+
+### **Z**
 
 **Zephyr 7B β:** A fine-tuned version of the Mistral-7B-v0.1 large language model, explored by MarineLives for text correction and analysis.
