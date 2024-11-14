@@ -30,8 +30,6 @@
 
 * **Expand**
 
-* **Modernize**
-
 * **Extract**
 
 * **Geotag**
