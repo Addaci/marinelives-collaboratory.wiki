@@ -1,12 +1,12 @@
 ### Prompt library organized by type of prompts
 
-### `Analyze` `Categorize` `Expand` `Extract` `Geotag` `Interrogate` `Map` `Modernize` `Role play` `Structure` `Summarize` `Translate`
+### `Analyze` `Categorize` `Contextualize` `Expand` `Extract` `Geotag` `Interrogate` `Link` `Map` `Modernize` `Role play` `Structure` `Summarize` `Translate`
 
 ----
 
 ### `Analyze`
 
-*Synonyms:*
+*Synonyms:* examine
 
 **Use case:**
 * Analyze the arguments in this primary source
@@ -23,6 +23,21 @@
 
 **Use case:**
 * Categorize the types of argument made in the pamphlet
+
+**Prompt models:**
+
+[PLACE HOLDER]
+
+----
+
+### `Contextualize`
+
+*Synonyms:*
+
+**Use case:**
+* Contextualize this event
+* Contextualize this argument
+* Contextualize this document
 
 **Prompt models:**
 
@@ -76,6 +91,19 @@
 
 **Use case:**
 * Interrogate the National Archives API
+
+**Prompt models:**
+
+[PLACE HOLDER]
+
+----
+
+### `Link`
+
+*Synonyms:* connect
+
+**Use case:**
+* Link these entities in a knowledge graph
 
 **Prompt models:**
 
