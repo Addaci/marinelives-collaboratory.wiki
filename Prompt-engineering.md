@@ -26,7 +26,7 @@
 
 ### Use case: Narrative summarization of English High Court of Admiralty depositions from the 1620s: Barbary piracy
 
-[Colin Greenstreet](https://marinelives.academia.edu/ColinGreenstreet), co-founder of MarineLives and convenor of the ai-and-history-collaboratory, is working with a third year undergraduate at the University of York, [Abi Cunningham](https://www.linkedin.com/in/abi-cunningham-1b4481273/?originalSubdomain=uk). Abi approached MarineLives a week ago to volunteer to assist with machine transcription. In one week, Abi has gone from no prior experience of machine transcription and LLM-based summarization, to writing and improving [this prompt](XXXX) to generate on topic narrative summarization of English High Court of Admiralty deppositions.
+[Colin Greenstreet](https://marinelives.academia.edu/ColinGreenstreet), co-founder of MarineLives and convenor of the ai-and-history-collaboratory, is working with a third year undergraduate at the University of York, [Abi Cunningham](https://www.linkedin.com/in/abi-cunningham-1b4481273/?originalSubdomain=uk). Abi approached MarineLives a week ago to volunteer to assist with machine transcription. In one week, Abi has gone from no prior experience of machine transcription and LLM-based summarization, to writing and improving [this prompt](https://github.com/Addaci/marinelives-collaboratory/wiki/Barbary-pirate-narrative-summarization-prompt) to generate on topic narrative summarization of English High Court of Admiralty deppositions.
 
 **So here is our challenge to collaboratory members in preparation for our first session of the collaboratory on Tuesday, November 26th, 2024:**
 
