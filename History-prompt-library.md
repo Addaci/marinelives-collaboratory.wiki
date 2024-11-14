@@ -117,7 +117,7 @@
 *Synonyms:*
 
 **Use case:**
-* Map these geotagged data on a basemap
+* Map these geotagged data on a [basemap](https://wiki.openstreetmap.org/wiki/Basemap)
 
 **Prompt models:**
 
