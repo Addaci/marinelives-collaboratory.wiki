@@ -90,6 +90,8 @@
 
 **Large Language Model (LLM):**  A deep learning algorithm trained on vast amounts of text data, enabling it to understand and generate human-like language. LLMs like Claude Sonnet 3.5 and GPT-4 are central to the collaboratory's focus on using AI for historical research.
 
+**Low Rank Adaptive Training (LoRA):**
+
 ------------
 
 **Machine learning (ML):** A type of artificial intelligence that allows computers to learn from data without being explicitly programmed. ML is the foundation for LLMs and other AI tools used in the collaboratory.
@@ -171,6 +173,8 @@
 **Tokenization:** This refers to the process of breaking down a text into smaller units called tokens. These tokens can be words, characters, or subwords, depending on the application.  tokenization is a fundamental step in many natural language processing tasks, including machine translation, text summarization, and sentiment analysis. It allows AI models to process and understand the structure and meaning of text by breaking it down into manageable units.
 
 **Transkribus:** A platform for machine transcription of handwritten documents, used by MarineLives to transcribe historical depositions.
+
+**Traansfer training:**
 
 ------------
 
