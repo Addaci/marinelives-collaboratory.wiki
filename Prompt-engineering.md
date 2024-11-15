@@ -41,6 +41,24 @@
 * <ins>Play with your prompt. Try to improve it. Tinker with it.</ins>
 
 * Then bring your experience (and the full text of the prompt and its output) to our first session.
+
+----
+### Use case: Analytical ontological summarization
+
+Now take a look at a [complex nested prompt](https://github.com/Addaci/marinelives-collaboratory/wiki/Analytical-ontological-summarization-prompt) designed to create analytical ontological summaries, rather than narrative summaries
+
+* Try it out on some new inputs from the English High Court of Admiralty
+
+* You can access sample depositions from colume HCA 13/70 for English High Court of Admiralty [here](http://www.marinelives.org/wiki/HCA_13/70)
+
+* How does his analytical ontological prompt differ from Abi's narrative summarization prompt?
+
+* What techniques do the two prompts use?
+
+* Try asking a frontiier LLM (Claude, GPT-4, or Gemini) what techniques the two prompts use
+
+* Try asking the same LLMs how the prompts mght be improved
+
 ----
 
 ### Useful prompt types for historical research
