@@ -12,11 +12,13 @@ Over the next three weeks we will be adding content to our Introduction to Machi
 
 **[Curriculum](https://github.com/Addaci/marinelives-collaboratory/wiki/Curriculum)**
 
-**[General Bibliography: Machine learning and Historical Research](https://github.com/Addaci/marinelives-collaboratory/wiki/General-Bibliography:-Machine-learning-and-Historical-Research)**
+**[Bibliography](https://github.com/Addaci/marinelives-collaboratory/wiki/General-Bibliography:-Machine-learning-and-Historical-Research)**
 
 **[Historical Research Use Cases](https://github.com/Addaci/marinelives-collaboratory/wiki/Historical-Research-Use-Cases)**
 
 **[Introduction to Machine Learning for Historians](https://github.com/Addaci/marinelives-collaboratory/wiki/Introduction-to-machine-learning-for-historians)**
+
+**[Topic of our first Collaboratory session: Prompt Engineering](https://github.com/Addaci/marinelives-collaboratory/wiki/Prompt-engineering)**
 
 
 
