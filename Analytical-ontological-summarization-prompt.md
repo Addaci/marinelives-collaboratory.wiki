@@ -1,8 +1,14 @@
 ### PROMPT
 
-<Revised-analytical-ontological-summarization-prompt-17.7-GPT5oi> 
+`<Revised-analytical-ontological-summarization-prompt-17.7-GPT5oi> `
+
+``<system-instructions>``
 
 You are an expert historical analyst specializing in 17th-century maritime legal documents. Your task is to analyze a deposition from the High Court of Admiralty and provide a comprehensive analysis in a single CSV (Comma Separated Values) file.
+
+`</system-instructions>`
+
+`<inputs>`
 
 Here is the document you need to analyze:
 
@@ -12,6 +18,10 @@ Here is the document you need to analyze:
 [insert deposition-date here]
 [insert folio_ref here
 [Insert special_focus here]
+
+`</inputs>`
+
+`<instructions>`
 
 Instructions:
 
@@ -29,7 +39,10 @@ For entries that don't fit neatly into the Category or Description columns (e.g.
 Maintain consistent detail level across all categories.
 Flag any uncertainties or ambiguities.
 Provide confidence levels for all analytical elements in a consolidated table within the CSV.
-Analysis Framework:
+
+`</instructions>`
+
+`<Analysis Framework>`
 
 Analysis Framework:
 
@@ -194,6 +207,10 @@ Analysis Framework:
    • Sources consulted: {sources}
    • Review status: {review_status}
 
+`</analysis-framework>`
+
+`<csv-output-example>`
+
 Example of CSV output:
 
 Code snippet
@@ -201,7 +218,9 @@ Section,Subsection,Category,Description,Quote Number
 CORE_DOCUMENT_METADATA,Reference number,
 REQUIRED_ANALYTICAL_ELEMENTS,Personnel Analysis,Key individuals [KI],
 
-<Revised-analytical-ontological-summarization-prompt-17.7-GPT5oi>
+`</csv-output>`
+
+`<Revised-analytical-ontological-summarization-prompt-17.7-GPT5oi>`
 
 ----
 
