@@ -1,22 +1,22 @@
 ### Proposed topics for November and December 2024:
 
-**Tuesday, November 26th 2024:** [Prompt engineering](https://github.com/Addaci/marinelives-collaboratory/wiki/Prompt-engineering)
+** Tuesday, November 26th 2024: **[Prompt engineering](https://github.com/Addaci/marinelives-collaboratory/wiki/Prompt-engineering)**
 
-**Tuesday, December 3rd 2024:** Summarization
+** Tuesday, December 3rd 2024:  **[Summarization](https://github.com/Addaci/marinelives-collaboratory/wiki/Glossary#s)**
 
-**Tuesday, December 10th 2024:** Named entity extraction
+** Tuesday, December 10th 2024: **[Named entity extraction](https://github.com/Addaci/marinelives-collaboratory/wiki/Glossary#e)**
 
-**Tuesday, December 17th 2024:** Metadata creation
+** Tuesday, December 17th 2024: **Metadata creation**
 
 ### Proposed topics for January 2025:
 
-**Tuesday, January 7th 2025:** Working with [Colab](https://colab.research.google.com/)
+** Tueaday, January 7th 2025: **Working with [Colab](https://colab.research.google.com/)**
 
-**Tuesday, January 14th 2025:** Vectorbases (1): [NotebookLM](https://notebooklm.google/)
+** Tuesday, January 14th 2025: **[Vectorbases](https://github.com/Addaci/marinelives-collaboratory/wiki/Glossary#v) (1): [NotebookLM](https://notebooklm.google/)**
 
-**Tuesday, January 21st 2025:** Vectorbases (2): Tokenization and embeddings
+** Tuesday, January 21st 2025: **[Vectorbases](https://github.com/Addaci/marinelives-collaboratory/wiki/Glossary#v) (2): [Tokenization and embeddings](https://github.com/Addaci/marinelives-collaboratory/wiki/Glossary#t)**
 
-**Tuesday, January 28th 2025:** Vectorbases (3) Semantic similarity
+** Tuesday, January 28th 2025: **[Vectorbases](https://github.com/Addaci/marinelives-collaboratory/wiki/Glossary#v) (3) [Semantic similarity](https://github.com/Addaci/marinelives-collaboratory/wiki/Glossary#s)**
 
 ### Possible future topics: 
 
