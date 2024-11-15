@@ -43,9 +43,9 @@
 * Then bring your experience (and the full text of the prompt and its output) to our first session.
 
 ----
-### Use case: Analytical ontological summarization
+### **Use case: Analytical ontological summarization**
 
-Now take a look at a [complex nested prompt](https://github.com/Addaci/marinelives-collaboratory/wiki/Analytical-ontological-summarization-prompt) designed to create analytical ontological summaries, rather than narrative summaries
+Let's take a look at a [complex nested prompt](https://github.com/Addaci/marinelives-collaboratory/wiki/Analytical-ontological-summarization-prompt) designed to create analytical ontological summaries, rather than narrative summaries
 
 * Try it out on some new inputs from the English High Court of Admiralty
 
@@ -58,6 +58,33 @@ Now take a look at a [complex nested prompt](https://github.com/Addaci/marineliv
 * Try asking a frontiier LLM (Claude, GPT-4, or Gemini) what techniques the two prompts use
 
 * Try asking the same LLMs how the prompts mght be improved
+
+----
+### **Use case: Batch processing of raw HTR for clean up and summarization**
+
+Now let's look at a different type of prompt, which combines two tasks. Task one is the clean up of raw machine transcription (HTR). Task two: is the summarization of teh cleaned up raw machine transcription. Here is the prompt.
+
+Try pasting the prompt into a frontier LLM of your choice and asking it
+
+* What is this prompt designed to do?
+
+* How well does the prompt achieve its probable aims?
+
+* How doe the prompt approach batch processing?
+
+* Is there a maximum size to the bateches of input data which can be handled with one prompt?
+
+**Come to the first session of our collaboratory prepared to discuss your findings and your own views**
+
+----
+
+### History prompt library
+
+[History prompt library](https://github.com/Addaci/marinelives-collaboratory/wiki/History-prompt-library)
+
+**This link takes you to an `EMPTY PAGE` full of place holders by prompt type.**
+
+<ins>Our goal, as a collaboratory, is to fill this History Prompt Library with prompts for real live use cases each of us is working on. It is our collective contribution to the Commons.</ins>
 
 ----
 
@@ -92,12 +119,6 @@ Now take a look at a [complex nested prompt](https://github.com/Addaci/marineliv
 * **Summarize**
 
 * **Translate**
-
-----
-
-### History prompt library
-
-[History prompt library](https://github.com/Addaci/marinelives-collaboratory/wiki/History-prompt-library)
 
 ----
 
