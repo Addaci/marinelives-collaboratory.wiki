@@ -6,7 +6,7 @@ The goals of the collaboratory are to
 
 > Develop and document shared knowledge of large language models applied to historical research use cases
 
-> Build a community of doctoral students interested in large language model applications to historical research
+> Build a community of students and public historians interested in large language model applications to historical research
 
 Over the next three weeks we will be adding content to our Introduction to Machine Learning for Historians. You can see the Table of Contents and a General Bibliography in the accompanying wiki pages.
 
