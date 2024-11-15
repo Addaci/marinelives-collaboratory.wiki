@@ -94,6 +94,8 @@ Nockels, J., Gooding, P., Ames, S. et al. Understanding the application of handw
 
 Ozoani, E., Gerchick, M., & Mitchell, M. (2023). Model cards. Hugging Face. https://huggingface.co/blog/model-cards
 
+Porter, B., Machery, E. AI-generated poetry is indistinguishable from human-written poetry and is rated more favorably. Sci Rep 14, 26133 (2024). https://doi.org/10.1038/s41598-024-76900-1
+
 Post, Colin, and Alexandra Chassanoff. 2021. “Beyond the Workflow: Archivists’ Aspirations for Digital Curation Practices.” Archival Science 21 (4): 413–32. https://doi.org/10.1007/s10502-021-09365-0
 
 Putnam, Lara. “The Transnational and the Text-Searchable: Digitized Sources and the Shadows They Cast.” The American Historical Review 121, no. 2 (April 2016): 377-402. https://doi.org/10.1093/ahr/121.2.377.
