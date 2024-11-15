@@ -126,6 +126,8 @@ Southwell, K.L. (2002). How researchers learn of manuscript resources at the Wes
 
 Tibbo, H.R. (2003). Primarily history in America: How U.S. historians search for primary materials at the dawn of the digital age. The American Archivist, 66, 9–50.
 
+Touvron, H. et al. Llama 2: Open foundation and fine-tuned chat models. arXiv (2023). https://doi.org/10.48550/arXiv.2307.09288
+
 Underwood, Ted. “Theorizing Research Practices We Forgot to Theorize Twenty Years Ago.” Representations 127, no. 1 (August 2014): 64-72. https://doi.org/10.1525/rep.2014.127.1.64.
 
 Uva, P. (1977). Information gathering habits of academic historians: Report of the pilot study. Syracuse, NY: Upstate Medical Center, State University of New York, Syracuse.
