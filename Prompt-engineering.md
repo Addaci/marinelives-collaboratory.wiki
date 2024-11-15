@@ -8,6 +8,10 @@
 
 * **Reasoning Prompts:** To interrogate and reason about connectivity, causality, sequencing
 
+> **Does this work for you?
+
+> Can your help us improve this typology of prompts?**
+
 ----
 
 ### **Diction, syntax, style, and rhetoric**
@@ -22,13 +26,15 @@
 
 * **Rhetoric adds layers of meaning:**  Rhetorical devices like metaphors, analogies, and rhetorical questions can be used in prompts to guide the AI's reasoning and elicit more nuanced responses.
 
+> **We would love to hear your own take on this topic.**
+
 ----
 
 ### Use case: Narrative summarization of English High Court of Admiralty depositions from the 1620s: Barbary piracy
 
 [Colin Greenstreet](https://marinelives.academia.edu/ColinGreenstreet), co-founder of MarineLives and convenor of the ai-and-history-collaboratory, is working with a third year undergraduate at the University of York, [Abi Cunningham](https://www.linkedin.com/in/abi-cunningham-1b4481273/?originalSubdomain=uk). Abi approached MarineLives a week ago to volunteer to assist with machine transcription. In one week, Abi has gone from no prior experience of machine transcription and LLM-based summarization, to writing and improving [this prompt](https://github.com/Addaci/marinelives-collaboratory/wiki/Barbary-pirate-narrative-summarization-prompt) to generate on topic narrative summarization of English High Court of Admiralty depositions.
 
-**So here is our challenge to collaboratory members in preparation for our first session of the collaboratory on [Tuesday, November 26th, 2024:](https://github.com/Addaci/marinelives-collaboratory)**
+** So here is our challenge to collaboratory members in preparation for our first session of the collaboratory on [Tuesday, November 26th, 2024:](https://github.com/Addaci/marinelives-collaboratory)**
 
 * Take a primary manuscript source you are working with.
 
@@ -40,7 +46,7 @@
 
 * <ins>Play with your prompt. Try to improve it. Tinker with it.</ins>
 
-* Then bring your experience (and the full text of the prompt and its output) to our first session.
+> **Bring your experience (and the full text of the prompt and its output) to our first session.**
 
 ----
 ### **Use case: Analytical ontological summarization**
@@ -59,22 +65,24 @@ Let's take a look at a [complex nested prompt](https://github.com/Addaci/marinel
 
 * Try asking the same LLMs how the prompts mght be improved
 
+> **Come to the first session of our collaboratory prepared to discuss your findings and your own views**
+
 ----
 ### **Use case: Batch processing of raw HTR for clean up and summarization**
 
-Now let's look at a different type of prompt, which combines two tasks. Task one is the clean up of raw machine transcription (HTR). Task two: is the summarization of teh cleaned up raw machine transcription. Here is the prompt.
+Now let's look at a different type of prompt, which combines two tasks. Task one is the clean up of raw machine transcription (HTR). Task two is the summarization of the cleaned up raw machine transcription. [Here is the prompt](https://github.com/Addaci/marinelives-collaboratory/wiki/Batch-processing-of-raw-HTR-for-clean-up-and-summarization).
 
-Try pasting the prompt into a frontier LLM of your choice and asking it
+Try pasting the prompt into a frontier LLM of your choice and asking it:
 
 * What is this prompt designed to do?
 
 * How well does the prompt achieve its probable aims?
 
-* How doe the prompt approach batch processing?
+* How does the prompt approach batch processing?
 
-* Is there a maximum size to the bateches of input data which can be handled with one prompt?
+* Is there a maximum size to the batches of input data which can be handled with one prompt?
 
-**Come to the first session of our collaboratory prepared to discuss your findings and your own views**
+> **Come to the first session of our collaboratory prepared to discuss your findings and your own views**
 
 ----
 
