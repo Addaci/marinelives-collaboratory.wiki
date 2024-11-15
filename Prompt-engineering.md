@@ -8,9 +8,7 @@
 
 * **Reasoning Prompts:** To interrogate and reason about connectivity, causality, sequencing
 
-> **Does this work for you?
-
-> Can your help us improve this typology of prompts?**
+> **Does this work for you? Can your help us improve this typology of prompts?**
 
 ----
 
@@ -65,7 +63,7 @@ Let's take a look at a [complex nested prompt](https://github.com/Addaci/marinel
 
 * Try asking the same LLMs how the prompts mght be improved
 
-> **Come to the first session of our collaboratory prepared to discuss your findings and your own views**
+> **Come to the first session of our collaboratory prepared to discuss your findings and your own views.**
 
 ----
 ### **Use case: Batch processing of raw HTR for clean up and summarization**
@@ -82,7 +80,7 @@ Try pasting the prompt into a frontier LLM of your choice and asking it:
 
 * Is there a maximum size to the batches of input data which can be handled with one prompt?
 
-> **Come to the first session of our collaboratory prepared to discuss your findings and your own views**
+> **Come to the first session of our collaboratory prepared to discuss your findings and your own views.**
 
 ----
 
