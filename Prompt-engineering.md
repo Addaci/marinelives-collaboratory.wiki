@@ -28,11 +28,11 @@
 
 ----
 
-### Use case: Narrative summarization of English High Court of Admiralty depositions from the 1620s: Barbary piracy
+### Use case: `narrative summarization`
 
 [Colin Greenstreet](https://marinelives.academia.edu/ColinGreenstreet), co-founder of MarineLives and convenor of the ai-and-history-collaboratory, is working with a third year undergraduate at the University of York, [Abi Cunningham](https://www.linkedin.com/in/abi-cunningham-1b4481273/?originalSubdomain=uk). Abi approached MarineLives a week ago to volunteer to assist with machine transcription. In one week, Abi has gone from no prior experience of machine transcription and LLM-based summarization, to writing and improving [this prompt](https://github.com/Addaci/marinelives-collaboratory/wiki/Barbary-pirate-narrative-summarization-prompt) to generate on topic narrative summarization of English High Court of Admiralty depositions.
 
-** So here is our challenge to collaboratory members in preparation for our first session of the collaboratory on [Tuesday, November 26th, 2024:](https://github.com/Addaci/marinelives-collaboratory)**
+**Here is our challenge to collaboratory members in preparation for our first session of the collaboratory on [Tuesday, November 26th, 2024:](https://github.com/Addaci/marinelives-collaboratory)**
 
 * Take a primary manuscript source you are working with.
 
@@ -47,26 +47,26 @@
 > **Bring your experience (and the full text of the prompt and its output) to our first session.**
 
 ----
-### **Use case: Analytical ontological summarization**
+### **Use case: `analytical ontological summarization`**
 
 Let's take a look at a [complex nested prompt](https://github.com/Addaci/marinelives-collaboratory/wiki/Analytical-ontological-summarization-prompt) designed to create analytical ontological summaries, rather than narrative summaries
 
 * Try it out on some new inputs from the English High Court of Admiralty
 
-* You can access sample depositions from colume HCA 13/70 for English High Court of Admiralty [here](http://www.marinelives.org/wiki/HCA_13/70)
+* You can access sample depositions from the English High Court of Admiralty [here](http://www.marinelives.org/wiki/HCA_13/70)
 
 * How does his analytical ontological prompt differ from Abi's narrative summarization prompt?
 
 * What techniques do the two prompts use?
 
-* Try asking a frontiier LLM (Claude, GPT-4, or Gemini) what techniques the two prompts use
+* Try asking a frontiier LLM (Claude, GPT-4, or Gemini) what techniques the two prompts use.
 
-* Try asking the same LLMs how the prompts mght be improved
+* Try asking the same LLMs how the prompts mght be improved.
 
 > **Come to the first session of our collaboratory prepared to discuss your findings and your own views.**
 
 ----
-### **Use case: Batch processing of raw HTR for clean up and summarization**
+### **Use case: `batch processing of raw HTR for clean up and summarization`**
 
 Now let's look at a different type of prompt, which combines two tasks. Task one is the clean up of raw machine transcription (HTR). Task two is the summarization of the cleaned up raw machine transcription. [Here is the prompt](https://github.com/Addaci/marinelives-collaboratory/wiki/Batch-processing-of-raw-HTR-for-clean-up-and-summarization).
 
