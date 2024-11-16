@@ -27,7 +27,7 @@ Developed by French digital humanities researcher [Pierre-Carl Langlais](https:/
 
 A small specialized model for OCR correction of cultural heritage archives pre-trained with [llm.c](https://github.com/karpathy/llm.c). OCRonos-Vintage was pre-trained from scratch on a dataset of cultural heritage archives from the Library of Congress, Internet Archive and Hathi Trust totalling 18 billion tokens. Can run on a CPU as well as a GPU. Tokenization is currently done with the GPT-2 tokenizer. Roughly 65% of the content has been published between 1880 and 1920. The model has a hard cut-off date of December 29th, 1955, with the vast majority prior to 1940, and none before 1800.
 
-**Resources:** (1) Try out model with CPU instance (2) Try out model with GPU instance (3) [Configuration json file](https://huggingface.co/PleIAs/OCRonos-Vintage/blob/main/config.json) 4) [Chart: distribution of pre-training tokens by year of publication](https://huggingface.co/PleIAs/OCRonos-Vintage/blob/main/distribution_ocronos.png)
+**Resources:** (1) [Try out model with CPU instance](https://huggingface.co/spaces/PleIAs/OCRonos-Vintage-CPU) (2) [Try out model with GPU instance](https://huggingface.co/spaces/PleIAs/OCRonos-Vintage-GPU) (3) [Configuration json file](https://huggingface.co/PleIAs/OCRonos-Vintage/blob/main/config.json) 4) [Chart: distribution of pre-training tokens by year of publication](https://huggingface.co/PleIAs/OCRonos-Vintage/blob/main/distribution_ocronos.png) (5) [PleIAs bad data toolbox](https://huggingface.co/collections/PleIAs/bad-data-toolbox-66981c2d0df662459252844e)
 
 ----
 
