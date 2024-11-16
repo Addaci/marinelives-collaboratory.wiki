@@ -23,6 +23,8 @@
 
 **Batch processing:** Processing multiple data items (like pages of text) together as a group, as opposed to one by one. This is often more efficient for computational tasks.
 
+**BERT:** BERT (Devlin et al., 2019); two Dutch mono-lingual models BERTje; RobBERT; multilingual model mBERT
+
 ------------
 
 ### **C**
@@ -152,6 +154,8 @@
 ------------
 
 ### **P**
+
+**Parts of speech tagging (POS):**
 
 **Persistent uniform resource locators (PURLs):** A type of web address that provides a permanent and stable link to a digital resource, even if the resource's location changes. PURLs help ensure long-term access to digital materials. 
 
