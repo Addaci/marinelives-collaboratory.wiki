@@ -172,3 +172,5 @@ Arnoult, Sophie, L. Petram, P. Vossen, Batavia asked for advice. Pretrained lang
 Manjavacas, Enrique & Lauren Fonteyn. 2022. Adapting vs. Pre-training Language Models for Historical Languages. Journal of Data Mining & Digital Humanities jdmdh:9152. https://doi.org/10.46298/jdmdh.9152
 
 Manjavacas, Enrique & Lauren Fonteyn. 2022. Non-Parametric Word Sense Disambiguation for Historical Languages. Proceedings of the 2nd International Workshop on Natural Language Processing for Digital Humanities (NLP4DH), 123-134. Association for Computational Linguistics. https://aclanthology.org/2022.nlp4dh-1.16
+
+Iiro Rastas, Yann Ryan, Iiro Tiihonen, Mohammadreza Qaraei, Liina Repo, Rohit Babbar, Eetu Mäkelä, Mikko Tolonen, Filip Ginter. 2022. [Explainable Publication Year Prediction of Eighteenth Century Texts with the BERT Model](https://aclanthology.org/2022.lchange-1.7.pdf). Proceedings of the 3rd Workshop on Computational Approaches to Historical Language Change, 68 - 77.
