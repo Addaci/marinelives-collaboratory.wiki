@@ -51,6 +51,3 @@ Our current machine transcription model is named HCA Secretary Hand 4.404 Pylaia
 **NotebookLM Edition**
 
 > Thirty-three partial and complete volumes of HCA depositions are now available to historians as single volume downloads from [our HCA GitHub repository](https://github.com/Addaci/HCA) or as an omnibus edition of all thirty-three volumes in a NotebookLM. Please contact Colin Greenstreet of MarineLives if you are a research historian and would like access to the NotebookLM edition. **We are actively seeking beta testers.**
-
-
-
