@@ -8,7 +8,7 @@
 
 * **Reasoning Prompts:** To interrogate and reason about connectivity, causality, sequencing
 
-> **Does this work for you? Can your help us improve this typology of prompts?**
+> **Can your help us improve this typology of prompts?**
 
 ----
 
