@@ -33,19 +33,21 @@ A small specialized model for OCR correction of cultural heritage archives pre-t
 
 ### Training resources:
 
-**BHOL**
+**[BHOL](https://www.british-history.ac.uk/)**
 
 [PLACE HOLDER]
+
+**Resources:"" (1) API
 
 ----
 
 **Common Corpus**
 
 - Launched November 15th 2024
-- [Hugging Face Common Corpus dataset](https://huggingface.co/datasets/PleIAs/common_corpus)
-> estimated 396,953,971 rows
+- estimated 396,953,971 rows
+- available as auto converted Parquet files
 
-> available as auto converted Parquet files
+**Resources:** (1) [Hugging Face Common Corpus dataset](https://huggingface.co/datasets/PleIAs/common_corpus)
 
 ----
 
@@ -53,20 +55,42 @@ A small specialized model for OCR correction of cultural heritage archives pre-t
 
 [PLACE HOLDER]
 
-----
-
-**Hathitrust**
-
-[PLACE HOLDER]
+**Resources:** (1) API
 
 ----
 
-**TCP**
+**[Evans-TCP](https://textcreationpartnership.org/tcp-texts/evans-tcp-evans-early-american-imprints/) corpus**
 
 [PLACE HOLDER]
+
+**Resources:** (1) API
+
+----
+
+**[Hathitrust](https://www.hathitrust.org/)**
+
+[PLACE HOLDER]
+
+**Resources:** (1) API
+
+----
+
+**Library of Congress**
+
+[PLACE HOLDER]
+
+**Resources:** (1) API
+
+----
+
+**National Archives (TNA)**
+
+[PLACE HOLDER]
+
+**Resources:** (1) API
 
 ----
 
 ### Bibliography
 
-[Catherine Arnett](https://huggingface.co/catherinearnett) [Eliot Jones](https://huggingface.co/eliotj) [Ivan P. Yamshchikov](https://huggingface.co/ivan-the-bearable), Toxicity of the Commons: Curating Open-Source Pre-Training Data, Published October 29, 2024. [Arxiv: 2410.22587](https://arxiv.org/abs/2410.22587)
+[Catherine Arnett](https://huggingface.co/catherinearnett), [Eliot Jones](https://huggingface.co/eliotj), [Ivan P. Yamshchikov](https://huggingface.co/ivan-the-bearable), Pierre-Carl Langlais, Toxicity of the Commons: Curating Open-Source Pre-Training Data, Published October 29, 2024. [Arxiv: 2410.22587](https://arxiv.org/abs/2410.22587)
