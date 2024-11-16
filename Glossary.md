@@ -1,6 +1,6 @@
 ### **A non-coder's guide to machine learning terminology**
 
-`37 words you need to know`
+`79 words you need to know`
 
 ------------
 ### **A**
@@ -203,7 +203,7 @@
 
 **SQL (Structured Query Language):** A standard language used to manage and query relational databases. SQL is a powerful tool for data analysis and retrieval. The sources list "SQL" as a possible future topic for the collaboratory. This indicates an interest in exploring how SQL can be used to work with structured historical data.
 
-**Synthetic data:""
+**Synthetic data:**
 
 **Systems prompt:**  A prompt that sets the overall behavior and guidelines for a large language model (LLM). Systems prompts are used to define the LLM's "persona" or role and can influence its style, tone, and biases.
 
