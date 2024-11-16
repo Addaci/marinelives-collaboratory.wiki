@@ -149,16 +149,3 @@ Try pasting the prompt into a frontier LLM of your choice and asking it:
 [Long context tips](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/long-context-tips)
 
 ----
-
-
-
-
-
-
-
-
-
-
-
-
-
