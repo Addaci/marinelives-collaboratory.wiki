@@ -215,6 +215,8 @@
 
 **Text translation:** This is the process of converting text from one language to another. In the context of modernizing Early Modern English texts, it is possibl;e to use machine text translation to convert  Latin text within documents into English for contemporary readers
 
+**Token classification:** Token classification is a natural language understanding task in which a label is assigned to some tokens in a text. Some popular token classification subtasks are Named Entity Recognition (NER) and Part-of-Speech (PoS) tagging. NER models could be trained to identify specific entities in a text, such as dates, individuals and places; and PoS tagging would identify, for example, which words in a text are verbs, nouns, and punctuation marks.
+
 **Tokenization:** This refers to the process of breaking down a text into smaller units called tokens. These tokens can be words, characters, or subwords, depending on the application.  tokenization is a fundamental step in many natural language processing tasks, including machine translation, text summarization, and sentiment analysis. It allows AI models to process and understand the structure and meaning of text by breaking it down into manageable units.
 
 **Transkribus:** A platform for machine transcription of handwritten documents, used by MarineLives to transcribe historical depositions.
