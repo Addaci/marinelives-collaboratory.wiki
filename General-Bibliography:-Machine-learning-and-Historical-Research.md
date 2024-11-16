@@ -74,6 +74,10 @@ Library of Congress. “Citing Primary Sources.” Accessed August 9, 2019. http
 
 Lin, Chiao-Min, A Study of the Archival Information Needs and Use Behavior of Historians, Journal of Library and Information Studies, vol. 11, pp.77-116,{2013}. https://jlis.lis.ntu.edu.tw/files/journal/j37-4.pdf
 
+Manjavacas, Enrique & Lauren Fonteyn. 2022. Adapting vs. Pre-training Language Models for Historical Languages. Journal of Data Mining & Digital Humanities jdmdh:9152. https://doi.org/10.46298/jdmdh.9152
+
+Manjavacas, Enrique & Lauren Fonteyn. 2022. Non-Parametric Word Sense Disambiguation for Historical Languages. Proceedings of the 2nd International Workshop on Natural Language Processing for Digital Humanities (NLP4DH), 123-134. Association for Computational Linguistics. https://aclanthology.org/2022.nlp4dh-1.16
+
 Martin, K., & Quan‐Haase, A. (2016). The role of agency in historians' experiences of serendipity in physical and digital information environments. Journal of Documentation, 72(6), 1008–1026.
 
 Matusiak, Krystyna K. “User Navigation in Large-Scale Distributed Digital Libraries: The Case of the Digital Public Library of America.” Journal of Web Librarianship, 11, no.3-4 (2017): 157-171. https://doi.org/10.1080/19322909.2017.1356257.
