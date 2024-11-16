@@ -7,7 +7,7 @@
 
 **Agent:**  An AI system that can interact with its environment, make decisions, and take actions to achieve a specific goal. Agents are often more autonomous and capable of complex decision-making than simple assistants.
 
-**Analytical ontological summarization:** A type of text summarization that goes beyond simply condensing information. It involves identifying and extracting key concepts and relationships from the text, often using ontologies or knowledge graphs to structure the information. This type of summarization is particularly valuable for historical research as it can help to reveal underlying patterns and connections in the data.
+**Analytical ontological summarization:** A type of text summarization that goes beyond simply condensing information. It involves identifying and extracting key concepts and relationships from the text, often using ontologies or knowledge graphs to structure the information. This type of summarization is particularly valuable for historical research as it can help to reveal underlying patterns and connections in the data. [Example of an analytical ontological summarization prompt.](https://github.com/Addaci/marinelives-collaboratory/wiki/Analytical-ontological-summarization-prompt)
 
 **Anthropic models:** Anthropic is an AI research company focusing on developing safe and beneficial AI systems. Its current frontier model is Claude Sonnet 3.5, which last had a major update in October 2024.
 
@@ -15,7 +15,7 @@
 
 **Attention mechanism:** A technique used in neural networks that allows the model to focus on specific parts of the input data that are most relevant to the task at hand. Attention mechanisms are particularly useful in natural language processing tasks, helping models understand the relationships between words and phrases in a sentence.
 
-**Aurelius-Archives:** A tailored GPT (Generative Pre-trained Transformer) designed specifically for working with archives. It includes features such as the complete Gazetteer of British Place Names, which allows users to geolocate archival metadata
+**[Aurelius-Archives:](https://chatgpt.com/g/g-Kg5sBnCmk-aurelius-archives)** A tailored GPT (Generative Pre-trained Transformer) designed by Colin Greenstreet specifically for working with archives. It includes features such as the complete Gazetteer of British Place Names, which allows users to geolocate archival metadata
 
 ------------
 
