@@ -13,6 +13,20 @@ The idea came from [Mark L. Thompson](https://www.rug.nl/staff/m.l.thompson) at 
 
 ----
 
+### [MacBERTh](https://macberth.netlify.app/)
+
+MacBERTh and GysBERT are language models (more specifically, BERT models) pre-trained on historical textual material (date range: 1450-1950). MacBERTh is trained on English and GysBERT is trained on Dutch.
+
+Pretrained on ca. 3.9B tokens, drawn from EEBO, ECCO, COHA, CLMET3.1, EVANS, Hansard Corpus.
+
+MacBERTh has been utilized in studies to assess its performance on Early Modern English data. For instance, the paper "How BERT Speaks Shakespearean English? Evaluating Historical Bias in Contextual Language Models" (2024) examines MacBERTh's capabilities in understanding Shakespearean English.
+
+Resources:
+
+(1) [Hugging Face MacBERTh model card and model](https://huggingface.co/emanjavacas/MacBERTh) (2) Manjavacas, Enrique & Lauren Fonteyn. 2022. Adapting vs. Pre-training Language Models for Historical Languages. Journal of Data Mining & Digital Humanities jdmdh:9152. https://doi.org/10.46298/jdmdh.9152 (3) [Miriam Cuscito](https://arxiv.org/search/cs?searchtype=author&query=Cuscito,+M), [Alfio Ferrara](https://arxiv.org/search/cs?searchtype=author&query=Ferrara,+A), [Martin Ruskov](https://arxiv.org/search/cs?searchtype=author&query=Ruskov,+M), How BERT Speaks Shakespearean English? Evaluating Historical Bias in Contextual Language Models, submitted 7 Feb 2024, <html> [https://doi.org/10.48550/arXiv.2402.05034](https://arxiv.org/abs/2402.05034)
+
+----
+
 ### [MonadGPT](https://huggingface.co/Pclanglais/MonadGPT):
 <ins>C17th</ins>
 
@@ -154,3 +168,7 @@ Asia
 Arnoult, Sophie, L. Petram, P. Vossen, Batavia asked for advice. Pretrained language models for Named Entity Recognition in historical texts. 2021, LATECHCLFLm https://aclanthology.org/2021.latechclfl-1.3/
 
 [Arnoult, S.](https://research.vu.nl/en/persons/sophie-arnoult) (Creator), Petram, L. (Contributor), [Vossen, P.](https://research.vu.nl/en/persons/piek-vossen) (Contributor), Roorda, D. (Contributor) & de Does, J. (Contributor), [VOC GM NER corpus](https://research.vu.nl/en/datasets/voc-gm-ner-corpus) VU, 2022 DOI: [10.48338/vu01-hi67kl](https://doi.org/10.48338/vu01-hi67kl), https://publication.yoda.vu.nl/full/VU01/HI67KL.html
+
+Manjavacas, Enrique & Lauren Fonteyn. 2022. Adapting vs. Pre-training Language Models for Historical Languages. Journal of Data Mining & Digital Humanities jdmdh:9152. https://doi.org/10.46298/jdmdh.9152
+
+Manjavacas, Enrique & Lauren Fonteyn. 2022. Non-Parametric Word Sense Disambiguation for Historical Languages. Proceedings of the 2nd International Workshop on Natural Language Processing for Digital Humanities (NLP4DH), 123-134. Association for Computational Linguistics. https://aclanthology.org/2022.nlp4dh-1.16
