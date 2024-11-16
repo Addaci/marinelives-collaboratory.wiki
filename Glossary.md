@@ -139,6 +139,8 @@
 
 ### **N**
 
+**Named Entity Recognition (NER):** You can try a Named Enity Recognition model [here](https://huggingface.co/dslim/bert-base-NER) in a Hugging Face instance. It is a an open source fine-tuned BERT model named bert-base_NER, which has been trained to recognize four types of entities: location (LOC), organizations (ORG), person (PER) and Miscellaneous (MISC).
+
 **Neural network:** A computational model inspired by the structure of the human brain, consisting of interconnected nodes (neurons) organized in layers. Neural networks are used in machine learning to learn patterns and relationships from data. Large Language Models are a type of neural network.
 
 ------
