@@ -1,0 +1,151 @@
+Metadata for “Return to the South: Economic (Re)integration of Return Migrants, Internal Migrants, and Non-Migrants in Post-Recession Spain of the 2010s”
+
+### Identifiers
+
+http://dx.doi.org/10.31235/OSF.IO/C6PQK
+
+http://osf.io/c6pqk/
+
+(providers.org.socarxiv.v2_push, c6pqk)
+
+### Metadata cards
+
+**Simple Dublin Core format**
+
+The [Dublin Core](https://en.wikipedia.org/wiki/Dublin_Core) is a set of "core" metadata elements for describing resources or creative works from any discipline.
+
+SHARE serves metadata in Dublin Core format at [our OAI-PMH feed](https://share.osf.io/oai-pmh) using the [Open Archive Initiative Protocol for Metadata Harvesting](https://www.openarchives.org/OAI/openarchivesprotocol.html).
+
+
+<oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" 
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ 
+http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+
+    <dc:title>
+        Return to the South: Economic (Re)integration of Return Migrants, Internal Migrants, and Non-Migrants in Post-Recession Spain of the 2010s
+    </dc:title>
+    <dc:creator>
+        Jose David Lopez-Blanco
+    </dc:creator>
+    <dc:subject>
+        Economic Sociology
+    </dc:subject>
+    <dc:subject>
+        Inequality, Poverty, and Mobility
+    </dc:subject>
+    <dc:subject>
+        International Migration
+    </dc:subject>
+    <dc:subject>
+        Social and Behavioral Sciences
+    </dc:subject>
+    <dc:subject>
+        Sociology
+    </dc:subject>
+    <dc:description>
+        This study examines the labor market reintegration of intra-EU return migrants in Spain, comparing them with internal migrants and non-movers. Using data from two nationally representative surveys of university graduates and vocational trainees, we analyze employability, earnings, and occupational status. Contrary to expectations, return migrants face employment disadvantages compared to non-movers and internal migrants. However, they experience earning premiums, particularly those with longer migration experiences or who relocate upon return. Occupational status outcomes are mixed, with return migrants showing initial advantages that diminish after controlling for selection bias. English language proficiency correlates positively with earnings for all groups, especially return migrants, but counterintuitively associates with lower occupational specificity. Job-specific experience abroad proves crucial for return migrants, helping to mitigate disadvantages in occupational status. These findings contribute to understanding the complex dynamics of skill transferability and labor market outcomes within the EU, highlighting the relevance of the context of migration and return in returnees' reintegration.
+    </dc:description>
+    <dc:date>
+        2023-07-12T10:28:15Z
+    </dc:date>
+    <dc:type>
+        preprint
+    </dc:type>
+    <dc:identifier>
+        http://dx.doi.org/10.31235/OSF.IO/C6PQK
+    </dc:identifier>
+    <dc:identifier>
+        http://osf.io/c6pqk/
+    </dc:identifier>
+</oai_dc:dc>
+
+### SHAREv2 "search result" format
+
+This non-standard JSON format is what SHARE currently uses to index metadata records for search and discovery.
+
+Behind the scenes, the [SHARE discover page](https://share.osf.io/discover) depends on search results in this format, as do the [OSF Preprints](https://osf.io/preprints/discover) and [OSF Registries](https://osf.io/registries/discover) discover pages.
+
+{
+    "id": "E01B2-D70-FB1",
+    "sources": [
+        "SocArXiv"
+    ],
+    "source_config": "providers.org.socarxiv.v2_push",
+    "source_unique_id": "c6pqk",
+    "type": "preprint",
+    "types": [
+        "preprint",
+        "publication",
+        "creative work"
+    ],
+    "date_created": "2023-07-11T11:55:31.553138+00:00",
+    "date_modified": "2024-11-15T22:46:50.982785+00:00",
+    "date_published": "2023-07-12T10:28:15.713883+00:00",
+    "date_updated": "2024-11-15T22:46:35.778135+00:00",
+    "description": "This study examines the labor market reintegration of intra-EU return migrants in Spain, comparing them with internal migrants and non-movers. Using data from two nationally representative surveys of university graduates and vocational trainees, we analyze employability, earnings, and occupational status. Contrary to expectations, return migrants face employment disadvantages compared to non-movers and internal migrants. However, they experience earning premiums, particularly those with longer migration experiences or who relocate upon return. Occupational status outcomes are mixed, with return migrants showing initial advantages that diminish after controlling for selection bias. English language proficiency correlates positively with earnings for all groups, especially return migrants, but counterintuitively associates with lower occupational specificity. Job-specific experience abroad proves crucial for return migrants, helping to mitigate disadvantages in occupational status. These findings contribute to understanding the complex dynamics of skill transferability and labor market outcomes within the EU, highlighting the relevance of the context of migration and return in returnees' reintegration.",
+    "retracted": false,
+    "title": "Return to the South: Economic (Re)integration of Return Migrants, Internal Migrants, and Non-Migrants in Post-Recession Spain of the 2010s",
+    "date": "2023-07-12T10:28:15.713883+00:00",
+    "affiliations": [],
+    "contributors": [
+        "Jose David Lopez-Blanco"
+    ],
+    "funders": [],
+    "publishers": [],
+    "hosts": [],
+    "identifiers": [
+        "http://dx.doi.org/10.31235/OSF.IO/C6PQK",
+        "http://osf.io/c6pqk/"
+    ],
+    "tags": [
+        "economic sociology of return",
+        "spain",
+        "socioeconomic mobility",
+        "graduate migration",
+        "internal migration",
+        "return migration",
+        "intra-european migration",
+        "international migration"
+    ],
+    "subjects": [
+        "SocArXiv|Social and Behavioral Sciences|Sociology|Inequality, Poverty, and Mobility",
+        "SocArXiv|Social and Behavioral Sciences|Sociology|Economic Sociology",
+        "SocArXiv|Social and Behavioral Sciences|Sociology|International Migration",
+        "SocArXiv|Social and Behavioral Sciences",
+        "SocArXiv|Social and Behavioral Sciences|Sociology"
+    ],
+    "subject_synonyms": [
+        "bepress|Social and Behavioral Sciences|Sociology|Inequality and Stratification",
+        "bepress|Social and Behavioral Sciences|Sociology|Work, Economy and Organizations",
+        "bepress|Social and Behavioral Sciences|Sociology|Place and Environment",
+        "bepress|Social and Behavioral Sciences",
+        "bepress|Social and Behavioral Sciences|Sociology"
+    ],
+    "lists": {
+        "affiliations": [],
+        "contributors": [
+            {
+                "type": "person",
+                "types": [
+                    "person",
+                    "agent"
+                ],
+                "name": "Jose David Lopez-Blanco",
+                "given_name": "Jose",
+                "family_name": "Lopez-Blanco",
+                "additional_name": "David",
+                "identifiers": [
+                    "http://orcid.org/0000-0002-4054-6572",
+                    "http://osf.io/huqkw/"
+                ],
+                "relation": "creator",
+                "order_cited": 0,
+                "cited_as": "Jose David Lopez-Blanco"
+            }
+        ],
+        "funders": [],
+        "publishers": [],
+        "hosts": [],
+        "lineage": []
+    }
+}
