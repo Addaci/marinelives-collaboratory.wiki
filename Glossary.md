@@ -53,6 +53,8 @@
 
 ### **E**
 
+**EAHistoriChat:** EAHistoriChat (Early American) is a chatbot designed to respond in the style of Early American written texts. This project draws significant inspiration from Pierre-Carl Langlais' Monad-GPT, which pioneered the use of 17th-century writing styles in AI responses. Similarly, EAHistoriChat is a fine-tuned version of Mistral-Hermes 2, trained on synthetic question-answer pairs to replicate Early American prose.
+
 **Embedding:** A mathematical representation of a data item, such as a word or sentence, as a vector in a high-dimensional space. Embeddings capture semantic relationships between words, allowing machines to understand the meaning of text.
 
 **Entity extraction:** The process of identifying and classifying named entities (people, organizations, locations, dates, etc.) in text. This is a key step in many natural language processing tasks, as it allows for the structured extraction of information from unstructured text..
@@ -121,13 +123,13 @@
 
 **Machine transcription:** Using computer software to automatically transcribe audio or handwritten text into digital text. Machine transcription can save time and effort compared to manual transcription, but often requires human correction and review.
 
-**MarineLives:** A volunteer-led digital history project focused on transcribing and enriching records from the English High Court of Admiralty. The MarineLives AI and History Collaboratory is an extension of this project, exploring the use of LLMs for historical research.
+**MarineLives:** A volunteer-led digital history project focused on transcribing and enriching records from the English High Court of Admiralty. The MarineLives AI and History Collaboratory is an extension of this project, exploring the use of large language models for historical research.
 
 **Mask:** In natural language processing, a special token used to replace or hide a word or phrase in a sentence. Masking is commonly used in language modeling tasks, where the model is trained to predict the masked word based on the surrounding context.
 
 **Metadata:** Data about data. In the context of the collaboratory, metadata refers to information about historical documents, such as author, date, location, and keywords, which can be used to organize and search the documents.
 
-**Mistral Models:** A family of large language models developed by Mistral AI. MarineLives experimented with Zephyr 7B β, a fine-tuned version of a Mistral model, for text correction and analysis.
+**Mistral Models:** A family of large language models developed by Mistral AI. MarineLives has experimented with Zephyr 7B β, a fine-tuned version of a Mistral model, for text correction and analysis.
 
 **Multi-agent/multi-player historical simulations:** Interactive simulations that involve multiple actors (either human or AI) interacting within a historical setting. Greenstreet envisions using these simulations in graduate teaching to provide immersive learning experiences
 
@@ -194,6 +196,8 @@
 **Summarization:** Condensing a longer text into a shorter version that captures the key points. LLMs are increasingly used for summarization tasks, helping researchers quickly digest large amounts of text.
 
 **SQL (Structured Query Language):** A standard language used to manage and query relational databases. SQL is a powerful tool for data analysis and retrieval. The sources list "SQL" as a possible future topic for the collaboratory. This indicates an interest in exploring how SQL can be used to work with structured historical data.
+
+**Synthetic data:""
 
 **Systems prompt:**  A prompt that sets the overall behavior and guidelines for a large language model (LLM). Systems prompts are used to define the LLM's "persona" or role and can influence its style, tone, and biases.
 
