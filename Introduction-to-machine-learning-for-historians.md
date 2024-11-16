@@ -68,7 +68,3 @@ TABLE OF CONTENTS
 ### > B. Support for software, tools and standards that historians use
 ### > C. Working with EEBO
 ### > D. Wish list for 2025
-
-
-
-
