@@ -53,7 +53,16 @@ A small specialized model for OCR correction of cultural heritage archives pre-t
 
 **EEBO**
 
-[PLACE HOLDER]
+From the first book published in English through the age of Spenser and Shakespeare, Early English Books Online (EEBO) contains over 146,000 titles listed in Pollard & Redgrave's Short-Title Catalogue (1475-1640) and Wing's Short-Title Catalogue (1641-1700) and their revised editions, as well as the Thomason Tracts (1640-1661) collection and the Early English Books Tract Supplement. Libraries possessing this collection find they are able to fulfill the most exhaustive research requirements of graduate scholars in many subject areas, including English literature, history, philosophy, linguistics, theology, music, fine arts, education, mathematics, and science.
+
+For more information about the Early English Books Online, navigate to the [Content Page](https://proquest.libguides.com/eebopqp/content). 
+
+Early English Books Online resides on the ProQuest Platform. For additional information about basic and advanced functionality or administrative capabilities, visit the [ProQuest Platform LibGuide](https://proquest.libguides.com/proquestplatform).
+
+[EEBO Wing 147 - content release November 20, 2023](https://proquest.libguides.com/ld.php?content_id=74421825)
+[EEBO Wing 146 - content release December 12, 2022.](https://proquest.libguides.com/ld.php?content_id=69780780)
+[EEBO New content release in 2021](https://proquest.libguides.com/ld.php?content_id=65501712)
+[EEBO 2020 release details and title samples](https://proquest.libguides.com/ld.php?content_id=58559998)
 
 **Resources:** (1) API
 
@@ -75,6 +84,20 @@ A small specialized model for OCR correction of cultural heritage archives pre-t
 
 ----
 
+**Huygens Institute**
+
+Official letters of the United East India Company (VOC), 1610-1795, Compiled by W.Ph. Coolhaas, J. van Goor and J.E. Schooneveld-Oosterling (2021).
+Available in digital form: image; PDF; OCR
+The web application was developed for the Huygens ING by [Gerbrandy Software](http://www.gerbrandy.com/) in collaboration with E.C.M. Huysman.
+Digitization of the documents: [Vector Eyes](http://www.vectoreyes.nl/). Coordination: E.C.M. Huysman.
+The copyright of the texts rests with the Huygens ING.
+If you are interested in a PDF file of the entire book, please contact [retro@huygens.knaw.nl](mailto:retro@huygens.knaw.nl).. You should bear in mind that these are very large files and that you can only consult them for your own use.
+Post-processing: L. Dokter, M. Gutierrez Rojas, S. Koopmans and F. Gutierrez Rojas.
+
+**Resources:** (1) API
+
+----
+
 **Library of Congress**
 
 [PLACE HOLDER]
@@ -91,6 +114,43 @@ A small specialized model for OCR correction of cultural heritage archives pre-t
 
 ----
 
+**Text Creation Partnership (TCP I and TCP II)**
+
+To accompany the citations and page images of EEBO, a separate initiative, the Text Creation Partnership (TCP) created accurate full-text transcriptions for a large selection of EEBO works. The TCP partnership began in 1999 as an innovative collaboration between ProQuest LLC, the University of Michigan, and Oxford University. The aim was to convert half of EEBO into fully-searchable, TEI-compliant SGML/XML texts. This collaboration extended to a funding partnership with JISC and a collection of libraries so that now TCP texts are jointly owned by more than 150 libraries worldwide, creating a significant database of foundational scholarship.
+
+Selection of Titles for Transcription
+
+Selection is based on the New Cambridge Bibliography of English Literature (NCBEL). Works are eligible to be encoded if the name of their author appears in NCBEL. Anonymous works may also be selected if their titles appear in the bibliography. The NCBEL was chosen as a guideline because it includes foundational works as well as less canonical titles related to a wide variety of fields, not just literary studies.
+In general, priority is given to first editions and works in English (although in the past Latin and Welsh texts have also been tackled).
+Titles requested by users at partner institutions are placed at the head of the production line.
+
+----
+
+**Vrije Universiteit Amsterdam**
+
+VOC GM NER corpus
+[Sophie Arnoult](https://research.vu.nl/en/persons/sophie-arnoult) (Creator), Lodewijk Petram (Contributor), [Piek Vossen](https://research.vu.nl/en/persons/piek-vossen) (Contributor), Dirk Roorda (Contributor), Jesse de Does (Contributor);
+[Vrije Universiteit Amsterdam](https://research.vu.nl/en/organisations/vrije-universiteit-amsterdam-2); [Language](https://research.vu.nl/en/organisations/language-2), [Network Institute](https://research.vu.nl/en/organisations/network-institute-2)
+
+<html>
+<body>
+<!--StartFragment--><h2 class="subheader" style="box-sizing: border-box; font-size: 1.625rem; color: rgb(50, 50, 50); font-weight: normal; margin: 15px 0px 5px; padding: 0px; font-family: &quot;Nexus Sans Pro&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Description</h2><div class="textblock" style="box-sizing: border-box; color: rgb(102, 102, 102); font-family: &quot;Nexus Sans Pro&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Corpus and training data for Named-Entity Recognition from the VOC General Letters. The corpus consist of a selection of letters from the Generale Missiven, a subset of the Overgebleven Brieven en Papieren corpus of the United East India Company (VOC). These letters were reports sent by governor generals and administrators of the VOC to the board, from locations where the VOC was active (Indonesia and other parts of Asia as well as South Africa). The letters for the current corpus were edited and digitalized by the Huygens Institute of Netherlands History between 1960 and 2007 as part of the Rijks Geschiedkundige Publicatiën (RGP) series. In this edition, letters were transcribed in part, while other parts were summarized. The data in the current package consist of a selection of these letters, spread in time, where the original text and modern additions (notes and passage summaries) are extracted into separate documents to allow for training on either the historical text or modern additions. The entities identified in the data are: persons, locations, organisations (mainly the VOC itself) and ships. These are completed with forms derived from location or religion names. The 'corpus' folder contains files for the historical text and modern notes of each letter, in CoNLL 2002 format, taking paragraphs or separate notes as units for segmentation. The 'datasplit_all_standard' folder contains training, validation and test data for the 'standard' NER experiment on all the data referred in the companion publication, splitting sequences longer than 256 subtokens. For more information, see Arnoult et. al, 2021. Batavia asked for advice. Pretrained language models for Named Entity Recognition in historical texts. In Proceedings of the 5th Joint SIGHUM Workshop on Computational Linguistics for Cultural Heritage, Social Sciences, Humanities and Literature. Code, intermediary data and more information on the collection process can be found on the cltl/voc-missives package on Zenodo and GitHub.</div><div class="dataset" style="box-sizing: border-box; margin-top: 15px; color: rgb(102, 102, 102); font-family: &quot;Nexus Sans Pro&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
+Date made available | 2022
+-- | --
+VU
+1 Jan 2021 - 22 Sept 2021
+Asia
+
+</div><!--EndFragment-->
+</body>
+</html>
+
+----
+
 ### Bibliography
 
 [Catherine Arnett](https://huggingface.co/catherinearnett), [Eliot Jones](https://huggingface.co/eliotj), [Ivan P. Yamshchikov](https://huggingface.co/ivan-the-bearable), Pierre-Carl Langlais, Toxicity of the Commons: Curating Open-Source Pre-Training Data, Published October 29, 2024. [Arxiv: 2410.22587](https://arxiv.org/abs/2410.22587)
+
+Arnoult, Sophie, L. Petram, P. Vossen, Batavia asked for advice. Pretrained language models for Named Entity Recognition in historical texts. 2021, LATECHCLFLm https://aclanthology.org/2021.latechclfl-1.3/
+
+[Arnoult, S.](https://research.vu.nl/en/persons/sophie-arnoult) (Creator), Petram, L. (Contributor), [Vossen, P.](https://research.vu.nl/en/persons/piek-vossen) (Contributor), Roorda, D. (Contributor) & de Does, J. (Contributor), [VOC GM NER corpus](https://research.vu.nl/en/datasets/voc-gm-ner-corpus) VU, 2022 DOI: [10.48338/vu01-hi67kl](https://doi.org/10.48338/vu01-hi67kl), https://publication.yoda.vu.nl/full/VU01/HI67KL.html
