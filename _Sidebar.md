@@ -33,3 +33,5 @@
 [Prompt engineering](https://github.com/Addaci/marinelives-collaboratory/wiki/Prompt-engineering)
 
 [Training data sets](https://github.com/Addaci/marinelives-collaboratory/wiki/Training-Data-Sets)
+
+[Useful tools](https://github.com/Addaci/marinelives-collaboratory/wiki/Useful-tools)
