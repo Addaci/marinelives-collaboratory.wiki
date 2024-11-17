@@ -136,6 +136,8 @@ Underwood, Ted. “Theorizing Research Practices We Forgot to Theorize Twenty Ye
 
 Uva, P. (1977). Information gathering habits of academic historians: Report of the pilot study. Syracuse, NY: Upstate Medical Center, State University of New York, Syracuse.
 
+Varnum, Michael, Bernaud, Nicolas, Atari, Mohamma, Gray, Kurt, Large Language Models based on historical text could offer informative tools for behavioral science, PNAS, October 9, 2024, 121 (42) e2407639121, https://doi.org/10.1073/pnas.2407639121
+
 Yakel, Elizabeth, and Deborah A. Torres. "AI: Archival Intelligence and User Expertise." The American Archivist 66, no. 1 (2003): 51-78. http://www.jstor.org/stable/40294217.
 
 Yan, Wanxin, Nakajima, Taira, Sawada, Ryo, Benefits and Challenges of Collaboration between Students and Conversational Generative Artificial Intelligence in Programming Learning: An Empirical Case Study, Educ. Sci. 2024, 14, 433. https://doi.org/10.3390/educsci1404043
