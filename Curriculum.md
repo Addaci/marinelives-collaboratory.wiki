@@ -10,7 +10,7 @@
 
 ### Proposed topics for January 2025:
 
-** Tueaday, January 7th 2025: **Working with [Colab](https://colab.research.google.com/)**
+** Tuesday, January 7th 2025: **Working with [Colab](https://colab.research.google.com/)**
 
 ** Tuesday, January 14th 2025: **[Vectorbases](https://github.com/Addaci/marinelives-collaboratory/wiki/Glossary#v) (1): [NotebookLM](https://notebooklm.google/)**
 
