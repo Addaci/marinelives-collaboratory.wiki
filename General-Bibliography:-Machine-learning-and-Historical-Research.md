@@ -30,6 +30,8 @@ Dalton, M.S., & Charnigo, L. (2004). Historians and their information sources. C
 
 Data Nutrition Project. (2023). The Data Nutrition Project: Empowering data scientists and policymakers with practical tools to improve AI outcomes. Retrieved November 2023 from https://datanutrition.org
 
+D. Dillion, N. Tandon, Y. Gu, K. Gray, Can AI language models replace human participants? Trends Cogn. Sci. 7, 597–600 (2023)
+
 Dobreva, Milena, and Sudatta Chowdhury. “A User-Centric Evaluation of the Europeana Digital Library.” In The Role of Digital Libraries in a Time of Global Change: International Conference on Asian Digital Libraries 2010, edited by Gobinda Chowdhury, Chris Koo, and Jane Hunter, 148-157. Berlin: Springer, 2010.
 
 Duff, W.M., & Johnson, C.A. (2002). Accidentally found on purpose: Information‐seeking behavior of historians in archives. The Library Quarterly, 72(4), 472–496.
