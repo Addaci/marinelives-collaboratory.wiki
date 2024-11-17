@@ -138,4 +138,6 @@ Uva, P. (1977). Information gathering habits of academic historians: Report of t
 
 Yakel, Elizabeth, and Deborah A. Torres. "AI: Archival Intelligence and User Expertise." The American Archivist 66, no. 1 (2003): 51-78. http://www.jstor.org/stable/40294217.
 
+Yan, Wanxin, Nakajima, Taira, Sawada, Ryo, Benefits and Challenges of Collaboration between Students and Conversational Generative Artificial Intelligence in Programming Learning: An Empirical Case Study, Educ. Sci. 2024, 14, 433. https://doi.org/10.3390/educsci1404043
+
 Zhang, Jane. and Dayne Mauney, “When Archival Description Meets Digital Object Metadata: A Typological Study of Digital Archival Representation.” The American Archivist 76, no. 1 (2013): 174-195. https://doi.org/10.17723/aarc.76.1.121u85342062w155.
