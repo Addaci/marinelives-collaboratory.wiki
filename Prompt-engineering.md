@@ -38,7 +38,7 @@
 
 * Run it through a machine transcription service (like Transkribus, or Tesseract). If you don't have a Transkribus account, get in touch with Colin Greenstreet and you can load your document into his Transkribus account, and we will upload the manuscript images and run it together with a suitable model.
 
-* Then, chose a frontier model of your choice - [GPT-4o](https://openai.com/), [Gemini](https://gemini.google/advanced/?hl=en), [Claude Sonnet 3.5](https://www.anthropic.com/claude/sonnet), or another like provider like [Meta](https://www.llama.com/) or [Mistral](https://mistral.ai/).
+* Then, chose a frontier model of your choice - [GPT-4o](https://openai.com/), [Gemini](https://gemini.google/advanced/?hl=en), [Claude Sonnet 3.5](https://www.anthropic.com/claude/sonnet), or another provider like [Meta](https://www.llama.com/) or [Mistral](https://mistral.ai/).
 
 * Write a prompt to summarize your document, or parts of your document.
 
