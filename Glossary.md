@@ -23,7 +23,7 @@
 
 **Batch processing:** Processing multiple data items (like pages of text) together as a group, as opposed to one by one. This is often more efficient for computational tasks.
 
-**BERT:** BERT (Devlin et al., 2019); two Dutch mono-lingual models BERTje; RobBERT; multilingual model mBERT
+**BERT:** BERT (Devlin et al., 2019); two Dutch mono-lingual models BERTje; RobBERT; multilingual model mBERT.
 
 ------------
 
@@ -42,6 +42,8 @@
 **Controlled vocabulary:** A predefined set of terms used to describe and categorize information, ensuring consistency and facilitating retrieval. Controlled vocabularies are common in libraries and archives to organize and index materials. Controlled vocabularies play a role in creating structured metadata, which is important for organizing and searching digital historical collections.
 
 **Convolutional Neural Network (CNN):** A type of neural network commonly used for image and video processing. CNNs excel at recognizing patterns and features in visual data.
+
+**CSV:** CSV (Comma-Separated Values) is a simple text-based file format where data is organized in a tabular structure. Each line in the file represents a row in the table, and values within a row are separated by commas. This straightforward format makes CSV files easily readable by both humans and computers, widely used for data storage and exchange.
 
 ------------
 
@@ -71,7 +73,7 @@
 
 ### **G**
 
-**Gemini 1.5:** A large language model (LLM) developed by Google, known for its advanced capabilities in various language tasks
+**Gemini 1.5:** A large language model (LLM) developed by Google, known for its advanced capabilities in various language tasks.
 
 **General Purpose Transformer:** GPT refers to a family of large language models developed by OpenAI. These models are known for their ability to generate human-quality text in response to prompts. It's important to note that "GPT" is a general term for the model architecture, while specific models like GPT-3, GPT-4, etc., have different capabilities and are released at different times.
 
@@ -97,7 +99,7 @@
 
 ### **I**
 
-**IIIF manifest:** A standardized description of a digital image, providing information about its structure, content, and metadata. IIIF manifests are used to facilitate the online presentation and interoperability of digital images, particularly important for cultural heritage institutions
+**IIIF manifest:** A standardized description of a digital image, providing information about its structure, content, and metadata. IIIF manifests are used to facilitate the online presentation and interoperability of digital images, particularly important for cultural heritage institutions.
 
 ------------
 
@@ -115,7 +117,7 @@
 
 **Large Language Model (LLM):**  A deep learning algorithm trained on vast amounts of text data, enabling it to understand and generate human-like language. LLMs like Claude Sonnet 3.5 and GPT-4 are central to the collaboratory's focus on using AI for historical research.
 
-**Low Rank Adaptive Training (LoRA):**
+**Low Rank Adaptive Training (LoRA):** Low-Rank Adaptation (LoRA) is a technique for fine-tuning large language models more efficiently. It freezes the pre-trained model weights and injects trainable rank decomposition matrices into each layer of the Transformer architecture, reducing the number of trainable parameters and memory footprint while achieving comparable performance to full fine-tuning.
 
 ------------
 
@@ -157,7 +159,9 @@
 
 ### **P**
 
-**Parts of speech tagging (POS):**
+**Parquet:** Parquet is a columnar storage file format specifically designed for efficient data processing and analytics. Unlike traditional row-based formats, Parquet stores data by column, allowing for faster retrieval of specific data subsets and improved compression. This columnar organization, coupled with various encoding and compression techniques, leads to significant performance gains, particularly in analytical queries that often involve accessing only a subset of columns. Furthermore, Parquet maintains schema information within the file itself, ensuring data integrity and compatibility across different systems.
+
+**Parts of speech tagging (POS):** The process of assigning grammatical tags (e.g., noun, verb, adjective) to each word in a text to identify its syntactic role. Example:  "The DET quick ADJ brown ADJ fox NOUN jumps VERB over ADP the DET lazy ADJ dog NOUN."
 
 **Persistent uniform resource locators (PURLs):** A type of web address that provides a permanent and stable link to a digital resource, even if the resource's location changes. PURLs help ensure long-term access to digital materials. 
 
@@ -213,9 +217,9 @@
 
 **Text correction:** This involves identifying and rectifying errors in text, including spelling mistakes, grammatical inconsistencies, and OCR inaccuracies. 
 
-**Text extraction:** This refers to the process of identifying and isolating specific information from a larger body of text. Named entity extraction focuses on identifying and classifying named entities (people, organizations, locations, etc.) within text, enabling more structured analysis and retrieval of information. ummarization involves condensing larger texts into shorter versions that retain the essential information. This process is valuable for quickly grasping the key points of lengthy historical documents
+**Text extraction:** This refers to the process of identifying and isolating specific information from a larger body of text. Named entity extraction focuses on identifying and classifying named entities (people, organizations, locations, etc.) within text, enabling more structured analysis and retrieval of information. ummarization involves condensing larger texts into shorter versions that retain the essential information. This process is valuable for quickly grasping the key points of lengthy historical documents.
 
-**Text translation:** This is the process of converting text from one language to another. In the context of modernizing Early Modern English texts, it is possibl;e to use machine text translation to convert  Latin text within documents into English for contemporary readers
+**Text translation:** This is the process of converting text from one language to another. In the context of modernizing Early Modern English texts, it is possibl;e to use machine text translation to convert  Latin text within documents into English for contemporary readers.
 
 **Token classification:** Token classification is a natural language understanding task in which a label is assigned to some tokens in a text. Some popular token classification subtasks are Named Entity Recognition (NER) and Part-of-Speech (PoS) tagging. NER models could be trained to identify specific entities in a text, such as dates, individuals and places; and PoS tagging would identify, for example, which words in a text are verbs, nouns, and punctuation marks.
 
@@ -223,7 +227,7 @@
 
 **Transkribus:** A platform for machine transcription of handwritten documents, used by MarineLives to transcribe historical depositions.
 
-**Transfer training:**
+**Transfer training:** Transfer learning is a machine learning technique where a model developed for one task is reused as a starting point for a model on a second task. This leverages previously learned knowledge to improve performance and speed up training on the new task, much like how humans apply knowledge from one domain to another.
 
 ------------
 
