@@ -183,6 +183,8 @@ The API catalogue contains the following 6 Historic England (HE) APIs:
 
 [National Heritage List for England (NHLE)](https://www.api.gov.uk/he/national-heritage-list-for-england-nhle/)
 
+[Historic England Open Data Hub](https://opendata-historicengland.hub.arcgis.com/)
+
 ----
 
 ## Huygens Institute
@@ -222,7 +224,6 @@ Resources: (1) [IIIF API specification](https://iiif.io/api/) (2) [How IIIF work
 ----
 
 ## Library of Congress
-
 
 The Library of Congress makes three different loc.gov APIs available to the public:
 
