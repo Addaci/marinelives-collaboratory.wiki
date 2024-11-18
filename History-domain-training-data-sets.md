@@ -1,17 +1,39 @@
 ## TABLE OF CONTENTS
 (alphabetical)
 
+* **British History Online (BHOL)**
+
 * **Common Corpus**
 
 * **Common Crawl**
 
 * **Evans-TCP**
 
+* **Hathitrust**
+
+* **Huygens Institute**
+
+* **Library of Congress**
+
+* **National Archives (TNA)**
+
+* **Text Creation Partnership (TCP I and TCP II)**
+
+* **Vrije Universiteit Amsterdam**
+
+----
+
+## **[BHOL](https://www.british-history.ac.uk/)**
+
+[PLACE HOLDER]
+
+**Resources:"" (1) API
+
 ----
 
 ## **[Common Corpus](https://huggingface.co/datasets/PleIAs/common_corpus)**
 
-Common Corpus is the largest open and permissible licensed text dataset, comprising over 2 trillion tokens (2,003,039,184,047 tokens). It is a diverse dataset, consisting of books, newspapers, scientific articles, government and legal documents, code, and more. 
+Common Corpus is the largest open and permissible licensed text dataset, comprising over 2 trillion tokens (2,003,039,184,047 tokens). It is a diverse dataset, consisting of books, newspapers, scientific articles, government and legal documents, code, and more. Launched November 15th 2024.
 
 Common Corpus differs from existing open datasets in that it is:
 *  **Truly Open**: contains only data that is permissively licensed
@@ -115,3 +137,140 @@ Evans Early American Imprints (Evans) TCP. [Evans-TCP](http://quod.lib.umich.edu
 The TCP sought initially to convert 6,000 (and ended up converting 5,000) of the most frequently studied books from the Evans bibliography.  Selection of items to transcribe was left entirely to the AAS, drawing on its already significant knowledge of these materials and its contacts with relevant specialists and scholars. It is our belief that by relying on the expertise (as well as on the catalogue records) of the AAS, Evans-TCP was able to provide a diverse text collection comprising the best possible core of significant titles. With the support of more than 90 institutions, Evans-TCP keyed and encoded 4,977 early American texts, which are available online to the public at large through either [interactive search](http://quod.lib.umich.edu/e/evans/) or [bulk download](https://umich.box.com/s/vael0mzdioctraixuglh).
 
 The [American Antiquarian Society](http://www.americanantiquarian.org/) (AAS), a learned society and research library founded in 1812, is the third oldest historical organization in the United States and the first to be national rather than regional in its purpose and the scope of its collections. It preserves the largest single collection of printed source material relating to the history, literature, and culture of the first 250 years of what is now the United States, and holds copies of nearly two-thirds of all books, pamphlets, and broadsides known to have been printed in this country between 1640 and 1821. In partnership with Readex (a division of NewsBank), AAS produced what has been called one of the most important microform collections ever, a reproduction of the contents of titles listed in Charles Evans’ bibliography of American imprints through 1800.
+
+----
+
+## [Hathitrust](https://www.hathitrust.org/)
+
+[PLACE HOLDER]
+
+**Resources:** (1) API
+
+----
+
+## EEBO
+
+From the first book published in English through the age of Spenser and Shakespeare, Early English Books Online (EEBO) contains over 146,000 titles listed in Pollard & Redgrave's Short-Title Catalogue (1475-1640) and Wing's Short-Title Catalogue (1641-1700) and their revised editions, as well as the Thomason Tracts (1640-1661) collection and the Early English Books Tract Supplement. Libraries possessing this collection find they are able to fulfill the most exhaustive research requirements of graduate scholars in many subject areas, including English literature, history, philosophy, linguistics, theology, music, fine arts, education, mathematics, and science.
+
+For more information about the Early English Books Online, navigate to the [Content Page](https://proquest.libguides.com/eebopqp/content). 
+
+Early English Books Online resides on the ProQuest Platform. For additional information about basic and advanced functionality or administrative capabilities, visit the [ProQuest Platform LibGuide](https://proquest.libguides.com/proquestplatform).
+
+[EEBO Wing 147 - content release November 20, 2023](https://proquest.libguides.com/ld.php?content_id=74421825)
+[EEBO Wing 146 - content release December 12, 2022.](https://proquest.libguides.com/ld.php?content_id=69780780)
+[EEBO New content release in 2021](https://proquest.libguides.com/ld.php?content_id=65501712)
+[EEBO 2020 release details and title samples](https://proquest.libguides.com/ld.php?content_id=58559998)
+
+**Resources:** (1) API
+
+----
+
+## Huygens Institute
+
+Official letters of the United East India Company (VOC), 1610-1795, Compiled by W.Ph. Coolhaas, J. van Goor and J.E. Schooneveld-Oosterling (2021).
+Available in digital form: image; PDF; OCR
+The web application was developed for the Huygens ING by [Gerbrandy Software](http://www.gerbrandy.com/) in collaboration with E.C.M. Huysman.
+Digitization of the documents: [Vector Eyes](http://www.vectoreyes.nl/). Coordination: E.C.M. Huysman.
+The copyright of the texts rests with the Huygens ING.
+If you are interested in a PDF file of the entire book, please contact [retro@huygens.knaw.nl](mailto:retro@huygens.knaw.nl).. You should bear in mind that these are very large files and that you can only consult them for your own use.
+Post-processing: L. Dokter, M. Gutierrez Rojas, S. Koopmans and F. Gutierrez Rojas.
+
+**Resources:** (1) API
+
+----
+
+## IIIF
+
+[PLACE HOLDER]
+
+----
+
+## Library of Congress
+
+[PLACE HOLDER]
+
+**Resources:** (1) API
+
+----
+
+## National Archives (TNA)
+
+[Discovery](http://discovery.nationalarchives.gov.uk/) holds more than 32 million descriptions of records held by The National Archives and more than 2,500 archives and institutions across the United Kingdom, as well as a smaller number of archives around the world.
+
+The information in Discovery is made up of record descriptions provided by or derived from the catalogues of the different archives. Although some of The National Archives’ records have been digitised and can be read online, Discovery can’t search the words within them – only their description and title.
+
+The TNA API allows developers to query the search engine and database within the Discovery service application programmatically, and returns results in XML or Json for further processing. The service is offered as a beta with some functionality still to be developed.
+
+**Terms of use**
+
+The Discovery application programming interface (API) is designed to maximise access to the information held in the Discovery service catalogue.
+
+You are welcome to use the information and the images for personal use, educational purposes or commercial use under the [Open Government Licence](https://www.nationalarchives.gov.uk/doc/open-government-licence/).
+
+Do not make an unreasonable number of API calls or use the API in a way which significantly compromises the experience of its other users. As a guideline, you should make no more than 3,000 API calls per day at a rate of no more frequently than one request per second. 
+
+**Understanding the Discovery service catalogue:**
+
+Note that the following information relates to the content, metadata and structure of The National Archives’ catalogue dataset; other catalogues and datasets within Discovery may be different.
+
+A little understanding of the structure of the Discovery service catalogue will help with the API methods below. The catalogue dataset is organised hierarchically to reflect the origin and structure of the records. There are seven levels in the catalogue, ranging from ‘department’ at the top of the tree to pieces and, occasionally items at the bottom:
+
+**Department** – a government department, agency or body that creates the records
+
+**Division** – administrative section of a department, when appropriate
+
+**Series** – the main grouping of records with a common function or subject
+
+**Sub-series** – smaller groupings of records with a common function or subject
+
+**Sub sub-series** – smaller groupings of records with a common function or subject
+
+**Piece** – not a single piece of paper: a piece can be a box, volume or file
+
+**Item**– part of a piece: can be a bundle, a single document, a letter, and so on
+
+Every level of description in the hierarchy is described within a catalogue entry according to the international standard [ISAD (G)](http://www.icacds.org.uk/icacds.htm). The dataset follows its rules for multi-level catalogues (specificity, relevancy, hierarchy position and non-repetition of information at different levels).
+
+**Resources:** (1) [Discovery](https://discovery.nationalarchives.gov.uk/) (2) [Api hel page](https://discovery.nationalarchives.gov.uk/API/sandbox/index)
+
+----
+
+## [Text Creation Partnership (TCP I and TCP II)](https://textcreationpartnership.org/)
+
+The Text Creation Partnership was conceived in 1999 between the University of Michigan Library, Bodleian Libraries at the University of Oxford, ProQuest, and the Council on Library and Information Resources as an innovative way for libraries around the world to:
+
+* pool their resources in order to create full-text resources few could afford individually
+* create texts to a common standard suitable for search, display, navigation, and reuse
+* collaborate with commercial providers, rather than constantly bargaining and competing with them
+
+As of today, the project has produced approximately 73,000 accurate, searchable, full-text transcriptions of early print books, which were previously only available as static page images. 
+
+These full texts can be found in the following digital collections: 
+
+[Early English Books Online–TCP ](http://quod.lib.umich.edu/e/eebo)
+[Eighteenth-Century Collections Online–TCP](https://quod.lib.umich.edu/e/ecco/)
+[Evans Early American Imprints–TCP](http://quod.lib.umich.edu/e/evans)
+Learn more [about the texts](https://www.textcreationpartnership.org/tcp-texts/); [about using the content](https://www.textcreationpartnership.org/using-tcp-content/); [about the history of the partnership](https://www.textcreationpartnership.org/about-the-tcp/); or [consult our FAQ](https://www.textcreationpartnership.org/faq/).
+
+----
+
+## Vrije Universiteit Amsterdam
+
+VOC GM NER corpus
+[Sophie Arnoult](https://research.vu.nl/en/persons/sophie-arnoult) (Creator), Lodewijk Petram (Contributor), [Piek Vossen](https://research.vu.nl/en/persons/piek-vossen) (Contributor), Dirk Roorda (Contributor), Jesse de Does (Contributor);
+[Vrije Universiteit Amsterdam](https://research.vu.nl/en/organisations/vrije-universiteit-amsterdam-2); [Language](https://research.vu.nl/en/organisations/language-2), [Network Institute](https://research.vu.nl/en/organisations/network-institute-2)
+
+<html>
+<body>
+<!--StartFragment--><h2 class="subheader" style="box-sizing: border-box; font-size: 1.625rem; color: rgb(50, 50, 50); font-weight: normal; margin: 15px 0px 5px; padding: 0px; font-family: &quot;Nexus Sans Pro&quot;, sans-serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Description</h2><div class="textblock" style="box-sizing: border-box; color: rgb(102, 102, 102); font-family: &quot;Nexus Sans Pro&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Corpus and training data for Named-Entity Recognition from the VOC General Letters. The corpus consist of a selection of letters from the Generale Missiven, a subset of the Overgebleven Brieven en Papieren corpus of the United East India Company (VOC). These letters were reports sent by governor generals and administrators of the VOC to the board, from locations where the VOC was active (Indonesia and other parts of Asia as well as South Africa). The letters for the current corpus were edited and digitalized by the Huygens Institute of Netherlands History between 1960 and 2007 as part of the Rijks Geschiedkundige Publicatiën (RGP) series. In this edition, letters were transcribed in part, while other parts were summarized. The data in the current package consist of a selection of these letters, spread in time, where the original text and modern additions (notes and passage summaries) are extracted into separate documents to allow for training on either the historical text or modern additions. The entities identified in the data are: persons, locations, organisations (mainly the VOC itself) and ships. These are completed with forms derived from location or religion names. The 'corpus' folder contains files for the historical text and modern notes of each letter, in CoNLL 2002 format, taking paragraphs or separate notes as units for segmentation. The 'datasplit_all_standard' folder contains training, validation and test data for the 'standard' NER experiment on all the data referred in the companion publication, splitting sequences longer than 256 subtokens. For more information, see Arnoult et. al, 2021. Batavia asked for advice. Pretrained language models for Named Entity Recognition in historical texts. In Proceedings of the 5th Joint SIGHUM Workshop on Computational Linguistics for Cultural Heritage, Social Sciences, Humanities and Literature. Code, intermediary data and more information on the collection process can be found on the cltl/voc-missives package on Zenodo and GitHub.</div><div class="dataset" style="box-sizing: border-box; margin-top: 15px; color: rgb(102, 102, 102); font-family: &quot;Nexus Sans Pro&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
+Date made available | 2022
+-- | --
+VU
+1 Jan 2021 - 22 Sept 2021
+Asia
+
+</div><!--EndFragment-->
+</body>
+</html>
+
+----
