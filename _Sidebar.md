@@ -22,7 +22,7 @@
 
 [History prompt library](https://github.com/Addaci/marinelives-collaboratory/wiki/History-prompt-library)
 
-[History training data sets](https://github.com/Addaci/marinelives-collaboratory/wiki/Training-Data-Sets)
+[History domain training data sets](https://github.com/Addaci/marinelives-collaboratory/wiki/History-domain-training-data-sets)
 
 [Introduction to machine learning for historians](https://github.com/Addaci/marinelives-collaboratory/wiki/Introduction-to-machine-learning-for-historians)
 
