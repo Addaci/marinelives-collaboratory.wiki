@@ -12,6 +12,8 @@ The platform also provides a comprehensive suite of tools and libraries, such as
 
 [Hugging Face website](https://huggingface.co/)
 
+[The LLM Evaluation Guidebook](https://github.com/huggingface/evaluation-guidebook)
+
 [Model Hub](https://huggingface.co/models)
 
 [Documentation](https://huggingface.co/docs)
