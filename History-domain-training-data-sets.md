@@ -7,6 +7,8 @@
 
 * **Common Crawl**
 
+* **Early English Books Online (EEBO-ProQuest)**
+
 * **Evans-TCP**
 
 * **Hathitrust**
@@ -26,8 +28,6 @@
 ## **[BHOL](https://www.british-history.ac.uk/)**
 
 British History Online is a collection of nearly 1300 volumes of primary and secondary content relating to British and Irish history, and histories of empire and the British world. BHO also provides access to 40,000 images and 10,000 tiles of historic maps of the British Isles.
-
-**Resources:"" (1) API
 
 ----
 
@@ -140,15 +140,7 @@ The [American Antiquarian Society](http://www.americanantiquarian.org/) (AAS), a
 
 ----
 
-## [Hathitrust](https://www.hathitrust.org/)
-
-[PLACE HOLDER]
-
-**Resources:** (1) API
-
-----
-
-## EEBO
+## [Early English Books Online (EEBO-ProQuest)](https://proquest.libguides.com/eebopqp/content)
 
 From the first book published in English through the age of Spenser and Shakespeare, Early English Books Online (EEBO) contains over 146,000 titles listed in Pollard & Redgrave's Short-Title Catalogue (1475-1640) and Wing's Short-Title Catalogue (1641-1700) and their revised editions, as well as the Thomason Tracts (1640-1661) collection and the Early English Books Tract Supplement. Libraries possessing this collection find they are able to fulfill the most exhaustive research requirements of graduate scholars in many subject areas, including English literature, history, philosophy, linguistics, theology, music, fine arts, education, mathematics, and science.
 
@@ -160,6 +152,14 @@ Early English Books Online resides on the ProQuest Platform. For additional info
 [EEBO Wing 146 - content release December 12, 2022.](https://proquest.libguides.com/ld.php?content_id=69780780)
 [EEBO New content release in 2021](https://proquest.libguides.com/ld.php?content_id=65501712)
 [EEBO 2020 release details and title samples](https://proquest.libguides.com/ld.php?content_id=58559998)
+
+**Resources:** (1) API
+
+----
+
+## [Hathitrust](https://www.hathitrust.org/)
+
+[PLACE HOLDER]
 
 **Resources:** (1) API
 
@@ -181,15 +181,45 @@ Post-processing: L. Dokter, M. Gutierrez Rojas, S. Koopmans and F. Gutierrez Roj
 
 ## IIIF
 
-[PLACE HOLDER]
+IIIF is a way to standardize the delivery of images and audio/visual files from servers to different environments on the Web where they can then be viewed and interacted with in many ways.
+
+Modern Web browsers understand how to display formats like .jpg and .mp4 at defined sizes, but cannot do much else. The IIIF specifications align with general Web standards that define how all browsers work to enable richer functionality beyond viewing an image or audio/visual files. For images, that means enabling deep zoom, comparison, structure (i.e., for an object such as a book, structure = page order) and annotation. For audio/visual materials, that means being able to deliver complex structures (such as several reels of film that make up a single movie) along with things like captions, transcriptions/translations, annotations, and more.
+
+IIIF makes these objects work in a consistent way. That enables portability across viewers, the ability to connect and unite materials across institutional boundaries, and more.
+
+There are two main components to IIIF: delivering digital objects to sites and viewing them:
+
+**Delivering objects:** The Image API defines how image servers deliver image pixels to a viewer. It allows the image to be sent as a full-sized image or as a smaller size, a zoomed portion, a rotated view, or as a black and white version. All of these settings are designated by changing portions of the URL for an Image API resource. To try it out for yourself, head over to this [Image API Playrground](https://www.learniiif.org/image-api/playground) and adjust some of the Image API parameters to see how they work with real images.
+
+The Image API can be implemented on its own (most commonly to enable fast, deep zoom of very high resolution files like TIF and JP2000), or alongside the Presentation API for additional viewing capabilities.
+
+**Viewing objects:** The Presentation API attaches basic metadata and structure to digital objects, defining how they appear in viewers. It does this via the Manifest, a JSON file which bundles up all the different elements of an IIIF object (such as a single image, or a series of images) with basic metadata (like title, description, and rights information) and structural information (such as page order). ([See the glossary below](https://iiif.io/get-started/how-iiif-works/#key-concepts-youll-encounter-when-working-with-iiif) for more definitions of common IIIF terms.)
+
+There are many [IIIF viewers](https://iiif.io/get-started/iiif-viewers/). Some are general purpose tools while others specialize in particular kinds of content or functionality. IIIF-compatible viewers generally allow users to pan, zoom, rotate, and resize image objects, and play audio/visual files. Some allow annotation with text, audio, location, and more. Others allow comparison of objects from a single collection side-by-side (or even objects from multiple collections if the object’s Manifest is made available to users).
+
+Resources: (1) [IIIF API specification](https://iiif.io/api/) (2) [How IIIF works](https://iiif.io/get-started/how-iiif-works/)
 
 ----
 
 ## Library of Congress
 
-[PLACE HOLDER]
 
-**Resources:** (1) API
+The Library of Congress makes three different loc.gov APIs available to the public:
+
+JSON/YAML for loc.gov: The [loc.gov](https://loc.gov/) API provides structured data about Library of Congress collections. The API was originally designed to power the loc.gov website, but in addition to providing HTML for the website it can provide a wealth of information in JSON format.
+Sitemaps: A sitemap provides information on the relationships between the pages, videos, images and other resources on a website. They are primarily used to inform search engines about the pages that are available for crawling. It is expressed as an XML file listing URLs and their associated metadata. Conventionally, sitemaps are not described as APIs but it's convenient to discuss them in relationship to other LC APIs since they are also used for automated interactions, especially by web crawlers.
+
+Microservices: A microservice is a limited-purpose computer system written to carry out a specific role and using a lightweight API. The three microservices described on this page fall into three categories: Text Services, Image Services, and Streaming Services.
+
+Text Services provides an API for accessing full text OCR, word coordinates and context snippets on [loc.gov](https://loc.gov/).
+Image Services provides an IIIF-compliant API for accessing and manipulating images from the Library of Congress.
+Streaming Services provides an audio and video (A/V) delivery API for the Library of Congress.
+Additional APIs
+
+In addition to the loc.gov API, there are other APIs and machine-readable data services maintained by the Library separately from the loc.gov API. A number of them are detailed under [Additional APIs and Services](https://www.loc.gov/apis/additional-apis/).
+
+Additional Resources
+For more guidance on using the Library's web applications, APIs, and other data services to explore digital collections, see the [Guide to Digital Scholarship at the Library of Congress](https://guides.loc.gov/digital-scholarship/accessing-digital-materials).
 
 ----
 
