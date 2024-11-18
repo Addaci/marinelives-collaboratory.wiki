@@ -1,41 +1,13 @@
-## **[Common Crawl](https://commoncrawl.org/overview)**
+TABLE OF CONTENTS
+(alphabetical)
 
-### Wikipedia entry: Common Crawl
+* Common Corpus
 
-Link to [Wikipedia article: Common Crawl](https://en.wikipedia.org/wiki/Common_Crawl)
-
-Common Crawl is a [nonprofit](https://en.wikipedia.org/wiki/Nonprofit_organization) [501(c)(3)](https://en.wikipedia.org/wiki/501(c)_organization#501.28c.29.283.29) organization that [crawls](https://en.wikipedia.org/wiki/Web_crawler) the web and freely provides its archives and datasets to the public.[[1]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-latimes-1)[[2]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-pressheretv-2) Common Crawl's [web archive](https://en.wikipedia.org/wiki/Web_archiving) consists of [petabytes](https://en.wikipedia.org/wiki/Petabyte) of data collected since 2008.[[3]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-ready-3) It completes crawls generally every month.[[4]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-theverge-4)
-
-Common Crawl was founded by [Gil Elbaz](https://en.wikipedia.org/wiki/Gil_Elbaz).[[5]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-twist-5) Advisors to the non-profit include [Peter Norvig](https://en.wikipedia.org/wiki/Peter_Norvig) and [Joi Ito](https://en.wikipedia.org/wiki/Joi_Ito).[[6]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-technologyreview-6) The organization's crawlers respect [nofollow](https://en.wikipedia.org/wiki/Nofollow) and [robots.txt](https://en.wikipedia.org/wiki/Robot_exclusion_standard) policies. Open source code for processing Common Crawl's data set is publicly available.
-
-The Common Crawl dataset includes copyrighted work and is distributed from the US under [fair use](https://en.wikipedia.org/wiki/Fair_use) claims. Researchers in other countries have made use of techniques such as shuffling sentences or referencing the common crawl dataset to work around copyright law in other [legal jurisdictions](https://en.wikipedia.org/wiki/Jurisdiction).[[7]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-7)
-
-English is the primary language for 46% of documents in the March 2023 version of the Common Crawl dataset. The next most common primary languages are German, Russian, Japanese, French, Spanish and Chinese, each with less than 6% of documents.[[8]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-8)
-
-### History
-
-[Amazon Web Services](https://en.wikipedia.org/wiki/Amazon_Web_Services) began hosting Common Crawl's archive through its Public Data Sets program in 2012.[[9]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-semanticweb_1-9)
-
-The organization began releasing [metadata](https://en.wikipedia.org/wiki/Metadata) files and the text output of the crawlers alongside [.arc](https://en.wikipedia.org/wiki/Heritrix#Arc_files) files in July 2012.[[10]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-semanticweb_2-10) Common Crawl's archives had only included .arc files previously.[[10]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-semanticweb_2-10)
-
-In December 2012, [blekko](https://en.wikipedia.org/wiki/Blekko) donated to Common Crawl search engine [metadata](https://en.wikipedia.org/wiki/Metadata) blekko had gathered from crawls it conducted from February to October 2012.[[11]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-semanticweb_3-11) The donated data helped Common Crawl "improve its crawl while avoiding spam, porn and the influence of excessive [SEO](https://en.wikipedia.org/wiki/Search_engine_optimization)."[[11]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-semanticweb_3-11)
-
-In 2013, Common Crawl began using the [Apache Software Foundation](https://en.wikipedia.org/wiki/Apache_Software_Foundation)'s [Nutch](https://en.wikipedia.org/wiki/Nutch) webcrawler instead of a custom crawler.[[12]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-ccnutch-12) Common Crawl switched from using .arc files to [.warc](https://en.wikipedia.org/wiki/Web_ARChive) files with its November 2013 crawl.[[13]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-ccnov2013-13)
-
-A filtered version of Common Crawl was used to train OpenAI's [GPT-3](https://en.wikipedia.org/wiki/GPT-3) language model, announced in 2020.[[14]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-14)
-
-### External links
-
-* [Common Crawl](http://commoncrawl.org) in California, United States
-
-* [Common Crawl GitHub Repository](https://github.com/commoncrawl/) with the crawler, libraries and example code
-
-* [Common Crawl Discussion Group](https://groups.google.com/forum/?fromgroups#!forum/common-crawl)
-* [Common Crawl Blog](https://commoncrawl.org/blog/)
+* Common Crawl
 
 ----
 
-## **[PleIAs-Common Corpus](https://huggingface.co/datasets/PleIAs/common_corpus)**
+## **[Common Corpus](https://huggingface.co/datasets/PleIAs/common_corpus)**
 
 Common Corpus is the largest open and permissible licensed text dataset, comprising over 2 trillion tokens (2,003,039,184,047 tokens). It is a diverse dataset, consisting of books, newspapers, scientific articles, government and legal documents, code, and more. 
 
@@ -92,3 +64,42 @@ Some of the dataset sources contain biased and toxic content, such as stereotype
 ### Personal and Sensitive Information
 
 We have attempted to remove personally identifiable information (PII). We primarily use [Microsoft Presidio](https://microsoft.github.io/presidio/), but make additional modifications to account for language- and country-specific considerations, such as European phone number formats.
+
+----
+
+## **[Common Crawl](https://commoncrawl.org/overview)**
+
+### Wikipedia entry: Common Crawl
+
+Link to [Wikipedia article: Common Crawl](https://en.wikipedia.org/wiki/Common_Crawl)
+
+Common Crawl is a [nonprofit](https://en.wikipedia.org/wiki/Nonprofit_organization) [501(c)(3)](https://en.wikipedia.org/wiki/501(c)_organization#501.28c.29.283.29) organization that [crawls](https://en.wikipedia.org/wiki/Web_crawler) the web and freely provides its archives and datasets to the public.[[1]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-latimes-1)[[2]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-pressheretv-2) Common Crawl's [web archive](https://en.wikipedia.org/wiki/Web_archiving) consists of [petabytes](https://en.wikipedia.org/wiki/Petabyte) of data collected since 2008.[[3]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-ready-3) It completes crawls generally every month.[[4]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-theverge-4)
+
+Common Crawl was founded by [Gil Elbaz](https://en.wikipedia.org/wiki/Gil_Elbaz).[[5]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-twist-5) Advisors to the non-profit include [Peter Norvig](https://en.wikipedia.org/wiki/Peter_Norvig) and [Joi Ito](https://en.wikipedia.org/wiki/Joi_Ito).[[6]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-technologyreview-6) The organization's crawlers respect [nofollow](https://en.wikipedia.org/wiki/Nofollow) and [robots.txt](https://en.wikipedia.org/wiki/Robot_exclusion_standard) policies. Open source code for processing Common Crawl's data set is publicly available.
+
+The Common Crawl dataset includes copyrighted work and is distributed from the US under [fair use](https://en.wikipedia.org/wiki/Fair_use) claims. Researchers in other countries have made use of techniques such as shuffling sentences or referencing the common crawl dataset to work around copyright law in other [legal jurisdictions](https://en.wikipedia.org/wiki/Jurisdiction).[[7]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-7)
+
+English is the primary language for 46% of documents in the March 2023 version of the Common Crawl dataset. The next most common primary languages are German, Russian, Japanese, French, Spanish and Chinese, each with less than 6% of documents.[[8]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-8)
+
+### History
+
+[Amazon Web Services](https://en.wikipedia.org/wiki/Amazon_Web_Services) began hosting Common Crawl's archive through its Public Data Sets program in 2012.[[9]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-semanticweb_1-9)
+
+The organization began releasing [metadata](https://en.wikipedia.org/wiki/Metadata) files and the text output of the crawlers alongside [.arc](https://en.wikipedia.org/wiki/Heritrix#Arc_files) files in July 2012.[[10]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-semanticweb_2-10) Common Crawl's archives had only included .arc files previously.[[10]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-semanticweb_2-10)
+
+In December 2012, [blekko](https://en.wikipedia.org/wiki/Blekko) donated to Common Crawl search engine [metadata](https://en.wikipedia.org/wiki/Metadata) blekko had gathered from crawls it conducted from February to October 2012.[[11]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-semanticweb_3-11) The donated data helped Common Crawl "improve its crawl while avoiding spam, porn and the influence of excessive [SEO](https://en.wikipedia.org/wiki/Search_engine_optimization)."[[11]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-semanticweb_3-11)
+
+In 2013, Common Crawl began using the [Apache Software Foundation](https://en.wikipedia.org/wiki/Apache_Software_Foundation)'s [Nutch](https://en.wikipedia.org/wiki/Nutch) webcrawler instead of a custom crawler.[[12]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-ccnutch-12) Common Crawl switched from using .arc files to [.warc](https://en.wikipedia.org/wiki/Web_ARChive) files with its November 2013 crawl.[[13]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-ccnov2013-13)
+
+A filtered version of Common Crawl was used to train OpenAI's [GPT-3](https://en.wikipedia.org/wiki/GPT-3) language model, announced in 2020.[[14]](https://en.wikipedia.org/wiki/Common_Crawl#cite_note-14)
+
+### External links
+
+* [Common Crawl](http://commoncrawl.org) in California, United States
+
+* [Common Crawl GitHub Repository](https://github.com/commoncrawl/) with the crawler, libraries and example code
+
+* [Common Crawl Discussion Group](https://groups.google.com/forum/?fromgroups#!forum/common-crawl)
+* [Common Crawl Blog](https://commoncrawl.org/blog/)
+
+----
