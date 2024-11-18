@@ -22,6 +22,8 @@
 
 [History prompt library](https://github.com/Addaci/marinelives-collaboratory/wiki/History-prompt-library)
 
+[History training data sets](https://github.com/Addaci/marinelives-collaboratory/wiki/Training-Data-Sets)
+
 [Introduction to machine learning for historians](https://github.com/Addaci/marinelives-collaboratory/wiki/Introduction-to-machine-learning-for-historians)
 
 [MarineLives and machine transcription](https://github.com/Addaci/marinelives-collaboratory/wiki/MarineLives--and-machine-transcription)
@@ -31,7 +33,5 @@
 [New skill set for historians? July 19, 2024 talk](https://github.com/Addaci/marinelives-collaboratory/wiki/A-New-Skill-Set-for-Historians%3F)
 
 [Prompt engineering](https://github.com/Addaci/marinelives-collaboratory/wiki/Prompt-engineering)
-
-[Training data sets](https://github.com/Addaci/marinelives-collaboratory/wiki/Training-Data-Sets)
 
 [Useful tools](https://github.com/Addaci/marinelives-collaboratory/wiki/Useful-tools)
