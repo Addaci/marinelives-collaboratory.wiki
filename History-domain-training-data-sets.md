@@ -9,6 +9,8 @@
 
 * **Early English Books Online (EEBO-ProQuest)**
 
+* **Europeana APIs**
+
 * **Evans-TCP**
 
 * **Hathitrust**
@@ -128,21 +130,11 @@ A filtered version of Common Crawl was used to train OpenAI's [GPT-3](https://en
 * [Common Crawl GitHub Repository](https://github.com/commoncrawl/) with the crawler, libraries and example code
 
 * [Common Crawl Discussion Group](https://groups.google.com/forum/?fromgroups#!forum/common-crawl)
+
 * [Common Crawl Blog](https://commoncrawl.org/blog/)
 
 ----
 
-## [Evans-TCP](https://textcreationpartnership.org/tcp-texts/evans-tcp-evans-early-american-imprints/)
-
-Evans Early American Imprints (Evans) TCP. [Evans-TCP](http://quod.lib.umich.edu/e/evans), a partnership among the TCP,  the Readex division of NewsBank, and the American Antiquarian Society (AAS), created 5,000 accurately keyed and fully searchable SGML/XML text editions from among the 40,000 titles available in the online Evans Early American Imprints collection (series I).
-
-[Readex](http://www.readex.com/readex/) and AAS undertook a project to digitize the entire Evans collection, which now includes every item previously issued in microform, plus a series of supplements drawn from both the AAS collection and that of the Library Company of Philadelphia — some 1,200 additional works located, catalogued, and digitized since completion of the earlier effort (a total of more than 36,000 works and 2,400,000 images). The comprehensive online version of “Evans”  uses OCR technology to support searching the full text of the corpus. As with the ECCO materials, therefore (much of it contemporary with the Evans materials), the task of Evans-TCP was not to produce the first ever searchable text, but to produce more accurate, more reliably searchable text of a subset of the entire body of pre-1800 American imprints.
-
-The TCP sought initially to convert 6,000 (and ended up converting 5,000) of the most frequently studied books from the Evans bibliography.  Selection of items to transcribe was left entirely to the AAS, drawing on its already significant knowledge of these materials and its contacts with relevant specialists and scholars. It is our belief that by relying on the expertise (as well as on the catalogue records) of the AAS, Evans-TCP was able to provide a diverse text collection comprising the best possible core of significant titles. With the support of more than 90 institutions, Evans-TCP keyed and encoded 4,977 early American texts, which are available online to the public at large through either [interactive search](http://quod.lib.umich.edu/e/evans/) or [bulk download](https://umich.box.com/s/vael0mzdioctraixuglh).
-
-The [American Antiquarian Society](http://www.americanantiquarian.org/) (AAS), a learned society and research library founded in 1812, is the third oldest historical organization in the United States and the first to be national rather than regional in its purpose and the scope of its collections. It preserves the largest single collection of printed source material relating to the history, literature, and culture of the first 250 years of what is now the United States, and holds copies of nearly two-thirds of all books, pamphlets, and broadsides known to have been printed in this country between 1640 and 1821. In partnership with Readex (a division of NewsBank), AAS produced what has been called one of the most important microform collections ever, a reproduction of the contents of titles listed in Charles Evans’ bibliography of American imprints through 1800.
-
-----
 
 ## [Early English Books Online (EEBO-ProQuest)](https://proquest.libguides.com/eebopqp/content)
 
@@ -161,11 +153,53 @@ Early English Books Online resides on the ProQuest Platform. For additional info
 
 ----
 
+## [Europeana APIs](https://europeana.atlassian.net/wiki/spaces/EF/pages/2385313793/Europeana+APIs+Documentation)
+
+Europeana provides access to diverse historical datasets, including digitized manuscripts, books, photographs, and artwork, suitable for training Historical Large Language Models (HLLMs). Utilizing these resources, HLLMs can achieve a deeper understanding of historical language, cultural contexts, and societal norms, leading to improved accuracy in generating historical text, translating historical documents, and analyzing historical trends. Europeana offers APIs for programmatic access to its collections, including:
+
+* [Search API](https://pro.europeana.eu/page/search)
+
+* [Record API](https://pro.europeana.eu/page/record)
+
+* [Entity API](https://europeana.atlassian.net/wiki/spaces/EF/pages/2324561923)
+
+* [Annotations API](https://europeana.atlassian.net/wiki/spaces/EF/pages/2385870851)
+
+* [IIIF API](https://pro.europeana.eu/page/iiif)
+
+* [SPARQL API](https://europeana.atlassian.net/wiki/spaces/EF/pages/2385870903)
+
+* [Dataset download and OAI-PMH service](https://europeana.atlassian.net/wiki/spaces/EF/pages/2324463617/Dataset+download+and+OAI-PMH+service)
+
+* [Thumbnail API](https://europeana.atlassian.net/wiki/spaces/EF/pages/2480209953)
+
+* [Recommendations API](https://europeana.atlassian.net/wiki/spaces/EF/pages/2493743112)
+
+* [User set API](https://europeana.atlassian.net/wiki/spaces/EF/pages/2486960140)
+
+----
+
+## [Evans-TCP](https://textcreationpartnership.org/tcp-texts/evans-tcp-evans-early-american-imprints/)
+
+Evans Early American Imprints (Evans) TCP. [Evans-TCP](http://quod.lib.umich.edu/e/evans), a partnership among the TCP,  the Readex division of NewsBank, and the American Antiquarian Society (AAS), created 5,000 accurately keyed and fully searchable SGML/XML text editions from among the 40,000 titles available in the online Evans Early American Imprints collection (series I).
+
+[Readex](http://www.readex.com/readex/) and AAS undertook a project to digitize the entire Evans collection, which now includes every item previously issued in microform, plus a series of supplements drawn from both the AAS collection and that of the Library Company of Philadelphia — some 1,200 additional works located, catalogued, and digitized since completion of the earlier effort (a total of more than 36,000 works and 2,400,000 images). The comprehensive online version of “Evans”  uses OCR technology to support searching the full text of the corpus. As with the ECCO materials, therefore (much of it contemporary with the Evans materials), the task of Evans-TCP was not to produce the first ever searchable text, but to produce more accurate, more reliably searchable text of a subset of the entire body of pre-1800 American imprints.
+
+The TCP sought initially to convert 6,000 (and ended up converting 5,000) of the most frequently studied books from the Evans bibliography.  Selection of items to transcribe was left entirely to the AAS, drawing on its already significant knowledge of these materials and its contacts with relevant specialists and scholars. It is our belief that by relying on the expertise (as well as on the catalogue records) of the AAS, Evans-TCP was able to provide a diverse text collection comprising the best possible core of significant titles. With the support of more than 90 institutions, Evans-TCP keyed and encoded 4,977 early American texts, which are available online to the public at large through either [interactive search](http://quod.lib.umich.edu/e/evans/) or [bulk download](https://umich.box.com/s/vael0mzdioctraixuglh).
+
+The [American Antiquarian Society](http://www.americanantiquarian.org/) (AAS), a learned society and research library founded in 1812, is the third oldest historical organization in the United States and the first to be national rather than regional in its purpose and the scope of its collections. It preserves the largest single collection of printed source material relating to the history, literature, and culture of the first 250 years of what is now the United States, and holds copies of nearly two-thirds of all books, pamphlets, and broadsides known to have been printed in this country between 1640 and 1821. In partnership with Readex (a division of NewsBank), AAS produced what has been called one of the most important microform collections ever, a reproduction of the contents of titles listed in Charles Evans’ bibliography of American imprints through 1800.
+
+----
+
 ## [Hathitrust](https://www.hathitrust.org/)
 
-[PLACE HOLDER]
+HathiTrust Digital Library provides a sizeable repository of digitized material suitable for training Historical Large Language Models (HLLMs).  Its extensive collection, comprising books, journals, and other textual resources, offers diverse linguistic and stylistic examples across various historical periods.  HathiTrust offers programmatic access to its data through APIs, including the Bibliographic API and the Data API. These APIs facilitate efficient data retrieval for research and development purposes.
 
-**Resources:** (1) API
+The HathiTrust Data API can be used to retrieve content (page images, OCR, and in some cases whole volume packages), as well as metadata for HathiTrust volumes. There are two methods of accessing the Data API: via a [Web client](http://babel.hathitrust.org/cgi/htdc), requiring authentication (users who are not members of a HathiTrust partner institution must sign up for a [University of Michigan "Friend" Account](http://www.itd.umich.edu/itcsdocs/s4316/)), and programmatically using an access key that can be obtained at http://babel.hathitrust.org/cgi/kgs/request. Complete documentation of the API is available below. Version 2 is the most recent version.
+
+Data API Documentation: Version 2, Revised 26 May, 2015 - [Download PDF](https://old.www.hathitrust.org/documents/hathitrust-data-api-v2_20150526.pdf)
+
+Data API related applications - Key Generation Service (for programmatic use) and Web client - [Download PDF](https://old.www.hathitrust.org/documents/hathitrust-data-api-v2-relatedapps.pdf)
 
 ----
 
@@ -203,7 +237,7 @@ Post-processing: L. Dokter, M. Gutierrez Rojas, S. Koopmans and F. Gutierrez Roj
 
 ----
 
-## IIIF
+## [IIIF](https://iiif.io/get-started/how-iiif-works/)
 
 IIIF is a way to standardize the delivery of images and audio/visual files from servers to different environments on the Web where they can then be viewed and interacted with in many ways.
 
@@ -267,8 +301,19 @@ Additional APIs
 
 In addition to the loc.gov API, there are other APIs and machine-readable data services maintained by the Library separately from the loc.gov API. A number of them are detailed under [Additional APIs and Services](https://www.loc.gov/apis/additional-apis/).
 
-Additional Resources
-For more guidance on using the Library's web applications, APIs, and other data services to explore digital collections, see the [Guide to Digital Scholarship at the Library of Congress](https://guides.loc.gov/digital-scholarship/accessing-digital-materials).
+[Congress.gov API](https://www.loc.gov/apis/additional-apis/congress-dot-gov-api/): The Congress.gov Application Programming Interface (API) provides a method for Congress and the public to view, retrieve, and re-use machine-readable data from collections available on Congress.gov.
+
+[NLS BARD API](https://www.loc.gov/apis/additional-apis/nlsbard-api/): An API for the BARD service of the National Library Service for the Blind and Print Disabled.
+
+[Chronicling America API](https://www.loc.gov/apis/additional-apis/chronicling-america-api/): An API for Chronicling America
+
+[PPOC - JSON HTTP API](https://www.loc.gov/apis/additional-apis/prints-and-photographs-api/): An API for the Prints and Photographs Online Catalog
+
+[Linked Data Service](https://www.loc.gov/apis/additional-apis/linked-data-service/): A Linked Data Service for Authority and Bibliographic Metadata
+
+[Search/Retrieval via URL](https://www.loc.gov/apis/additional-apis/search-retrieval-via-url/): Search/Retrieval via URL (SRU) servers, including the Z39.50 gateway to the Library catalog.
+
+**Additional Resources:** For more guidance on using the Library's web applications, APIs, and other data services to explore digital collections, see the [Guide to Digital Scholarship at the Library of Congress](https://guides.loc.gov/digital-scholarship/accessing-digital-materials).
 
 ----
 
