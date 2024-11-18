@@ -1,6 +1,6 @@
 ### Prompt library organized by type of prompts
 
-### `Analyze` `Categorize` `Contextualize` `Expand` `Extract` `Geotag` `Interrogate` `Link` `Map` `Modernize` `Role play` `Structure` `Summarize` `Translate`
+### `Analyze` `Categorize` `Contextualize` `Correct` `Expand` `Extract` `Geotag` `Interrogate` `Link` `Map` `Modernize` `Role play` `Structure` `Summarize` `Translate`
 
 ----
 
@@ -45,7 +45,7 @@
 
 ----
 
-### Correct
+### `Correct`
 
 *Synonyms:*
 
