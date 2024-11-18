@@ -24,4 +24,6 @@ The platform also provides a comprehensive suite of tools and libraries, such as
 
 ### Blog articles
 
+[Guilherme Penedo,](https://huggingface.co/guipenedo) [Hynek Kydlíček,](https://huggingface.co/hynky) [Loubna Ben Allal,](https://huggingface.co/loubnabnl) [Anton Lozhkov,](https://huggingface.co/anton-l) [Colin Raffel,](https://huggingface.co/craffel) [Leandro Werra,](https://huggingface.co/lvwerra) [Thomas Wolf](https://huggingface.co/thomwolf), [FineWeb: decanting the web for the finest text data at scale, May 31, 2024](https://huggingface.co/spaces/HuggingFaceFW/blogpost-fineweb-v1)
+
 [Share your open ML datasets on Hugging Face Hub!, Blog article, November 12, 2024](https://huggingface.co/blog/researcher-dataset-sharing)
