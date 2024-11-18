@@ -24,6 +24,8 @@
 
 [History domain training data sets](https://github.com/Addaci/marinelives-collaboratory/wiki/History-domain-training-data-sets)
 
+[Hugging Face](https://github.com/Addaci/marinelives-collaboratory/wiki/Hugging-Face)
+
 [Introduction to machine learning for historians](https://github.com/Addaci/marinelives-collaboratory/wiki/Introduction-to-machine-learning-for-historians)
 
 [MarineLives and machine transcription](https://github.com/Addaci/marinelives-collaboratory/wiki/MarineLives--and-machine-transcription)
