@@ -25,7 +25,7 @@
 
 ## **[BHOL](https://www.british-history.ac.uk/)**
 
-[PLACE HOLDER]
+British History Online is a collection of nearly 1300 volumes of primary and secondary content relating to British and Irish history, and histories of empire and the British world. BHO also provides access to 40,000 images and 10,000 tiles of historic maps of the British Isles.
 
 **Resources:"" (1) API
 
