@@ -45,6 +45,20 @@
 
 ----
 
+### Correct
+
+*Synonyms:*
+
+**Use Case**
+
+* Correct this raw HTR deposition
+* Correct these five raw HTR depositions
+
+**Prompt models**
+* [Clean up and summarize raw HTR in batches](https://github.com/Addaci/marinelives-collaboratory/wiki/Batch-processing-of-raw-HTR-for-clean-up-and-summarization)
+
+----
+
 ### `Expand`
 
 *Synonyms:* develop; extend
@@ -162,7 +176,7 @@
 
 **Prompt models:**
 
-
+[PLACE HOLDER]
 ----
 
 ### `Structure`
@@ -189,7 +203,11 @@
 
 **Prompt models:**
 
-[PLACE HOLDER]
+[Analytical ontological summarization prompt](https://github.com/Addaci/marinelives-collaboratory/wiki/Analytical-ontological-summarization-prompt)
+
+[Clean up and summarize raw HTR in batches](https://github.com/Addaci/marinelives-collaboratory/wiki/Batch-processing-of-raw-HTR-for-clean-up-and-summarization)
+
+[Narrative summarization prompt](https://github.com/Addaci/marinelives-collaboratory/wiki/Barbary-pirate-narrative-summarization-prompt)
 
 ----
 
@@ -202,3 +220,6 @@
 * Translate this Spanish article into French
 * Translate this [Primum Decretum](https://www.lsd.law/define/primum-decretum) into English
 
+** Prompt models
+
+[PLACE HOLDER]
