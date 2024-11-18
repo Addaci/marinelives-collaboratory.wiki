@@ -13,6 +13,8 @@
 
 * **Hathitrust**
 
+* **Historic England APIs**
+
 * **Huygens Institute**
 
 * **Library of Congress**
@@ -162,6 +164,24 @@ Early English Books Online resides on the ProQuest Platform. For additional info
 [PLACE HOLDER]
 
 **Resources:** (1) API
+
+----
+
+## [Historic England APIs](https://www.api.gov.uk/he/#historic-england)
+
+The API catalogue contains the following 6 Historic England (HE) APIs:
+
+[Conservation Areas](https://www.api.gov.uk/he/conservation-areas/)
+
+[Greater London Archaeological Priority Areas (APAs)](https://www.api.gov.uk/he/greater-london-archaeological-priority-areas-apas/)
+
+[Historic England Aerial Investigation Mapping data](https://www.api.gov.uk/he/historic-england-aerial-investigation-mapping-data/)
+
+[Historic England Heritage at Risk Register 2021](https://www.api.gov.uk/he/historic-england-heritage-at-risk-register-2021/)
+
+[Historic England Heritage at Risk Register 2022](https://www.api.gov.uk/he/historic-england-heritage-at-risk-register-2022/)
+
+[National Heritage List for England (NHLE)](https://www.api.gov.uk/he/national-heritage-list-for-england-nhle/)
 
 ----
 
