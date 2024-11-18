@@ -69,6 +69,8 @@
 
 **Fine-tuning:** Adapting a pre-trained large language model (LLM) to a specific task or domain by training it on additional data. Fine-tuning can significantly improve the performance of an LLM for a particular application.
 
+**FineWeb:** FineWeb, a new, large-scale (15-trillion tokens, 44TB disk space) dataset for LLM pretraining. [FineWeb](https://huggingface.co/datasets/HuggingFaceFW/fineweb) is derived from 96 CommonCrawl snapshots and produces better-performing LLMs than other open pretraining datasets.
+
 ------------
 
 ### **G**
