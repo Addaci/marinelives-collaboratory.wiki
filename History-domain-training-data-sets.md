@@ -17,6 +17,8 @@
 
 * **Huygens Institute**
 
+* **Internet Archives APIs**
+
 * **Library of Congress**
 
 * **National Archives (TNA)**
@@ -220,6 +222,32 @@ The Image API can be implemented on its own (most commonly to enable fast, deep 
 There are many [IIIF viewers](https://iiif.io/get-started/iiif-viewers/). Some are general purpose tools while others specialize in particular kinds of content or functionality. IIIF-compatible viewers generally allow users to pan, zoom, rotate, and resize image objects, and play audio/visual files. Some allow annotation with text, audio, location, and more. Others allow comparison of objects from a single collection side-by-side (or even objects from multiple collections if the object’s Manifest is made available to users).
 
 Resources: (1) [IIIF API specification](https://iiif.io/api/) (2) [How IIIF works](https://iiif.io/get-started/how-iiif-works/)
+
+----
+
+## [Internet Archive APIs](https://archive.org/developers/)
+
+The Internet Archive is a non-profit digital library with a vast collection of digitized materials, including websites, books, audio recordings, and software. This makes it a valuable source of historical domain data for fine-tuning language models. By training on this data, language models can learn the nuances of language use across different time periods and contexts, improving their ability to understand and generate historically accurate text.
+
+The Internet Arcxhive offers a variety of APIs to access and interact with their vast collection of digital materials. Here are some of the key APIs they provide:   
+
+[Metadata API:](https://rclone.org/internetarchive/#:~:text=About%20metadata,file%20metadata%20on%20Internet%20Archive.) This allows you to fetch and update metadata for items in the archive. You can get information like titles, descriptions, creators, and dates.   
+
+Files API: This API lets you access the actual files stored in the archive, such as books, movies, audio recordings, and software. 
+  
+[Wayback Machine API:] This API allows you to interact with the Wayback Machine, enabling you to check if a URL is archived and access snapshots of web pages from the past. 
+  
+Item API: This allows you to create items, upload files, and manage metadata.
+   
+Tasks API: This API provides information about running, pending, and completed tasks.
+
+Reviews API: This API allows registered users to store and retrieve reviews of items.
+
+Relationships API: This API allows you to create relationships between items in the archive.
+
+You can find more information about these APIs and their documentation on the Internet Archive Developer Portal: https://archive.org/developers/
+
+**Resources:** (1) [Documentation for public APIs at Internet Archive](https://blog.archive.org/2018/12/13/documentation-for-public-apis-at-the-internet-archive/#:~:text=Although%20not%20entirely%20uniform%2C%20these,consume%20and%20repurpose%20metadata%20and) (2) [Downloading in bulk using wget](http://blog.archive.org/2012/04/26/downloading-in-bulk-using-wget/) (3) [Metadata read and write APIs](https://blog.archive.org/2013/07/04/metadata-api/) (4) [Internet Archive Developer Portal](https://archive.org/developers/)
 
 ----
 
