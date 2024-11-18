@@ -155,6 +155,8 @@
 
 **OpenAI Models:** This refers to the various AI models developed by OpenAI, a leading artificial intelligence research company. OpenAI is known for creating a range of models, including the GPT series, DALL-E (image generation), and Codex (code generation). 
 
+**Opendata Commons:** Open Data Commons (ODC) provides a suite of licenses and legal tools that facilitate the open sharing and use of data. These licenses help data creators clearly define the conditions under which their data can be used, reused, and redistributed, promoting transparency and encouraging wider access to valuable datasets.
+
 ------------
 
 ### **P**
