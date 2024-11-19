@@ -21,8 +21,8 @@ Some speculative thoughts:
 * Best way is to work collaboratively on small chunks of text with close supervision and correction, accumulating process and preferences in GPT4o memory
 * Highly detailed painstaking development of processes is very fruitful for the user to clarify a process
 
-#SYSTEMATIC REVIEW & META-ANALYSIS **NEW**
+#SYSTEMATIC REVIEW & META-ANALYSIS
 
-#SUPPORT MULTI-LINGUAL COMMUNITIES **NEW**
+#SUPPORT MULTI-LINGUAL COMMUNITIES
 * Break down intellectual silos
 * Opportunities for English speaking historians to access the documentary and cultural world of Arabic and Turkish
