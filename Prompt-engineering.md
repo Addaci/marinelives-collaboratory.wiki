@@ -55,7 +55,7 @@ Let's take a look at a [complex nested prompt](https://github.com/Addaci/marinel
 
 * You can access sample depositions from the English High Court of Admiralty [here](http://www.marinelives.org/wiki/HCA_13/70)
 
-* How does his analytical ontological prompt differ from Abi's narrative summarization prompt?
+* How does this analytical ontological prompt differ from Abi's narrative summarization prompt?
 
 * What techniques do the two prompts use?
 
