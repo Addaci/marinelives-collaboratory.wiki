@@ -21,7 +21,7 @@ TABLE OF CONTENTS
 ### 2. Archival research workflow
 
 ## **E. Techniques**
-### 1. Prompting
+### 1. [Prompt engineering](https://github.com/Addaci/marinelives-collaboratory/wiki/Prompt-engineering)
 ### 2. Fine-tuning
 ### 3. Retrieval Augmented Generation 
 
