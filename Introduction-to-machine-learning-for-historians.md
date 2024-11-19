@@ -8,7 +8,7 @@ TABLE OF CONTENTS
 ### 5. Knowledge Graphs
 
 ## **B. Environments**
-### 1. Hugging Face
+### 1. [Hugging Face](https://github.com/Addaci/marinelives-collaboratory/wiki/Hugging-Face)
 ### 2. GitHub
 
 ## **C. Documents and metadata**
