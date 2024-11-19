@@ -1,7 +1,7 @@
 TABLE OF CONTENTS
 
 ## **A. Technology**
-### 1. Adoption of technology
+### 1. [Adoption of technology](https://github.com/Addaci/marinelives-collaboratory/wiki/Adoption-of-technology)
 ### 2. Digital libraries and Digital archives
 ### 3. Large Language Models
 ### 4. Vectorbases
