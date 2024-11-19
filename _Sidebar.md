@@ -26,6 +26,8 @@
 
 [Hugging Face](https://github.com/Addaci/marinelives-collaboratory/wiki/Hugging-Face)
 
+[Impact](https://github.com/Addaci/marinelives-collaboratory/wiki/Impact)
+
 [Introduction to machine learning for historians](https://github.com/Addaci/marinelives-collaboratory/wiki/Introduction-to-machine-learning-for-historians)
 
 [MarineLives and machine transcription](https://github.com/Addaci/marinelives-collaboratory/wiki/MarineLives--and-machine-transcription)
