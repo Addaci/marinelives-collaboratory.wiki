@@ -59,7 +59,7 @@ TABLE OF CONTENTS
 ### 1. Near future
 ### 2. [MarineLives Collaboratory](https://github.com/Addaci/marinelives-collaboratory/wiki)
 
-## **General bibliography**
+## **[General bibliography](https://github.com/Addaci/marinelives-collaboratory/wiki/General-Bibliography:-Machine-learning-and-Historical-Research)**
 
 ## **Topical bibliography**
 
