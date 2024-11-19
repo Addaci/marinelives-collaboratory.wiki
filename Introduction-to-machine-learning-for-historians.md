@@ -57,7 +57,7 @@ TABLE OF CONTENTS
 
 ## **J. Looking ahead**
 ### 1. Near future
-### 2. MarineLives Collaboratory
+### 2. [MarineLives Collaboratory](https://github.com/Addaci/marinelives-collaboratory/wiki)
 
 ## **General bibliography**
 
