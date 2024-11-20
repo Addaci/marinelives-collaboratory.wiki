@@ -10,9 +10,11 @@ The goals of the collaboratory are to
 
 Over the next three weeks we will be adding content to our Introduction to Machine Learning for Historians. You can see the Table of Contents and a General Bibliography in the accompanying wiki pages.
 
-**[Curriculum](https://github.com/Addaci/marinelives-collaboratory/wiki/Curriculum)**
-
 **[Bibliography](https://github.com/Addaci/marinelives-collaboratory/wiki/General-Bibliography:-Machine-learning-and-Historical-Research)**
+
+**[Collaboratory members](https://github.com/Addaci/marinelives-collaboratory/wiki/Collaboratory-members)**
+
+**[Curriculum](https://github.com/Addaci/marinelives-collaboratory/wiki/Curriculum)**
 
 **[Historical Research Use Cases](https://github.com/Addaci/marinelives-collaboratory/wiki/Historical-Research-Use-Cases)**
 
