@@ -1,3 +1,7 @@
+Weekly sessions on ZOOM: Tuesdays @ 4 pm UK time; 5 pm Paris, Berlin, Madrid; 11 am EST || Weekly office ZOOM drop-in to discuss student use cases: Thursdays @ 4 pm UK time; 5 pm Paris, Berlin, Madrid; 11 am EST
+
+----
+
 ### Proposed topics for November and December 2024:
 
 ** Tuesday, November 26th 2024: **[Prompt engineering](https://github.com/Addaci/marinelives-collaboratory/wiki/Prompt-engineering)**
