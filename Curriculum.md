@@ -10,7 +10,7 @@ Weekly sessions on ZOOM: Tuesdays @ 4 pm UK time; 5 pm Paris, Berlin, Madrid; 11
 
 ** Tuesday, December 10th 2024: **[Named entity extraction](https://github.com/Addaci/marinelives-collaboratory/wiki/Glossary#e)**
 
-** Tuesday, December 17th 2024: **Data; metadata; synthetic data**
+** Tuesday, December 17th 2024: **Data; synthetic data; metadata**
 
 ### Proposed topics for January 2025:
 
