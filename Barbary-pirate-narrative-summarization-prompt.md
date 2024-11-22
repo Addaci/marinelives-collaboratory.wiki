@@ -1,4 +1,4 @@
-### PROMPT (Claude 3.5 v3): Narrative summarization of English High Court of Admiralty deposition: Focus on Barbary Piracy
+### PROMPT: Claude 3.5 v3: Narrative summarization of English High Court of Admiralty deposition: Focus on Barbary Piracy
 
 <ins>Author: Abi Cunningham, University of York History Department, Thursday, Navember 14th, 2024</ins>
 
