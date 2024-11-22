@@ -84,7 +84,7 @@ Remember, historical documents can be ambiguous, and it's acceptable to express 
 
 ----
 
-## OUTPUT
+## EXAMPLE OUTPUT
 
 `<analysis>` 
 
