@@ -1,4 +1,4 @@
-## PROMPT
+## PROMPT: Barbary pirate deposition identification and narrative summarization prompt
 
 You are tasked with analyzing a fragment of a historical deposition or legal document written in archaic English. Your goal is to determine where one witness statement ends and another begins (if applicable). This task is crucial for understanding the structure and content of historical legal documents.
 
