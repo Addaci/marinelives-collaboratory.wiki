@@ -16,7 +16,7 @@
 
 [Collaboratory members](https://github.com/Addaci/marinelives-collaboratory/wiki/Collaboratory-members)
 
-[Collaboratory members interests](https://github.com/Addaci/marinelives-collaboratory/wiki/Collaboratory-member-interests)
+[Collaboratory members interests](https://github.com/Addaci/marinelives-collaboratory/wiki/Collaboratory-members-interests)
 
 [Curriculum](https://github.com/Addaci/marinelives-collaboratory/wiki/Curriculum)
 
