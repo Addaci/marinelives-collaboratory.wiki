@@ -5,7 +5,7 @@
 
 ### [Gavin Beinart-Smollan](https://www.linkedin.com/in/beismo/)
 
-[PLACE HOLDER]
+I use gen AI extensively, both in my public history work and in my PhD research, but it's clear that I have only just scratched the surface of what's possible.
 
 ----
 ### [Maurice Brenner](https://eastanglia.academia.edu/MauriceBrenner)
@@ -26,7 +26,7 @@ I have been keen to harness the power of LLMs but lacked the knowledge to do so.
 
 ### [Jacob Forward](https://www.cdh.cam.ac.uk/about/people/jacob-forward/)
 
-[PLACE HOLDER]
+My area of interest is in using various AI techniques for my research on American political discourse. I recently finished building [this web-based app](https://app-rag-app-j6ccbmnwx4gnryivjgfzzv.streamlit.app/) through which historians can ask questions of the entire corpus of FDR or Reagan's spoken addresses and remarks. It's basically a Retrieval Augmented Generation pipeline, that retrieves and reranks source excerpts and then feeds the top results to the Anthropic API, where a LLM writes a response that is virtually verbatim based on these sources, for accuracy. I'm very interested in how we, as researchers, access these vast digital archives that are being created, and I'm particularly excited by the power of vector search as exhibited in my tool, to allow researchers to have natural language dialogue with their sources.
 
 ----
 
@@ -44,7 +44,7 @@ I have been keen to harness the power of LLMs but lacked the knowledge to do so.
 
 ### [Rieke Marie Kaiser](https://www.linkedin.com/in/rieke-marie-kaiser-a16821327/?originalSubdomain=de)
 
-[PLACE HOLDER]
+I am working in a project focused on DH and new methodologies in relation to history but my colleague who is a software engineer is currently doing all project work in that area. I'd like to gain a further understanding of the topic and use LLMs for my own research as well. I've heard of many of the topics you are presenting but personally I've got no coding experience whatsoever though I'm interested to learn more!
 
 ----
 
