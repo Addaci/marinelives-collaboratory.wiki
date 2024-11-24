@@ -74,7 +74,7 @@ My book project examines the networks of Portuguese Sephardic merchants, with pa
 
 ### [Brad Scott](https://orcid.org/0000-0002-5058-8629)
 
-[PLACE HOLDER]
+Research project: Global and colonial contexts of the Sloane Herbarium
 
 ----
 
