@@ -16,6 +16,8 @@
 
 [Collaboratory members](https://github.com/Addaci/marinelives-collaboratory/wiki/Collaboratory-members)
 
+[Collaboratory members interests](https://github.com/Addaci/marinelives-collaboratory/wiki/Collaboratory-member-interests)
+
 [Curriculum](https://github.com/Addaci/marinelives-collaboratory/wiki/Curriculum)
 
 [Early Modern English Language Models](https://github.com/Addaci/marinelives-collaboratory/wiki/Early-Modern-English-Language-Models-%5BEMELM%5D)
