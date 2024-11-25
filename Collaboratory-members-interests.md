@@ -64,7 +64,9 @@ My research focuses on the movement of ships and related people and objects in t
 
 ### [Jack Newman](https://www.jack-newman.com/about)
 
-[PLACE HOLDER]
+A medievalist by training, my narrow research interests focus on perceptions of corruption and oversight of trusted officials and how they shift through time. I particularly utilise digital methods, legal records, and political poetry to unpick this.
+ 
+I have used Large Language Models to help with coding in both R and Python but I am well aware that there is a much greater sophistication to these tools which I have not yet had the chance to grasp. I am particularly interested in how LLMs can help to speed up and improve the creation and correction of HTR models.
 
 ----
 
