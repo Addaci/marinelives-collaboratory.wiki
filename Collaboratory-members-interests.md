@@ -20,7 +20,9 @@ I have been keen to harness the power of LLMs but lacked the knowledge to do so.
 
 ### [Abi Cunningham](https://www.linkedin.com/in/abi-cunningham-1b4481273/?originalSubdomain=uk)
 
-[PLACE HOLDER]
+My research focuses on Barbary pirate attacks on English ships during the 1610s-1620s, specifically through the lens of the High Court of Admiralty (HCA) records. Since piracy in the criminal records of HCA 1 has already been studied, I have chosen to focus on the civil cases of the largely-unexplored HCA 13 series. While these depositions generally centre on insurance and payment disputes, the context in which these issues arise offers a compelling glimpse into how piracy was experienced by ship crews.
+
+Upon commencing my research, I encountered a significant challenge; the depositions are written in a mixture of Latin and Early Modern English. What’s more, much of the handwriting is near illegible, at least to an inexperienced transcriber, such as myself. However, with the use of Large Language Models (LLMs) and the support of Colin Greenstreet, I have not only overcome this problem but also gained access to far more records than I initially thought possible. Transkribus has enabled me to transcribe thousands of depositions and Claude 3.5 has generated concise summaries of those depositions that are of particular interest to my research. As a result, I’ve managed to sift through two entire volumes in less than 20 hours. This has opened up entirely new avenues for my research, providing me with the resources to conduct a comprehensive survey of piracy over a much broader period.
 
 ----
 
