@@ -5,7 +5,9 @@
 
 ### [Gavin Beinart-Smollan](https://www.linkedin.com/in/beismo/)
 
-I use gen AI extensively, both in my public history work and in my PhD research, but it's clear that I have only just scratched the surface of what's possible.
+My dissertation explores the transnational family relationships of Lithuanian Jews, 1899-1949. I’m primarily interested in how Jewish migrants and their relatives in eastern Europe cultivated bonds with one another through family letters. I work as a public historian, currently running a project commemorating the 150th anniversary of a large New York City mental health and social services agency.
+
+I use generative AI in my work in a variety of ways. The most transformative has been as an aid for translating (post Transkribus-transcribed) handwritten Yiddish letters. I have found GPT4 to be remarkably good at translating colloquial, highly non-standard Yiddish, far better than any traditional machine translation. I also use generative AI to radically speed up various repetitive research tasks, and for data cleaning. I am particularly interested in learning how to use vector bases with my data.
 
 ----
 ### [Maurice Brenner](https://eastanglia.academia.edu/MauriceBrenner)
