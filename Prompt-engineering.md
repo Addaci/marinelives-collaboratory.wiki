@@ -126,7 +126,7 @@ Try pasting the prompt into a frontier LLM of your choice and asking it:
 
 * **Structure**
 
-* **Summarize**
+* **[Summarize](https://github.com/Addaci/marinelives-collaboratory/wiki/History-prompt-library#summarize)**
 
 * **Translate**
 
