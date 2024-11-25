@@ -84,7 +84,8 @@ I'm an historian of Anglo-Ottoman trade and early modern money and am interested
 
 ### [Oren Okhovat](https://fulbrightscholars.org/grantee/oren-okhovat)
 
-My book project examines the networks of Portuguese Sephardic merchants, with particular attention given to the community in the Caribbean island of Curaçao. I’m interested  in their ties to Spanish markets, and argue that many of the New Christian merchants whose American ventures were upended in the turmoil of the 1640s refashioned their operations through ties to family and associates who relocated to Amsterdam and then the Caribbean in the late 1640s and 50s. Blas de la Peña is one such merchant (identified in the High Court of Admiralty Deposition Books: HCA 13/39-HCA 13/79 Google Notebook), and I believe that cases like his demonstrate how Portuguese merchants managed to reinvent themselves to continue and expand their investments in Spanish American markets after the end of the Iberian Union. 
+Oren Okhovat works on early modern merchant networks and is currently working on a project examining Portuguese Jewish merchants in the Caribbean island of Curaçao with the goal of examining the continued entanglement of Portuguese and Spanish commercial networks, through the intermediacy of Dutch ones, following the end of the Iberian Union in 1640. He is particularly interested in the impact  that emerging capitalistic ventures had on the formation of a regional economic culture in the Caribbean and the broader Atlantic world. His work has benefited from the expansion of HTR AI initiatives that have made cross-referencing material across archives in several languages more efficient. He is also interested in the capability of new AI-initiatives to help locate individuals and specific material of interest in large archives, and in using AI as a research assistant to help streamline certain tasks like organizing data, translating, and generating bibliographies. 
+
 
 ----
 
