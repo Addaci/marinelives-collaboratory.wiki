@@ -38,7 +38,7 @@ My interest in large language models takes several forms:
 
 * As a collaborative tool for MarineLives volunteers to clean up raw machine trancriptions prior to further processing. 
 
-* As a collaborative tool for MarineLive volunteers to create analytical ontological summaries of machine transcribed HCA depositions at scale. These summaries will be converted into Linked Open Data and potentially injected into IIIF manifests, together with full text and images.
+* As a collaborative tool for MarineLives volunteers to create analytical ontological summaries of machine transcribed HCA depositions at scale. These summaries will be converted into Linked Open Data and potentially injected into IIIF manifests, together with full text and images.
 
 * As an experimental tool to explore across a wide range of analogue historical research tasks to increase individual and team effectiveness and efficiency.
 
