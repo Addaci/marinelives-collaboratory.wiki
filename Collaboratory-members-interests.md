@@ -52,7 +52,7 @@ My interest in large language models takes several forms:
 
 ### [Rieke Marie Kaiser](https://www.linkedin.com/in/rieke-marie-kaiser-a16821327/?originalSubdomain=de)
 
-I am working in a project focused on DH and new methodologies in relation to history but my colleague who is a software engineer is currently doing all project work in that area. I'd like to gain a further understanding of the topic and use LLMs for my own research as well. I've heard of many of the topics you are presenting but personally I've got no coding experience whatsoever though I'm interested to learn more!
+My research focuses on the movement of ships and related people and objects in the 17th/18th century and I primarily work with logbooks from the Prize Papers collection but also use examinations, lading lists etc. I'd like to use LLMs to automatically extract places and dates to not only have a start and end point - which is what the Prize Papers project is working with - but to closely track routes and hopefully be able to also extract weather and other events to research how they impacted early modern movement. 
 
 ----
 
