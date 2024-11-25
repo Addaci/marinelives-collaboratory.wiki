@@ -36,7 +36,7 @@ My area of research interest is centred on the English High Court of Admiralty (
 
 My interest in large language models takes several forms:
 
-* As a collaborative tool for MarineLives volunteers to clean up raw machine trancriptions prior to further processing
+* As a collaborative tool for MarineLives volunteers to clean up raw machine trancriptions prior to further processing.
 
 * As a collaborative tool for MarineLive volunteers to create analytical ontological summaries of machine transcribed HCA depositions at scale. These summaries will be converted into Linked Open Data and potentially injected into IIIF manifests, together with full text and images.
 
