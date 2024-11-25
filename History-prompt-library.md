@@ -208,7 +208,9 @@
 
 [Clean up and summarize raw HTR in batches](https://github.com/Addaci/marinelives-collaboratory/wiki/Batch-processing-of-raw-HTR-for-clean-up-and-summarization)
 
-[Narrative summarization prompt](https://github.com/Addaci/marinelives-collaboratory/wiki/Barbary-pirate-narrative-summarization-prompt)
+[Narrative summarization prompt one](https://github.com/Addaci/marinelives-collaboratory/wiki/Barbary-pirate-narrative-summarization-prompt)
+
+[Narrative summarization prompt two](https://github.com/Addaci/marinelives-collaboratory/wiki/Barbary-pirate-deposition-identification-and-narrative-summarization-prompt)
 
 ----
 
