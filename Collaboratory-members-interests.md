@@ -86,7 +86,7 @@ My book project examines the networks of Portuguese Sephardic merchants, with pa
 
 ### [Brad Scott](https://orcid.org/0000-0002-5058-8629)
 
-Research project: Global and colonial contexts of the Sloane Herbarium
+My main area of research concerns the making and interactions of global plant knowledges, through the lens of the vast herbarium amassed by Hans Sloane (1660-1753). This work encompasses the geographies of collecting and transmission by Europeans, as well as the trans-cultural encounters and knowledges that supported and sustained it, though the latter are infrequently visible in the archive. I am now in my final year of my PhD, part of the work for which has resulted in the creation and generation of an XML representation of the herbarium; a limited tabular version of that data is available from the [Natural History Museum](https://data.nhm.ac.uk/dataset/sloane-herbarium-inventory) in London. I have very little knowledge of LLMs, but am curious to explore how they could be used to analyse structured and unstructured data, especially as a means of uncovering unsuspected relationships, gaps and silences in the sources. A large proportion of the plant specimens in the herbarium depended on maritime transportation at many points in their journeys from the places where they grew to their deposit in London. Some were even acquired from a naval prize. So, I am also keen to explore the HCA data as a source for the transmission of natural things. Prior to my PhD, I worked in digital academic publishing for 30 years.
 
 ----
 
