@@ -32,7 +32,15 @@ My area of interest is in using various AI techniques for my research on America
 
 ### [Colin Greenstreet](https://marinelives.academia.edu/ColinGreenstreet)
 
-[PLACE HOLDER]
+My area of research interest is centred on the English High Court of Admiralty (HCA) in the period 1570 to 1685.
+
+My interest in large language models takes several forms:
+
+* As a collaborative tool for MarineLive volunteers to create analytical ontological summaries of machine transcribed HCA depositions at scale. These summaries will be converted into Linked Open Data and potentially injected into IIIF manifests, together with full text and images.
+
+* As an experimental tool to explore across a wide range of analogue historical research tasks to increase individual and team effectiveness and efficiency.
+
+* As a platform to support the training of mental health therapists.
 
 ----
 
