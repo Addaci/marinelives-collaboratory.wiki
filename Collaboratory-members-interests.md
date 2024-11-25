@@ -98,7 +98,7 @@ My main area of research concerns the making and interactions of global plant kn
 
 ### [Lewis Wade](https://www.universiteitleiden.nl/en/staffmembers/lewis-wade#tab-1)
 
-[PLACE HOLDER]
+I am an historian of French global commerce under Louis XIV. In truth, I am ambivalent about LLMs, but wish to learn more about them, their potential functions and how I could use them either for my current projects or for future work.
 
 ----
 
