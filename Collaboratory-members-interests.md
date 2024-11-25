@@ -60,7 +60,7 @@ My research focuses on the movement of ships and related people and objects in t
 
 ### [Thiago Krause](https://clasprofiles.wayne.edu/profile/hq8728)
 
-[PLACE HOLDER]
+Thiago Krause is researching the global history of Salvador da Bahia, Brazil, to explore the rise of slavery and capitalism from a Global South perspective. He is particularly interested in leveraging large language models for improving HTR transcriptions, named entity recognition, and analyzing extensive datasets.
 
 ----
 
