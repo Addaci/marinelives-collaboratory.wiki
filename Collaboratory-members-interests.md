@@ -74,7 +74,7 @@ I have used Large Language Models to help with coding in both R and Python but I
 
 ### [Ellen Nye](https://earlymodernworld.fas.harvard.edu/people/ellen-m-nye)
 
-[PLACE HOLDER]
+I'm an historian of Anglo-Ottoman trade and early modern money and am interested in exploring ways to use LLMs to construct information on goods, coins, and Levant Company merchants. 
 
 ----
 
