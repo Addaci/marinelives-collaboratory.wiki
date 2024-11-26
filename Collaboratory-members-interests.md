@@ -87,6 +87,12 @@ My main area of research concerns the making and interactions of global plant kn
 
 ----
 
+### [Mark L Thompson](https://www.rug.nl/staff/m.l.thompson/?lang=en) 
+
+I am an early American historian whose past research has mainly focused on the seventeenth-century Atlantic World, but since 2021 I have been working on a digital project called H-GEAR (Historiographing the Era of the American Revolution), which uses digital methods to analyze and explore large corpora of early American texts. I am particularly interested in using LLMs as experimental tools for textual analysis but I'm also curious how they might be used in teaching and public outreach, as well. In my own case, I was recently involved in a successful effort to build a chatbot that was trained on a corpus of early American printed texts (Early American HistoriChat).
+
+----
+
 ### [Alan Underdown](https://www.linkedin.com/in/underdown/)
 
 my interest and passion is in British early modern history. My research focuses on eighteenth-century antiquaries, specifically their networks and how these were used to recover the past. I plan to incorporate AI as both a productivity tool and a potential research methodology, enabling me to achieve outcomes that might otherwise be unattainable.
