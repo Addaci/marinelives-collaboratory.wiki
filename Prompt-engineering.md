@@ -1,3 +1,19 @@
+### **Today's agenda**
+
+Here is my suggested agenda for today. Thiago and I are happy to modify it after your feedback at the start of our one hour session today:
+
+(1) Allow everyone to make brief introductions, identifying learning goals and specific use cases we want to work on over the next eight weeks
+
+(2) Make sure everyone is registered with the MarineLives Anthropic organisation and now has access to the ai-and-history-collaboratory workspace. 
+
+(3) Show everyone how to use the Anthropic console to write and improve prompts
+
+(4) Give a very brief overview of the collaboratory GitHub repository and wiki
+
+(5) OUR FOCUS TODAY: To work through the material on the prompt engineering page in a very interactive way, soliciting comment and additional narrative and analytical prompts from collaboratory members, and encouraging everyone to explore a wider range of prompt types, which we can subsequently document in the wiki
+
+----
+
 ### **Typology of prompts**
 
 * **Information Retrieval Prompts:** To extract specific information such as dates, names, places, core concepts
