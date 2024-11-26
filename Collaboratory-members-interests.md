@@ -52,7 +52,7 @@ My interest in large language models takes several forms:
 
 ### [Lucas Haasis](https://uol.de/geschichte-der-fruehen-neuzeit/mitarbeiterinnen/lucas-haasis)
 
-[PLACE HOLDER]
+Lucas Hassis' research focusses on 18th-century letter-writing practices, mercantile culture of the 18th century, materiality studies, and praxeological approaches in historiography and global microhistory.
 
 ----
 
