@@ -1,6 +1,6 @@
 ### **A non-coder's guide to machine learning terminology**
 
-`79 words you need to know`
+`83 words you need to know`
 
 ------------
 ### **A**
