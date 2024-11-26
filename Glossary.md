@@ -163,6 +163,8 @@
 
 ### **P**
 
+**PageRank algroithm**  A link analysis algorithm used by Google Search to rank websites in their search engine results. It works by evaluating the number and quality of links to a page to determine an estimate of how important the website is. PageRank treats links from other websites as "votes" of confidence. The more links a page receives, the more important it is considered. Not all links are created equal. Links from high-quality, authoritative websites carry more weight than links from low-quality or irrelevant sites. While still a factor in Google's ranking algorithm, PageRank is now just one of many signals used to determine search result rankings. It has evolved and been refined over the years to combat link manipulation and improve accuracy.
+
 **Parquet:** Parquet is a columnar storage file format specifically designed for efficient data processing and analytics. Unlike traditional row-based formats, Parquet stores data by column, allowing for faster retrieval of specific data subsets and improved compression. This columnar organization, coupled with various encoding and compression techniques, leads to significant performance gains, particularly in analytical queries that often involve accessing only a subset of columns. Furthermore, Parquet maintains schema information within the file itself, ensuring data integrity and compatibility across different systems.
 
 **Parts of speech tagging (POS):** The process of assigning grammatical tags (e.g., noun, verb, adjective) to each word in a text to identify its syntactic role. Example:  "The DET quick ADJ brown ADJ fox NOUN jumps VERB over ADP the DET lazy ADJ dog NOUN."
