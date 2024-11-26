@@ -38,15 +38,7 @@ My area of interest is in using various AI techniques for my research on America
 
 My area of research interest is centred on the English High Court of Admiralty (HCA) in the period 1570 to 1685. I am particularly interested in the exploration of mariner and shore trade literacy as evidenced in Admiralty Court records and am working on a monograph on this subject.
 
-My interest in large language models takes several forms:
-
-* As a collaborative tool for MarineLives volunteers to clean up raw machine trancriptions prior to further processing. 
-
-* As a collaborative tool for MarineLives volunteers to create analytical ontological summaries of machine transcribed HCA depositions at scale. These summaries will be converted into Linked Open Data and potentially injected into IIIF manifests, together with full text and images.
-
-* As an experimental tool to explore across a wide range of analogue historical research tasks to increase individual and team effectiveness and efficiency.
-
-* As a platform to support the training of mental health therapists.
+My interest in large language models takes several forms: As a collaborative tool for MarineLives volunteers to clean up raw machine trancriptions prior to further processing. As a collaborative tool for MarineLives volunteers to create analytical ontological summaries of machine transcribed HCA depositions at scale. These summaries will be converted into Linked Open Data and potentially injected into IIIF manifests, together with full text and images. As an experimental tool to explore across a wide range of analogue historical research tasks to increase individual and team effectiveness and efficiency. As a platform to support the training of mental health therapists.
 
 ----
 
@@ -97,7 +89,7 @@ My main area of research concerns the making and interactions of global plant kn
 
 ### [Alan Underdown](https://www.linkedin.com/in/underdown/)
 
-[PLACE HOLDER]
+my interest and passion is in British early modern history. My research focuses on eighteenth-century antiquaries, specifically their networks and how these were used to recover the past. I plan to incorporate AI as both a productivity tool and a potential research methodology, enabling me to achieve outcomes that might otherwise be unattainable.
 
 ----
 
