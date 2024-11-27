@@ -95,7 +95,7 @@ I am an early American historian whose past research has mainly focused on the s
 
 ### [Alan Underdown](https://www.linkedin.com/in/underdown/)
 
-my interest and passion is in British early modern history. My research focuses on eighteenth-century antiquaries, specifically their networks and how these were used to recover the past. I plan to incorporate AI as both a productivity tool and a potential research methodology, enabling me to achieve outcomes that might otherwise be unattainable.
+My interest and passion is in British early modern history. My research focuses on eighteenth-century antiquaries, specifically their networks and how these were used to recover the past. I plan to incorporate AI as both a productivity tool and a potential research methodology, enabling me to achieve outcomes that might otherwise be unattainable.
 
 ----
 
