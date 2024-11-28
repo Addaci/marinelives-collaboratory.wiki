@@ -1,4 +1,4 @@
-# **Abstract of a talk to be given at the IHR Digital Seminar, Tuesday, Nov 19th, 2024**
+### **Abstract of a talk to be given at the IHR Digital Seminar, Tuesday, Nov 19th, 2024**
 
 **A New Skill Set for Historians explores the potential for Large Language Model based intelligent assistants and agents to support historical research. The speaker makes the case for historians and archivists acting together to build knowledgeable, effective, and serendipitous assistants and agents within the history domain, and explores two parallel routes to do so. Firstly, the construction of large language models using retrieval augmented generation techniques to draw on specialized domain specific vectorbases. Secondly, the construction of large scale licence clear datasets of historical manuscript and printed knowledge for fine-tuning of medium -sized large language models.**
 
@@ -13,3 +13,8 @@ The speaker illustrates his broad proposals with his own hands on work at Marine
 * The use of frontier large language models (Claude Sonnet 3.5, Gemini1.5, GPT-4oi-preview) to perform high grade analytical ontological summarization as part of a pipeline from machine transcription through to open linked data creation.
 
 The talk concludes with a vision of multi-agent/multi-player historical simulations to be integrated into graduate teaching and looks at the structure of such a simulation of international investment in the seventeenth century.
+
+----
+
+### TEXT + Q AND A
+
