@@ -6,7 +6,7 @@ Weekly sessions on ZOOM: Tuesdays @ 4 pm UK time; 5 pm Paris, Berlin, Madrid; 11
 
 ** Tuesday, November 26th 2024: **[Prompt engineering](https://github.com/Addaci/marinelives-collaboratory/wiki/Prompt-engineering)**
 
-** Tuesday, December 3rd 2024:  **[Summarization](https://github.com/Addaci/marinelives-collaboratory/wiki/Glossary#s)**
+** Tuesday, December 3rd 2024:  **Application Programming Interfaces (APIs) for batch processing**
 
 ** Tuesday, December 10th 2024: **[Named entity extraction](https://github.com/Addaci/marinelives-collaboratory/wiki/Glossary#e)**
 
