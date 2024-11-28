@@ -42,4 +42,6 @@
 
 [Prompt engineering](https://github.com/Addaci/marinelives-collaboratory/wiki/Prompt-engineering)
 
+[Prompt enginnering - learnings from first session](https://github.com/Addaci/marinelives-collaboratory/wiki/Prompt-engineering-%E2%80%90-learnings-from-our-first-session)
+
 [Useful tools](https://github.com/Addaci/marinelives-collaboratory/wiki/Useful-tools)
