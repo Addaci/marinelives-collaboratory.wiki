@@ -6,6 +6,8 @@
 
 [Analytical ontological summarization prompt](https://github.com/Addaci/marinelives-collaboratory/wiki/Analytical-ontological-summarization-prompt)
 
+[Anthropic workbench](https://github.com/Addaci/marinelives-collaboratory/wiki/Anthropic-workbench)
+
 [Barbary pirate narrative summarization prompt](https://github.com/Addaci/marinelives-collaboratory/wiki/Barbary-pirate-narrative-summarization-prompt)
 
 [Barbary pirate deposition identification and narrative summarization prompt](https://github.com/Addaci/marinelives-collaboratory/wiki/Barbary-pirate-deposition-identification-and-narrative-summarization-prompt)
