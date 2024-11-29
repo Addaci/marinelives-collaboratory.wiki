@@ -28,6 +28,6 @@ I am also keen to work with a highly structured XML rendering of a single volume
 
 ----
 
-**Feeback from Mark L. Thompson**
+**Feedback from Mark L. Thompson**
 
 Thiago mentioned that the scholar Mark Humphries has already found some ways to automate some of these approaches, so perhaps there's something to be learned from what he's doing, too: https://generativehistory.substack.com/ & https://github.com/mhumphries2323/Transcription_Pearl He's even built an executable file (.exe) that can run on Windows 
