@@ -42,8 +42,8 @@
 
 [New skill set for historians? July 19, 2024 talk](https://github.com/Addaci/marinelives-collaboratory/wiki/A-New-Skill-Set-for-Historians%3F)
 
-[Prompt engineering](https://github.com/Addaci/marinelives-collaboratory/wiki/Prompt-engineering)
+[Prompt engineering - first collaboratory session](https://github.com/Addaci/marinelives-collaboratory/wiki/Prompt-engineering)
 
-[Prompt enginnering - learnings from first session](https://github.com/Addaci/marinelives-collaboratory/wiki/Prompt-engineering-%E2%80%90-learnings-from-our-first-session)
+[Prompt engineering - learnings from first collaboratory session](https://github.com/Addaci/marinelives-collaboratory/wiki/Prompt-engineering-%E2%80%90-learnings-from-our-first-session)
 
 [Useful tools](https://github.com/Addaci/marinelives-collaboratory/wiki/Useful-tools)
