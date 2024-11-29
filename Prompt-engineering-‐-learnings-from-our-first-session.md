@@ -8,7 +8,7 @@
 
 ----
 
-**Feednack from Gavin Beinart-Smollan**
+**Feedback from Gavin Beinart-Smollan**
 
 Thank you for a great first session and for sharing all of these resources with us - they’re extremely helpful. I was inspired after the first session to create a series of prompts on Anthropic workbench to help me correct my raw Yiddish HTR. They need work and I’d love to discuss further with you. I had hoped to come to your zoom office hours last week but family thanksgiving obligations got in the way! I will try to come next week. 
 
