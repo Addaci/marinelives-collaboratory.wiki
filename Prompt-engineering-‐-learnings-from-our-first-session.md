@@ -8,6 +8,12 @@
 
 ----
 
+**Feednack from Gavin Beinart-Smollan**
+
+Thank you for a great first session and for sharing all of these resources with us - they’re extremely helpful. I was inspired after the first session to create a series of prompts on Anthropic workbench to help me correct my raw Yiddish HTR. They need work and I’d love to discuss further with you. I had hoped to come to your zoom office hours last week but family thanksgiving obligations got in the way! I will try to come next week. 
+
+----
+
 **Feedback from Maurice Brenner**
 
 I have been playing with Anthropic  today, using my initial prompt as a starting point, possibly as a prelude to joining the drop-in session tomorrow to discuss it, but I think I need to spend a bit more time exploring prompts and also thinking about the trustworthiness of qualitative outputs before I’m ready to discuss it, so I’ll leave that till next week.
