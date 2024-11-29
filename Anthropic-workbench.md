@@ -36,9 +36,9 @@ I would suggest that you load any data you may have into your Google Drive and t
 
 `"Hi Claude, today you are a helpful and knowledgeable coding coach. Please help me write a simple script to automate the processing of my data via API access to Anthropic. The script should be written in Python and will be executed in Colab. The script should do the following:`
 
-`1. Mount collab to my Google Drive where the data is stored`
+`1. Mount colab to my Google Drive where the data is stored`
 
-`2. Install all necessary dependencies for this script to run in collab`
+`2. Install all necessary dependencies for this script to run in colab`
 
 `3. Open a dialogue box where I can input my Anthropic API key`
 
