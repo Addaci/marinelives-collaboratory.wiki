@@ -8,6 +8,8 @@
 
 [Anthropic workbench](https://github.com/Addaci/marinelives-collaboratory/wiki/Anthropic-workbench)
 
+[APIs and batch processing - second collaboratory session](https://github.com/Addaci/marinelives-collaboratory/wiki/APIs-and-batch-processing-%E2%80%90-second-collaboratory-session)
+
 [Barbary pirate narrative summarization prompt](https://github.com/Addaci/marinelives-collaboratory/wiki/Barbary-pirate-narrative-summarization-prompt)
 
 [Barbary pirate deposition identification and narrative summarization prompt](https://github.com/Addaci/marinelives-collaboratory/wiki/Barbary-pirate-deposition-identification-and-narrative-summarization-prompt)
