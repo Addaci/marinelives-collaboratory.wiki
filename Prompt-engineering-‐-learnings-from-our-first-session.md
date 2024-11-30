@@ -16,7 +16,39 @@ Thank you for a great first session and for sharing all of these resources with 
 
 **Feedback from Maurice Brenner**
 
-I have been playing with Anthropic  today, using my initial prompt as a starting point, possibly as a prelude to joining the drop-in session tomorrow to discuss it, but I think I need to spend a bit more time exploring prompts and also thinking about the trustworthiness of qualitative outputs before I’m ready to discuss it, so I’ll leave that till next week.
+My main interest is in using LLMs as a qualitative tool for cultural and social research and I have been playing with prompts for questions such as summarise, analyse, simplify. For example, I provided extracts from the diary of an early eighteenth-century artisan that I have used extensively and asked the LLMs to:
+
+·         List key information about the diarist
+
+·         Identify main themes and preoccupations
+
+·         Note relationships mentioned
+
+·         Extract and quote significant events or observations
+
+·         Analyse the tone and emotional state of the diarist
+
+·         Identify period-specific terms or concepts
+
+·         Consider the socio-economic context
+
+Given the brevity of the extract compared to the full diary, the summary outputs were surprisingly effective and extensive, highlighting the main themes of the diary.
+
+However, I am nervous about the status of such outputs as rigorous academic overviews. There are significant differences between such queries and the other uses of LLMs we have so far discussed, such as transcribe, translate, extract, organise, clean. I tentatively suggest that those uses are valid because of three factors:
+
+·         Linearity: There is a linear relationship between input and output, with a direct equivalence between, say, a Latin text and its English translation or references to Barbary pirates and their tabulation by the model
+
+·         Stability: Minor changes in the prompt generally seem to cause predictable changes in the output. Retrying the prompt in the same or a different LLM might alter the structure, but the essential information remains stable. [What about translate? Do repeat iterations in the same or in another LLM produce substantively different outputs?]
+
+·         Verifiability: Because the process is linear, any individual output datum can be manually checked against the input.
+
+None of these factors seem to hold true for the kinds of qualitative question I have trying out. Non-linearity: It is difficult to understand what choices the model has made in reaching a particular conclusion, which examples it has considered important and, particularly, which others it has set aside. Instability: Minor changes in the wording of the prompt or repeated iterations can produce substantively different outputs. Non-verifiability: Because the responses are summative, it is difficult to verify (as opposed to exemplify) any particular conclusion reached by the model.
+
+For these reasons I would not be confident in using the outputs in any academic setting. [It also feels vaguely dishonest – akin to plagiarism.]
+
+**Possibly my error is in treating the LLM as if it is a historian instead of as a tool to aid the historian, leading me to ask the wrong  kind of question. Perhaps I should be drawing my parallels not from the questions of cultural and social research but from its methods, and so ask the model, for example, not for summaries, but for the information that would help me to summarise, eg to list with quotes the occasions when the diarist expresses religious doubt or worries about his obligation to pay a debt.**
+
+**I would be interested in any comments or thoughts colleagues may have.**
 
 ----
 
