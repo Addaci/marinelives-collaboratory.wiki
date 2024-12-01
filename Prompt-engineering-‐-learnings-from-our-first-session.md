@@ -50,6 +50,10 @@ For these reasons I would not be confident in using the outputs in any academic 
 
 **I would be interested in any comments or thoughts colleagues may have.**
 
+**`Comment by Colin Greenstreet on feedback from Maurice Brenner`**
+
+There is an interesting November 18 2024 pre-print by [Cauã Ferreira Barros et al, Large Language Model for Qualitative Research - Systematic Mapping Study](https://arxiv.org/html/2411.14473v1) which performs a LLM-enabled systematic review of the use of large language models in qualitative research in a number of fields. A related document published in Zenodo provides [supporting research materials for the systematic review](https://zenodo.org/records/14177036). A total of 354 studies were retrieved, distributed as follows: 20 from the ACM Digital Library, 30 from IEEExplore, 78 from Web of Science, 32 from SBC Open Lib, 193 from Scopus, and 1 from Arxiv. At the end of this process, 7 studies remained, for which comprehensive data extraction was conducted. The studies exploring the use of LLMs as a tool to support qualitative data analysis are concentrated in various fields, including healthcare [[14](https://arxiv.org/html/2411.14473v1#bib.bib14)] [[17](https://arxiv.org/html/2411.14473v1#bib.bib17)], education [[13](https://arxiv.org/html/2411.14473v1#bib.bib13)][[15](https://arxiv.org/html/2411.14473v1#bib.bib15)][[19](https://arxiv.org/html/2411.14473v1#bib.bib19)], cultural studies [[18](https://arxiv.org/html/2411.14473v1#bib.bib18)], and analysis of technological applications.
+
 ----
 
 **Feedback from Thiago Krause**
