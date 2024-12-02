@@ -40,7 +40,7 @@ Running code for a prompt in a Google Colab notebook to perform a series of hist
 
 1. Access Google Colab: [Visit Google Colab in your web browser](https://colab.google/). You'll need to sign in with your Google account.
 
-2. Create a New Notebook: Once signed in, click on "File" in the top-left corner, then select "New notebook." This will open a new document where you can write and run code. The default name of the document is Untitled0.ipynb, which you can easily change.
+2. Create a New Notebook: Once signed in, click on "File" in the top-left corner, then select "New notebook." This will open a new document where you can write and run code. The default name of the document is Untitled0.ipynb, which you can easily change. When you create your own Colab notebooks, they are stored in your Google Drive account.
 
 3. Explore the Interface: Familiarize yourself with the notebook interface. Each "cell" can contain code or text. To run a code cell, click the play button next to it or press Shift + Enter.
 
@@ -54,7 +54,9 @@ Running code for a prompt in a Google Colab notebook to perform a series of hist
 
 > print("Hello, Colab!")
 
-6. Utilize Additional Resources: There are numerous tutorials and guides available to help you learn. For example, [GeeksforGeeks offers a beginner-friendly tutorial](https://www.geeksforgeeks.org/videos/google-colab-tutorials-for-beginners-what-is-google-colab-how-to-use-google-colab/) that explains the features and benefits of Google Colab.
+6. Useful resources:
+
+[Colab Notebook: Overview of Colaboratory Features](https://colab.research.google.com/notebooks/basic_features_overview.ipynb#scrollTo=JyG45Qk3qQLS)
 
 ----
 
