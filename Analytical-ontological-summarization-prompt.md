@@ -1,6 +1,6 @@
 ### PROMPT
 
-`<Revised-analytical-ontological-summarization-prompt-17.7-GPT5oi> `
+`<Revised-analytical-ontological-summarization-prompt-17.7-GPT4oi> `
 
 ``<system-instructions>``
 
@@ -220,7 +220,7 @@ REQUIRED_ANALYTICAL_ELEMENTS,Personnel Analysis,Key individuals [KI],
 
 `</csv-output>`
 
-`<Revised-analytical-ontological-summarization-prompt-17.7-GPT5oi>`
+`<Revised-analytical-ontological-summarization-prompt-17.7-GPT4oi>`
 
 ----
 
