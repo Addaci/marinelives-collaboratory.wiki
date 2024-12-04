@@ -8,7 +8,7 @@ Weekly sessions on ZOOM: Tuesdays @ 4 pm UK time; 5 pm Paris, Berlin, Madrid; 11
 
 ** Tuesday, December 3rd 2024:  **[Colab; Application Programming Interfaces (APIs) for batch processing](https://github.com/Addaci/marinelives-collaboratory/wiki/APIs-and-batch-processing-%E2%80%90-second-collaboratory-session)**
 
-** Tuesday, December 10th 2024: **Fine-tuning of large language models for historical use cases**
+** Tuesday, December 10th 2024: **Transkribus models; Fine-tuning of large language models for historical use cases**
 
 ** Tuesday, December 17th 2024: **Data; synthetic data; metadata**
 
