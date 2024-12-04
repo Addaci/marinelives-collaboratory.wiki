@@ -18,21 +18,32 @@ Come to our Tuesday session with lots of questions
 
 ### AGENDA FOR OUR SECOND SESSION
 
+**0. Feedback since first session**
+
+> Gavin Beinart-Smollan: prompts to correct raw HTR Yiddish
+
+> Maurice Brenner: narrative summarization: methodological issues
+
 **1. What is an API?**
 
-**2. Example: The UK National Archives's Discovery API**
+**2. Introducting Google's Colab Notebook**
 
-Geolocating and mapping metadata downloaded from the Discovery API
+**3. Example: The UK National Archives's Discovery API**
 
-**3. Example: The Anthropic API**
+> Geolocating and mapping metadata downloaded from the Discovery API
 
-Obtaining an API and inserting it into a Google Colab notebook
+**4. Example: The Anthropic API**
 
-Running code for a prompt in a Google Colab notebook to perform a series of historical research functions
+> Obtaining an API and inserting it into a Google Colab notebook
 
-**4. Use case: Using an API to process and interrogate American Presidential rhetoric**
+> Running code for a prompt in a Google Colab notebook to perform a series of historical research functions
 
-**5. Use case: Using an API to process and interrogate English High Court of Admiralty depositions**
+**5. API keys for other large language models**
 
-**6. Discussion of use cases that other collaboratory members have, which may be suited to batch processing using the Anthropic API**
+**6. Use case: Using an API to process and interrogate American Presidential rhetoric**
+
+**7. Use case: Using an API to process and interrogate English High Court of Admiralty depositions**
+
+**8. Discussion of use cases that other collaboratory members have, which may be suited to batch processing using the Anthropic API**
+
 
