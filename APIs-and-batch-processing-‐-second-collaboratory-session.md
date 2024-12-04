@@ -6,7 +6,9 @@ Please read Jacob Forward's wiki entry on the [Anthropic workbench and his intro
 
 ### ACCESS OUR SESSION TWO COLAB NOTEBOOK
 
-Please explore [our session two colab notebook](https://colab.research.google.com/drive/1Mpv-2v6I7jnScjTY-zBPUiGIyTLhn5Qa#scrollTo=u21jiGAjoGnZ)
+Please explore [our session two colab notebook](https://colab.research.google.com/drive/14ZCT-yOh-TfMven_CQmdbUvPl6dTr5df?usp=sharing) 
+
+[THIS LINK HAS BEEN UPDATED TO LINK TO THE ACTUAL COLAB NOTEBOOK USED IN SESSION TWO. IF YOU COME ACROSS THIS LINK AND ARE NOT A MEMBER OF TEH AI-AND-HISTORY-COLLABORATAORY BUT WOULD LIKE ACCESS TO THE NOTEBOOK, CONTACT COLIN GREENSTREET, AUTHOR OF THE NOTEBOOK]
 
 Come to our Tuesday session with lots of questions
 
