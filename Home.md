@@ -22,7 +22,11 @@ Over the next three weeks we will be adding content to our Introduction to Machi
 
 **[Topic of our first Collaboratory session: Prompt Engineering](https://github.com/Addaci/marinelives-collaboratory/wiki/Prompt-engineering)**
 
+> [Prompt engineering - learnings from first collaboratory session](https://github.com/Addaci/marinelives-collaboratory/wiki/Prompt-engineering-%E2%80%90-learnings-from-our-first-session)]
+
 **[Topic of our second Collaboratory session: APIs and Batch Processing](https://github.com/Addaci/marinelives-collaboratory/wiki/APIs-and-batch-processing-%E2%80%90-second-collaboratory-session)**
+
+> [APIs and batch processing ‐ learnings from second collaboratory session](https://github.com/Addaci/marinelives-collaboratory/wiki/APIs-and-batch-processing-%E2%80%90-learnings-from-second-collaboratory-session)
 
 
 
