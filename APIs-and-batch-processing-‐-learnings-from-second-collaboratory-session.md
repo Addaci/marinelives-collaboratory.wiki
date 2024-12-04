@@ -1,6 +1,6 @@
 ### DISCUSSION DURING SESSION
 
-Agreed action points:
+**Agreed action points:**
 
 * Colin Greenstreet to propose some potential benchmarks to assess the quality of large language model output in response to summarization prompts of qualitative text based material. To be posted to our wiki, and also for discussion with Maurice Brenner as he continues to explore the pros and cons of LLM summarization in the context of cultural historical research, and as he examines how to assess the reliability and reproducability of LLM summarization compared with human summarization by expert historians. 
 
