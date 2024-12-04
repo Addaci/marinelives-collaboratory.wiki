@@ -10,7 +10,7 @@
 
 [APIs and batch processing - second collaboratory session](https://github.com/Addaci/marinelives-collaboratory/wiki/APIs-and-batch-processing-%E2%80%90-second-collaboratory-session)
 
-[APIs and batch processing ‐ learnings from second collaboratory session](https://github.com/Addaci/marinelives-collaboratory/wiki/Prompt-engineering-%E2%80%90-learnings-from-our-first-session)
+[APIs and batch processing ‐ learnings from second collaboratory session](https://github.com/Addaci/marinelives-collaboratory/wiki/APIs-and-batch-processing-%E2%80%90-learnings-from-second-collaboratory-session)
 
 [Barbary pirate narrative summarization prompt](https://github.com/Addaci/marinelives-collaboratory/wiki/Barbary-pirate-narrative-summarization-prompt)
 
