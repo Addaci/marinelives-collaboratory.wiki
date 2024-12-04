@@ -6,15 +6,15 @@ Weekly sessions on ZOOM: Tuesdays @ 4 pm UK time; 5 pm Paris, Berlin, Madrid; 11
 
 ** Tuesday, November 26th 2024: **[Prompt engineering](https://github.com/Addaci/marinelives-collaboratory/wiki/Prompt-engineering)**
 
-** Tuesday, December 3rd 2024:  **Application Programming Interfaces (APIs) for batch processing**
+** Tuesday, December 3rd 2024:  **[Colab; Application Programming Interfaces (APIs) for batch processing](https://github.com/Addaci/marinelives-collaboratory/wiki/APIs-and-batch-processing-%E2%80%90-second-collaboratory-session)**
 
-** Tuesday, December 10th 2024: **[Named entity extraction](https://github.com/Addaci/marinelives-collaboratory/wiki/Glossary#e)**
+** Tuesday, December 10th 2024: **Fine-tuning of large language models for historical use cases**
 
 ** Tuesday, December 17th 2024: **Data; synthetic data; metadata**
 
 ### Proposed topics for January 2025:
 
-** Tuesday, January 7th 2025: **Working with [Colab](https://colab.research.google.com/)**
+** Tuesday, January 7th 2025: **TBC**
 
 ** Tuesday, January 14th 2025: **[Vectorbases](https://github.com/Addaci/marinelives-collaboratory/wiki/Glossary#v) (1): [NotebookLM](https://notebooklm.google/)**
 
