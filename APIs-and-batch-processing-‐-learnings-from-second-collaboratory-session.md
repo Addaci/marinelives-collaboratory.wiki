@@ -10,7 +10,16 @@
 
 ### FEEDBACK POST SESSION
 
-**Feedback from Colin Greenstreet**
+----
+### **Feedback from Gavin Beinart-Smollan**
+
+Re fine tuning a model - that sounds like a great idea. I'd be very happy to work on this with you. I have only around 100 pages of letters. They are all collected on transkribus so I guess I'd need to do the recognition again so we have the raw baseline plus my corrected versions, right?
+
+There is a way that we might get a lot more data for such a model: I was one of the volunteers who trained the baseline Yiddish handwriting model on Transkribus. I could contact the organizers and see if they'd be willing to share all of that data. And I could reach out to other Yiddish Transkribus users to see if they'd like to participate. This would definitely take more time though.
+
+----
+
+### **Feedback from Colin Greenstreet**
 
 _I have worked with Gemini 1.5 Advanced to come up with an intitial response to Maurice Brenner's concerns about the reliability and reproducability of the output from his summarization prompts_
 
