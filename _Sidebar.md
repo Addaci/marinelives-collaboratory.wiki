@@ -28,6 +28,8 @@
 
 [Early Modern English Language Models](https://github.com/Addaci/marinelives-collaboratory/wiki/Early-Modern-English-Language-Models-%5BEMELM%5D)
 
+[Fine-tuning - third oollaboratory session](https://github.com/Addaci/marinelives-collaboratory/wiki/Fine%E2%80%90tuning)
+
 [Glossary](https://github.com/Addaci/marinelives-collaboratory/wiki/Glossary)
 
 [History prompt library](https://github.com/Addaci/marinelives-collaboratory/wiki/History-prompt-library)
