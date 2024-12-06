@@ -150,4 +150,6 @@ Specialized models (like Claude 3.5, which is tuned for dialogue) may have parti
 
 ----
 
-`[PLACE HOLDER]`
+### **Feedback from Maurice L. Thompson**
+
+By the way, inspired by Colin's example, I used Claude & Gemini & Colab to build a text scraping tool to download all of Benjamin Franklin's authored writings from Founders Online using its API and then convert them from individual JSON files to a well-formatted single CSV file. It's something others have done for me (so I basically already had the data, just not in that specific form) but I was pretty proud that I was able to get it to work and even make some modifications to it to suit what I wanted to do. And now I'm wondering what else I might be able to do with that data in the meantime ... without having to ask someone else to do it for me .... ! However small it may be, it feels like quite an achievement, all things considered.
