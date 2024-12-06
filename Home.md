@@ -28,7 +28,7 @@ Over the next three weeks we will be adding content to our Introduction to Machi
 
 > [APIs and batch processing ‐ learnings from second collaboratory session](https://github.com/Addaci/marinelives-collaboratory/wiki/APIs-and-batch-processing-%E2%80%90-learnings-from-second-collaboratory-session)
 
-**Tooic of our thrid Collaboratory session: fine-tuning large langage models for historical research**
+**Topic of our thrid Collaboratory session: fine-tuning large langage models for historical research**
 
 > **Contact Colin Greenstreet for access to our Colab session three notebook on fine-tuning which supports this session**
 
